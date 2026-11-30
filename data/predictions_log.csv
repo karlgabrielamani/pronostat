@@ -1057,7 +1057,7 @@ Foot|G1|2026-11-29|Atromitos|Panathinaikos,Foot,Super League Grèce,2026-11-29T1
 Foot|G1|2026-11-29|OFI Crete|Levadeiakos,Foot,Super League Grèce,2026-11-29T15:30:00+00:00,OFI Crete,Levadeiakos,0.4078,0.2907,0.3015,2026-11-28T06:34:22.810016+00:00,,
 Foot|G1|2026-11-29|Aris|Olympiakos,Foot,Super League Grèce,2026-11-29T17:00:00+00:00,Aris,Olympiakos,0.1409,0.334,0.5251,2026-11-28T06:34:22.810016+00:00,,
 Foot|N2|2026-11-29|FC Volendam|FC Eindhoven,Foot,Eerste Divisie,2026-11-29T11:15:00+00:00,FC Volendam,FC Eindhoven,0.6481,0.1642,0.1877,2026-11-28T06:34:22.810016+00:00,,
-Foot|N2|2026-11-29|Roda JC Kerkrade|De Graafschap,Foot,Eerste Divisie,2026-11-29T15:45:00+00:00,Roda JC Kerkrade,De Graafschap,0.4517,0.2396,0.3087,2026-11-28T06:34:22.810016+00:00,,
+Foot|N2|2026-11-29|Roda JC Kerkrade|De Graafschap,Foot,Eerste Divisie,2026-11-29T15:45:00+00:00,Roda JC Kerkrade,De Graafschap,0.4517,0.2396,0.3087,2026-11-28T06:34:22.810016+00:00,B,1-2
 Foot|CDF|2026-11-29|Talange|Oberlauterbach,Foot,Coupe de France,2026-11-29T12:30:00+00:00,Talange,Oberlauterbach,0.6766,0.2619,0.0614,2026-11-28T06:34:22.810016+00:00,B,0-4
 Foot|CDF|2026-11-29|St Paul en Jarez|Chassieu Declines FC,Foot,Coupe de France,2026-11-29T12:30:00+00:00,St Paul en Jarez,Chassieu Declines FC,0.6787,0.1645,0.1568,2026-11-28T06:34:22.810016+00:00,A,1-0
 Foot|CDF|2026-11-29|Racing Chambery|Anglet Genets,Foot,Coupe de France,2026-11-29T12:30:00+00:00,Racing Chambery,Anglet Genets,0.4073,0.1859,0.4067,2026-11-28T06:34:22.810016+00:00,B,0-3
@@ -1067,7 +1067,7 @@ Foot|CDF|2026-11-29|Saint-Die Kellermann|Sochaux,Foot,Coupe de France,2026-11-29
 Foot|CDF|2026-11-29|FC Limonest|Hauts Lyonnais,Foot,Coupe de France,2026-11-29T14:00:00+00:00,FC Limonest,Hauts Lyonnais,0.2564,0.5747,0.1689,2026-11-28T06:34:22.810016+00:00,A,2-1
 Foot|CDF|2026-11-29|US Marseille Endoume|Frejus,Foot,Coupe de France,2026-11-29T14:00:00+00:00,US Marseille Endoume,Frejus,0.047,0.2042,0.7488,2026-11-28T06:34:22.810016+00:00,A,2-1
 Foot|CDF|2026-11-29|La Tamponnaise|Angouleme,Foot,Coupe de France,2026-11-29T14:45:00+00:00,La Tamponnaise,Angouleme,0.0612,0.2362,0.7026,2026-11-28T06:34:22.810016+00:00,A,2-1
-Foot|CDF|2026-11-29|Nantes|Nueillaubiers,Foot,Coupe de France,2026-11-29T15:00:00+00:00,Nantes,Nueillaubiers,0.0542,0.2952,0.6506,2026-11-28T06:34:22.810016+00:00,,
+Foot|CDF|2026-11-29|Nantes|Nueillaubiers,Foot,Coupe de France,2026-11-29T15:00:00+00:00,Nantes,Nueillaubiers,0.0542,0.2952,0.6506,2026-11-28T06:34:22.810016+00:00,A,3-1
 Tennis|2026-11-28|Guiomar Maristany Zuleta De Reales|Varvara Lepchenko,Tennis,WTA · IEB+ Argentina Open · Demi-finale,2026-11-28T15:00:00+00:00,Guiomar Maristany Zuleta De Reales,Varvara Lepchenko,0.6704,,0.3296,2026-11-28T06:34:22.810016+00:00,A,
 Tennis|2026-11-28|Veronika Erjavec|Julia Riera,Tennis,WTA · IEB+ Argentina Open · Demi-finale,2026-11-28T17:00:00+00:00,Veronika Erjavec,Julia Riera,0.4119,,0.5881,2026-11-28T06:34:22.810016+00:00,A,
 Foot|N1|2026-11-29|Nijmegen|Twente,Foot,Eredivisie,2026-11-29T19:00:00+00:00,Nijmegen,Twente,0.3006,0.2426,0.4567,2026-11-28T16:30:42.272561+00:00,,
@@ -1091,7 +1091,7 @@ Foot|I1|2026-11-30|Lecce|Atalanta,Foot,Serie A,2026-11-30T17:30:00+00:00,Lecce,A
 Foot|T1|2026-11-30|Goztep|Trabzonspor,Foot,Süper Lig,2026-11-30T16:00:00+00:00,Goztep,Trabzonspor,0.3038,0.2707,0.4254,2026-11-29T06:27:51.107415+00:00,,
 Foot|T1|2026-11-30|Besiktas|Galatasaray,Foot,Süper Lig,2026-11-30T18:00:00+00:00,Besiktas,Galatasaray,0.3472,0.2509,0.4019,2026-11-29T06:27:51.107415+00:00,,
 Foot|CDF|2026-11-29|Biesheim|Racing Besancon,Foot,Coupe de France,2026-11-29T14:00:00+00:00,Biesheim,Racing Besancon,0.4984,0.2082,0.2934,2026-11-29T06:27:51.107415+00:00,N,0-0
-Tennis|2026-11-29|Veronika Erjavec|Guiomar Maristany Zuleta De Reales,Tennis,WTA · IEB+ Argentina Open · Finale,2026-11-29T16:00:00+00:00,Veronika Erjavec,Guiomar Maristany Zuleta De Reales,0.2912,,0.7088,2026-11-29T06:27:51.107415+00:00,,
+Tennis|2026-11-29|Veronika Erjavec|Guiomar Maristany Zuleta De Reales,Tennis,WTA · IEB+ Argentina Open · Finale,2026-11-29T16:00:00+00:00,Veronika Erjavec,Guiomar Maristany Zuleta De Reales,0.2912,,0.7088,2026-11-29T06:27:51.107415+00:00,A,
 Tennis|2026-11-30|Sonay Kartal|Barbora Palicova,Tennis,WTA · Open Angers Loire Trélazé · 1er tour,2026-11-30T05:00:00+00:00,Sonay Kartal,Barbora Palicova,0.874,,0.126,2026-11-29T06:27:51.107415+00:00,,
 Tennis|2026-11-30|Alice Tubello|Oceane Dodin,Tennis,WTA · Open Angers Loire Trélazé · 1er tour,2026-11-30T05:00:00+00:00,Alice Tubello,Oceane Dodin,0.7635,,0.2365,2026-11-29T06:27:51.107415+00:00,,
 Tennis|2026-11-30|Darya Astakhova|Zhang Shuai,Tennis,WTA · Open Angers Loire Trélazé · 1er tour,2026-11-30T05:00:00+00:00,Darya Astakhova,Zhang Shuai,0.3507,,0.6493,2026-11-29T06:27:51.107415+00:00,,
@@ -1110,3 +1110,8 @@ NBA|2026-12-01|Houston Rockets|Los Angeles Lakers,NBA,NBA,2026-12-01T00:30:00+00
 NBA|2026-12-01|Milwaukee Bucks|San Antonio Spurs,NBA,NBA,2026-12-01T01:00:00+00:00,Milwaukee Bucks,San Antonio Spurs,0.1311,,0.8689,2026-11-29T16:29:33.699091+00:00,,
 NBA|2026-12-01|Dallas Mavericks|Boston Celtics,NBA,NBA,2026-12-01T01:00:00+00:00,Dallas Mavericks,Boston Celtics,0.3701,,0.6299,2026-11-29T16:29:33.699091+00:00,,
 NBA|2026-12-01|Sacramento Kings|New Orleans Pelicans,NBA,NBA,2026-12-01T03:00:00+00:00,Sacramento Kings,New Orleans Pelicans,0.4568,,0.5432,2026-11-29T16:29:33.699091+00:00,,
+Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,DFB-Pokal,2026-12-01T17:00:00+00:00,Holstein Kiel,FC Cologne,0.6599,0.2147,0.1254,2026-11-30T05:36:29.054714+00:00,,
+Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,DFB-Pokal,2026-12-01T17:00:00+00:00,VfB Stuttgart,Dynamo Dresden,0.9036,0.0717,0.0247,2026-11-30T05:36:29.054714+00:00,,
+Tennis|2026-12-01|Alice Tubello|Oceane Dodin,Tennis,WTA · Open Angers Loire Trélazé · 1er tour,2026-12-01T05:00:00+00:00,Alice Tubello,Oceane Dodin,0.7633,,0.2367,2026-11-30T05:36:29.054714+00:00,,
+Tennis|2026-12-01|Veronika Podrez|Mariam Bolkvadze,Tennis,WTA · Open Angers Loire Trélazé · 1er tour,2026-12-01T05:00:00+00:00,Veronika Podrez,Mariam Bolkvadze,0.5062,,0.4938,2026-11-30T05:36:29.054714+00:00,,
+Tennis|2026-12-01|Anastasia Zolotareva|Laura Samson,Tennis,WTA · Quito Open · 1er tour,2026-12-01T05:00:00+00:00,Anastasia Zolotareva,Laura Samson,0.2896,,0.7104,2026-11-30T05:36:29.054714+00:00,,
