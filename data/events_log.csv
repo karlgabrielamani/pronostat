@@ -2856,14 +2856,14 @@ Foot|SP2|2026-11-27|Leganes|Sabadell,Foot,2026-11-27T19:30:00+00:00,"Moins de 4,
 Foot|SP2|2026-11-27|Leganes|Sabadell,Foot,2026-11-27T19:30:00+00:00,Domicile marque,0.6199,2026-11-26T16:46:39.655509+00:00,0.0
 Foot|SP2|2026-11-27|Leganes|Sabadell,Foot,2026-11-27T19:30:00+00:00,Extérieur marque,0.5778,2026-11-26T16:46:39.655509+00:00,0.0
 Foot|SP2|2026-11-27|Leganes|Sabadell,Foot,2026-11-27T19:30:00+00:00,Les deux équipes marquent,0.3567,2026-11-26T16:46:39.655509+00:00,0.0
-Foot|N2|2026-11-27|FC Dordrecht|Vitesse,Foot,2026-11-27T19:00:00+00:00,"Plus de 1,5 but",0.7713,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|FC Dordrecht|Vitesse,Foot,2026-11-27T19:00:00+00:00,"Plus de 2,5 buts",0.5437,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|FC Dordrecht|Vitesse,Foot,2026-11-27T19:00:00+00:00,"Moins de 2,5 buts",0.4563,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|FC Dordrecht|Vitesse,Foot,2026-11-27T19:00:00+00:00,"Moins de 3,5 buts",0.6795,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|FC Dordrecht|Vitesse,Foot,2026-11-27T19:00:00+00:00,"Moins de 4,5 buts",0.8389,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|FC Dordrecht|Vitesse,Foot,2026-11-27T19:00:00+00:00,Domicile marque,0.7176,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|FC Dordrecht|Vitesse,Foot,2026-11-27T19:00:00+00:00,Extérieur marque,0.7963,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|FC Dordrecht|Vitesse,Foot,2026-11-27T19:00:00+00:00,Les deux équipes marquent,0.5645,2026-11-26T16:46:39.655509+00:00,-1
+Foot|N2|2026-11-27|FC Dordrecht|Vitesse,Foot,2026-11-27T19:00:00+00:00,"Plus de 1,5 but",0.7713,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|FC Dordrecht|Vitesse,Foot,2026-11-27T19:00:00+00:00,"Plus de 2,5 buts",0.5437,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|FC Dordrecht|Vitesse,Foot,2026-11-27T19:00:00+00:00,"Moins de 2,5 buts",0.4563,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|FC Dordrecht|Vitesse,Foot,2026-11-27T19:00:00+00:00,"Moins de 3,5 buts",0.6795,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|FC Dordrecht|Vitesse,Foot,2026-11-27T19:00:00+00:00,"Moins de 4,5 buts",0.8389,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|FC Dordrecht|Vitesse,Foot,2026-11-27T19:00:00+00:00,Domicile marque,0.7176,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|FC Dordrecht|Vitesse,Foot,2026-11-27T19:00:00+00:00,Extérieur marque,0.7963,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|FC Dordrecht|Vitesse,Foot,2026-11-27T19:00:00+00:00,Les deux équipes marquent,0.5645,2026-11-26T16:46:39.655509+00:00,-1.0
 Foot|N2|2026-11-27|Jong Ajax|Heracles Almelo,Foot,2026-11-27T19:00:00+00:00,"Plus de 1,5 but",0.9,2026-11-26T16:46:39.655509+00:00,1.0
 Foot|N2|2026-11-27|Jong Ajax|Heracles Almelo,Foot,2026-11-27T19:00:00+00:00,"Plus de 2,5 buts",0.7521,2026-11-26T16:46:39.655509+00:00,1.0
 Foot|N2|2026-11-27|Jong Ajax|Heracles Almelo,Foot,2026-11-27T19:00:00+00:00,"Moins de 2,5 buts",0.2479,2026-11-26T16:46:39.655509+00:00,0.0
@@ -2872,22 +2872,22 @@ Foot|N2|2026-11-27|Jong Ajax|Heracles Almelo,Foot,2026-11-27T19:00:00+00:00,"Moi
 Foot|N2|2026-11-27|Jong Ajax|Heracles Almelo,Foot,2026-11-27T19:00:00+00:00,Domicile marque,0.6302,2026-11-26T16:46:39.655509+00:00,1.0
 Foot|N2|2026-11-27|Jong Ajax|Heracles Almelo,Foot,2026-11-27T19:00:00+00:00,Extérieur marque,0.9471,2026-11-26T16:46:39.655509+00:00,1.0
 Foot|N2|2026-11-27|Jong Ajax|Heracles Almelo,Foot,2026-11-27T19:00:00+00:00,Les deux équipes marquent,0.5934,2026-11-26T16:46:39.655509+00:00,1.0
-Foot|N2|2026-11-27|Jong AZ|TOP Oss,Foot,2026-11-27T19:00:00+00:00,"Plus de 1,5 but",0.8665,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|Jong AZ|TOP Oss,Foot,2026-11-27T19:00:00+00:00,"Plus de 2,5 buts",0.6928,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|Jong AZ|TOP Oss,Foot,2026-11-27T19:00:00+00:00,"Moins de 2,5 buts",0.3072,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|Jong AZ|TOP Oss,Foot,2026-11-27T19:00:00+00:00,"Moins de 3,5 buts",0.5205,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|Jong AZ|TOP Oss,Foot,2026-11-27T19:00:00+00:00,"Moins de 4,5 buts",0.7112,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|Jong AZ|TOP Oss,Foot,2026-11-27T19:00:00+00:00,Domicile marque,0.8578,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|Jong AZ|TOP Oss,Foot,2026-11-27T19:00:00+00:00,Extérieur marque,0.803,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|Jong AZ|TOP Oss,Foot,2026-11-27T19:00:00+00:00,Les deux équipes marquent,0.6835,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|Jong FC Utrecht|Almere City,Foot,2026-11-27T19:00:00+00:00,"Plus de 1,5 but",0.8798,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|Jong FC Utrecht|Almere City,Foot,2026-11-27T19:00:00+00:00,"Plus de 2,5 buts",0.7162,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|Jong FC Utrecht|Almere City,Foot,2026-11-27T19:00:00+00:00,"Moins de 2,5 buts",0.2838,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|Jong FC Utrecht|Almere City,Foot,2026-11-27T19:00:00+00:00,"Moins de 3,5 buts",0.4921,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|Jong FC Utrecht|Almere City,Foot,2026-11-27T19:00:00+00:00,"Moins de 4,5 buts",0.6853,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|Jong FC Utrecht|Almere City,Foot,2026-11-27T19:00:00+00:00,Domicile marque,0.7829,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|Jong FC Utrecht|Almere City,Foot,2026-11-27T19:00:00+00:00,Extérieur marque,0.8872,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|Jong FC Utrecht|Almere City,Foot,2026-11-27T19:00:00+00:00,Les deux équipes marquent,0.6897,2026-11-26T16:46:39.655509+00:00,-1
+Foot|N2|2026-11-27|Jong AZ|TOP Oss,Foot,2026-11-27T19:00:00+00:00,"Plus de 1,5 but",0.8665,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|Jong AZ|TOP Oss,Foot,2026-11-27T19:00:00+00:00,"Plus de 2,5 buts",0.6928,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|Jong AZ|TOP Oss,Foot,2026-11-27T19:00:00+00:00,"Moins de 2,5 buts",0.3072,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|Jong AZ|TOP Oss,Foot,2026-11-27T19:00:00+00:00,"Moins de 3,5 buts",0.5205,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|Jong AZ|TOP Oss,Foot,2026-11-27T19:00:00+00:00,"Moins de 4,5 buts",0.7112,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|Jong AZ|TOP Oss,Foot,2026-11-27T19:00:00+00:00,Domicile marque,0.8578,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|Jong AZ|TOP Oss,Foot,2026-11-27T19:00:00+00:00,Extérieur marque,0.803,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|Jong AZ|TOP Oss,Foot,2026-11-27T19:00:00+00:00,Les deux équipes marquent,0.6835,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|Jong FC Utrecht|Almere City,Foot,2026-11-27T19:00:00+00:00,"Plus de 1,5 but",0.8798,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|Jong FC Utrecht|Almere City,Foot,2026-11-27T19:00:00+00:00,"Plus de 2,5 buts",0.7162,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|Jong FC Utrecht|Almere City,Foot,2026-11-27T19:00:00+00:00,"Moins de 2,5 buts",0.2838,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|Jong FC Utrecht|Almere City,Foot,2026-11-27T19:00:00+00:00,"Moins de 3,5 buts",0.4921,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|Jong FC Utrecht|Almere City,Foot,2026-11-27T19:00:00+00:00,"Moins de 4,5 buts",0.6853,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|Jong FC Utrecht|Almere City,Foot,2026-11-27T19:00:00+00:00,Domicile marque,0.7829,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|Jong FC Utrecht|Almere City,Foot,2026-11-27T19:00:00+00:00,Extérieur marque,0.8872,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|Jong FC Utrecht|Almere City,Foot,2026-11-27T19:00:00+00:00,Les deux équipes marquent,0.6897,2026-11-26T16:46:39.655509+00:00,-1.0
 Foot|N2|2026-11-27|MVV Maastricht|Jong PSV,Foot,2026-11-27T19:00:00+00:00,"Plus de 1,5 but",0.8005,2026-11-26T16:46:39.655509+00:00,1.0
 Foot|N2|2026-11-27|MVV Maastricht|Jong PSV,Foot,2026-11-27T19:00:00+00:00,"Plus de 2,5 buts",0.5861,2026-11-26T16:46:39.655509+00:00,1.0
 Foot|N2|2026-11-27|MVV Maastricht|Jong PSV,Foot,2026-11-27T19:00:00+00:00,"Moins de 2,5 buts",0.4139,2026-11-26T16:46:39.655509+00:00,0.0
@@ -2904,14 +2904,14 @@ Foot|N2|2026-11-27|NAC Breda|FC Den Bosch,Foot,2026-11-27T19:00:00+00:00,"Moins 
 Foot|N2|2026-11-27|NAC Breda|FC Den Bosch,Foot,2026-11-27T19:00:00+00:00,Domicile marque,0.903,2026-11-26T16:46:39.655509+00:00,1.0
 Foot|N2|2026-11-27|NAC Breda|FC Den Bosch,Foot,2026-11-27T19:00:00+00:00,Extérieur marque,0.7036,2026-11-26T16:46:39.655509+00:00,1.0
 Foot|N2|2026-11-27|NAC Breda|FC Den Bosch,Foot,2026-11-27T19:00:00+00:00,Les deux équipes marquent,0.6305,2026-11-26T16:46:39.655509+00:00,1.0
-Foot|N2|2026-11-27|VVV-Venlo|RKC Waalwijk,Foot,2026-11-27T19:00:00+00:00,"Plus de 1,5 but",0.843,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|VVV-Venlo|RKC Waalwijk,Foot,2026-11-27T19:00:00+00:00,"Plus de 2,5 buts",0.6531,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|VVV-Venlo|RKC Waalwijk,Foot,2026-11-27T19:00:00+00:00,"Moins de 2,5 buts",0.3469,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|VVV-Venlo|RKC Waalwijk,Foot,2026-11-27T19:00:00+00:00,"Moins de 3,5 buts",0.5664,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|VVV-Venlo|RKC Waalwijk,Foot,2026-11-27T19:00:00+00:00,"Moins de 4,5 buts",0.751,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|VVV-Venlo|RKC Waalwijk,Foot,2026-11-27T19:00:00+00:00,Domicile marque,0.8268,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|VVV-Venlo|RKC Waalwijk,Foot,2026-11-27T19:00:00+00:00,Extérieur marque,0.8001,2026-11-26T16:46:39.655509+00:00,-1
-Foot|N2|2026-11-27|VVV-Venlo|RKC Waalwijk,Foot,2026-11-27T19:00:00+00:00,Les deux équipes marquent,0.6556,2026-11-26T16:46:39.655509+00:00,-1
+Foot|N2|2026-11-27|VVV-Venlo|RKC Waalwijk,Foot,2026-11-27T19:00:00+00:00,"Plus de 1,5 but",0.843,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|VVV-Venlo|RKC Waalwijk,Foot,2026-11-27T19:00:00+00:00,"Plus de 2,5 buts",0.6531,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|VVV-Venlo|RKC Waalwijk,Foot,2026-11-27T19:00:00+00:00,"Moins de 2,5 buts",0.3469,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|VVV-Venlo|RKC Waalwijk,Foot,2026-11-27T19:00:00+00:00,"Moins de 3,5 buts",0.5664,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|VVV-Venlo|RKC Waalwijk,Foot,2026-11-27T19:00:00+00:00,"Moins de 4,5 buts",0.751,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|VVV-Venlo|RKC Waalwijk,Foot,2026-11-27T19:00:00+00:00,Domicile marque,0.8268,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|VVV-Venlo|RKC Waalwijk,Foot,2026-11-27T19:00:00+00:00,Extérieur marque,0.8001,2026-11-26T16:46:39.655509+00:00,-1.0
+Foot|N2|2026-11-27|VVV-Venlo|RKC Waalwijk,Foot,2026-11-27T19:00:00+00:00,Les deux équipes marquent,0.6556,2026-11-26T16:46:39.655509+00:00,-1.0
 Foot|CDF|2026-11-27|Le Pays Du Valois|Valenciennes,Foot,2026-11-27T19:00:00+00:00,"Plus de 1,5 but",0.7109,2026-11-26T16:46:39.655509+00:00,1.0
 Foot|CDF|2026-11-27|Le Pays Du Valois|Valenciennes,Foot,2026-11-27T19:00:00+00:00,"Plus de 2,5 buts",0.4539,2026-11-26T16:46:39.655509+00:00,1.0
 Foot|CDF|2026-11-27|Le Pays Du Valois|Valenciennes,Foot,2026-11-27T19:00:00+00:00,"Moins de 2,5 buts",0.5461,2026-11-26T16:46:39.655509+00:00,0.0
@@ -3580,14 +3580,14 @@ Foot|G1|2026-11-28|Kifisia|Kalamata,Foot,2026-11-28T18:00:00+00:00,"Moins de 4,5
 Foot|G1|2026-11-28|Kifisia|Kalamata,Foot,2026-11-28T18:00:00+00:00,Domicile marque,0.8202,2026-11-27T06:34:10.579394+00:00,1.0
 Foot|G1|2026-11-28|Kifisia|Kalamata,Foot,2026-11-28T18:00:00+00:00,Extérieur marque,0.7478,2026-11-27T06:34:10.579394+00:00,1.0
 Foot|G1|2026-11-28|Kifisia|Kalamata,Foot,2026-11-28T18:00:00+00:00,Les deux équipes marquent,0.6358,2026-11-27T06:34:10.579394+00:00,1.0
-Foot|N2|2026-11-28|FC Emmen|Helmond Sport,Foot,2026-11-28T15:30:00+00:00,"Plus de 1,5 but",0.8629,2026-11-27T06:34:10.579394+00:00,
-Foot|N2|2026-11-28|FC Emmen|Helmond Sport,Foot,2026-11-28T15:30:00+00:00,"Plus de 2,5 buts",0.6864,2026-11-27T06:34:10.579394+00:00,
-Foot|N2|2026-11-28|FC Emmen|Helmond Sport,Foot,2026-11-28T15:30:00+00:00,"Moins de 2,5 buts",0.3136,2026-11-27T06:34:10.579394+00:00,
-Foot|N2|2026-11-28|FC Emmen|Helmond Sport,Foot,2026-11-28T15:30:00+00:00,"Moins de 3,5 buts",0.5281,2026-11-27T06:34:10.579394+00:00,
-Foot|N2|2026-11-28|FC Emmen|Helmond Sport,Foot,2026-11-28T15:30:00+00:00,"Moins de 4,5 buts",0.718,2026-11-27T06:34:10.579394+00:00,
-Foot|N2|2026-11-28|FC Emmen|Helmond Sport,Foot,2026-11-28T15:30:00+00:00,Domicile marque,0.8667,2026-11-27T06:34:10.579394+00:00,
-Foot|N2|2026-11-28|FC Emmen|Helmond Sport,Foot,2026-11-28T15:30:00+00:00,Extérieur marque,0.7822,2026-11-27T06:34:10.579394+00:00,
-Foot|N2|2026-11-28|FC Emmen|Helmond Sport,Foot,2026-11-28T15:30:00+00:00,Les deux équipes marquent,0.6726,2026-11-27T06:34:10.579394+00:00,
+Foot|N2|2026-11-28|FC Emmen|Helmond Sport,Foot,2026-11-28T15:30:00+00:00,"Plus de 1,5 but",0.8629,2026-11-27T06:34:10.579394+00:00,-1
+Foot|N2|2026-11-28|FC Emmen|Helmond Sport,Foot,2026-11-28T15:30:00+00:00,"Plus de 2,5 buts",0.6864,2026-11-27T06:34:10.579394+00:00,-1
+Foot|N2|2026-11-28|FC Emmen|Helmond Sport,Foot,2026-11-28T15:30:00+00:00,"Moins de 2,5 buts",0.3136,2026-11-27T06:34:10.579394+00:00,-1
+Foot|N2|2026-11-28|FC Emmen|Helmond Sport,Foot,2026-11-28T15:30:00+00:00,"Moins de 3,5 buts",0.5281,2026-11-27T06:34:10.579394+00:00,-1
+Foot|N2|2026-11-28|FC Emmen|Helmond Sport,Foot,2026-11-28T15:30:00+00:00,"Moins de 4,5 buts",0.718,2026-11-27T06:34:10.579394+00:00,-1
+Foot|N2|2026-11-28|FC Emmen|Helmond Sport,Foot,2026-11-28T15:30:00+00:00,Domicile marque,0.8667,2026-11-27T06:34:10.579394+00:00,-1
+Foot|N2|2026-11-28|FC Emmen|Helmond Sport,Foot,2026-11-28T15:30:00+00:00,Extérieur marque,0.7822,2026-11-27T06:34:10.579394+00:00,-1
+Foot|N2|2026-11-28|FC Emmen|Helmond Sport,Foot,2026-11-28T15:30:00+00:00,Les deux équipes marquent,0.6726,2026-11-27T06:34:10.579394+00:00,-1
 Foot|CDF|2026-11-28|Olympique Charleville Prix AM|Stade de Reims,Foot,2026-11-28T12:30:00+00:00,"Plus de 1,5 but",0.1452,2026-11-27T06:34:10.579394+00:00,1.0
 Foot|CDF|2026-11-28|Olympique Charleville Prix AM|Stade de Reims,Foot,2026-11-28T12:30:00+00:00,"Plus de 2,5 buts",0.0305,2026-11-27T06:34:10.579394+00:00,0.0
 Foot|CDF|2026-11-28|Olympique Charleville Prix AM|Stade de Reims,Foot,2026-11-28T12:30:00+00:00,"Moins de 2,5 buts",0.9695,2026-11-27T06:34:10.579394+00:00,1.0
@@ -4794,12 +4794,12 @@ Tennis|2026-11-30|Sonay Kartal|Barbora Palicova,Tennis,2026-11-30T05:00:00+00:00
 Tennis|2026-11-30|Sonay Kartal|Barbora Palicova,Tennis,2026-11-30T05:00:00+00:00,B gagne sans perdre de set,0.0649,2026-11-29T06:27:51.512445+00:00,0.0
 Tennis|2026-11-30|Sonay Kartal|Barbora Palicova,Tennis,2026-11-30T05:00:00+00:00,Match qui va au bout,0.2784,2026-11-29T06:27:51.512445+00:00,0.0
 Tennis|2026-11-30|Sonay Kartal|Barbora Palicova,Tennis,2026-11-30T05:00:00+00:00,A gagne le 1er set,0.7805,2026-11-29T06:27:51.512445+00:00,1.0
-Tennis|2026-11-30|Alice Tubello|Oceane Dodin,Tennis,2026-11-30T05:00:00+00:00,A gagne au moins un set,0.8726,2026-11-29T06:27:51.512445+00:00,0
-Tennis|2026-11-30|Alice Tubello|Oceane Dodin,Tennis,2026-11-30T05:00:00+00:00,B gagne au moins un set,0.475,2026-11-29T06:27:51.512445+00:00,1
-Tennis|2026-11-30|Alice Tubello|Oceane Dodin,Tennis,2026-11-30T05:00:00+00:00,A gagne sans perdre de set,0.525,2026-11-29T06:27:51.512445+00:00,0
-Tennis|2026-11-30|Alice Tubello|Oceane Dodin,Tennis,2026-11-30T05:00:00+00:00,B gagne sans perdre de set,0.1274,2026-11-29T06:27:51.512445+00:00,1
-Tennis|2026-11-30|Alice Tubello|Oceane Dodin,Tennis,2026-11-30T05:00:00+00:00,Match qui va au bout,0.3476,2026-11-29T06:27:51.512445+00:00,0
-Tennis|2026-11-30|Alice Tubello|Oceane Dodin,Tennis,2026-11-30T05:00:00+00:00,A gagne le 1er set,0.6861,2026-11-29T06:27:51.512445+00:00,0
+Tennis|2026-11-30|Alice Tubello|Oceane Dodin,Tennis,2026-11-30T05:00:00+00:00,A gagne au moins un set,0.8726,2026-11-29T06:27:51.512445+00:00,0.0
+Tennis|2026-11-30|Alice Tubello|Oceane Dodin,Tennis,2026-11-30T05:00:00+00:00,B gagne au moins un set,0.475,2026-11-29T06:27:51.512445+00:00,1.0
+Tennis|2026-11-30|Alice Tubello|Oceane Dodin,Tennis,2026-11-30T05:00:00+00:00,A gagne sans perdre de set,0.525,2026-11-29T06:27:51.512445+00:00,0.0
+Tennis|2026-11-30|Alice Tubello|Oceane Dodin,Tennis,2026-11-30T05:00:00+00:00,B gagne sans perdre de set,0.1274,2026-11-29T06:27:51.512445+00:00,1.0
+Tennis|2026-11-30|Alice Tubello|Oceane Dodin,Tennis,2026-11-30T05:00:00+00:00,Match qui va au bout,0.3476,2026-11-29T06:27:51.512445+00:00,0.0
+Tennis|2026-11-30|Alice Tubello|Oceane Dodin,Tennis,2026-11-30T05:00:00+00:00,A gagne le 1er set,0.6861,2026-11-29T06:27:51.512445+00:00,0.0
 Tennis|2026-11-30|Darya Astakhova|Zhang Shuai,Tennis,2026-11-30T05:00:00+00:00,A gagne au moins un set,0.5827,2026-11-29T06:27:51.512445+00:00,0.0
 Tennis|2026-11-30|Darya Astakhova|Zhang Shuai,Tennis,2026-11-30T05:00:00+00:00,B gagne au moins un set,0.8025,2026-11-29T06:27:51.512445+00:00,1.0
 Tennis|2026-11-30|Darya Astakhova|Zhang Shuai,Tennis,2026-11-30T05:00:00+00:00,A gagne sans perdre de set,0.1975,2026-11-29T06:27:51.512445+00:00,0.0
@@ -4900,22 +4900,22 @@ NBA|2026-12-01|Sacramento Kings|New Orleans Pelicans,NBA,2026-12-01T03:00:00+00:
 NBA|2026-12-01|Sacramento Kings|New Orleans Pelicans,NBA,2026-12-01T03:00:00+00:00,Total moins de 248.5 pts,0.7638,2026-11-29T16:29:34.050477+00:00,1.0
 NBA|2026-12-01|Sacramento Kings|New Orleans Pelicans,NBA,2026-12-01T03:00:00+00:00,Domicile plus de 105.5 pts,0.8064,2026-11-29T16:29:34.050477+00:00,0.0
 NBA|2026-12-01|Sacramento Kings|New Orleans Pelicans,NBA,2026-12-01T03:00:00+00:00,Extérieur plus de 107.5 pts,0.7962,2026-11-29T16:29:34.050477+00:00,1.0
-Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,2026-12-01T17:00:00+00:00,"Plus de 1,5 but",0.7496,2026-11-30T05:36:29.321189+00:00,1
-Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,2026-12-01T17:00:00+00:00,"Plus de 2,5 buts",0.5041,2026-11-30T05:36:29.321189+00:00,1
-Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,2026-12-01T17:00:00+00:00,"Moins de 2,5 buts",0.4959,2026-11-30T05:36:29.321189+00:00,0
-Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,2026-12-01T17:00:00+00:00,"Moins de 3,5 buts",0.7162,2026-11-30T05:36:29.321189+00:00,0
-Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,2026-12-01T17:00:00+00:00,"Moins de 4,5 buts",0.8643,2026-11-30T05:36:29.321189+00:00,0
-Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,2026-12-01T17:00:00+00:00,Domicile marque,0.8626,2026-11-30T05:36:29.321189+00:00,1
-Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,2026-12-01T17:00:00+00:00,Extérieur marque,0.5061,2026-11-30T05:36:29.321189+00:00,1
-Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,2026-12-01T17:00:00+00:00,Les deux équipes marquent,0.4366,2026-11-30T05:36:29.321189+00:00,1
-Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,2026-12-01T17:00:00+00:00,"Plus de 1,5 but",0.8823,2026-11-30T05:36:29.321189+00:00,1
-Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,2026-12-01T17:00:00+00:00,"Plus de 2,5 buts",0.7118,2026-11-30T05:36:29.321189+00:00,1
-Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,2026-12-01T17:00:00+00:00,"Moins de 2,5 buts",0.2882,2026-11-30T05:36:29.321189+00:00,0
-Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,2026-12-01T17:00:00+00:00,"Moins de 3,5 buts",0.4976,2026-11-30T05:36:29.321189+00:00,1
-Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,2026-12-01T17:00:00+00:00,"Moins de 4,5 buts",0.6905,2026-11-30T05:36:29.321189+00:00,1
-Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,2026-12-01T17:00:00+00:00,Domicile marque,0.9608,2026-11-30T05:36:29.321189+00:00,1
-Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,2026-12-01T17:00:00+00:00,Extérieur marque,0.3598,2026-11-30T05:36:29.321189+00:00,1
-Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,2026-12-01T17:00:00+00:00,Les deux équipes marquent,0.3456,2026-11-30T05:36:29.321189+00:00,1
+Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,2026-12-01T17:00:00+00:00,"Plus de 1,5 but",0.7496,2026-11-30T05:36:29.321189+00:00,1.0
+Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,2026-12-01T17:00:00+00:00,"Plus de 2,5 buts",0.5041,2026-11-30T05:36:29.321189+00:00,1.0
+Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,2026-12-01T17:00:00+00:00,"Moins de 2,5 buts",0.4959,2026-11-30T05:36:29.321189+00:00,0.0
+Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,2026-12-01T17:00:00+00:00,"Moins de 3,5 buts",0.7162,2026-11-30T05:36:29.321189+00:00,0.0
+Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,2026-12-01T17:00:00+00:00,"Moins de 4,5 buts",0.8643,2026-11-30T05:36:29.321189+00:00,0.0
+Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,2026-12-01T17:00:00+00:00,Domicile marque,0.8626,2026-11-30T05:36:29.321189+00:00,1.0
+Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,2026-12-01T17:00:00+00:00,Extérieur marque,0.5061,2026-11-30T05:36:29.321189+00:00,1.0
+Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,2026-12-01T17:00:00+00:00,Les deux équipes marquent,0.4366,2026-11-30T05:36:29.321189+00:00,1.0
+Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,2026-12-01T17:00:00+00:00,"Plus de 1,5 but",0.8823,2026-11-30T05:36:29.321189+00:00,1.0
+Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,2026-12-01T17:00:00+00:00,"Plus de 2,5 buts",0.7118,2026-11-30T05:36:29.321189+00:00,1.0
+Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,2026-12-01T17:00:00+00:00,"Moins de 2,5 buts",0.2882,2026-11-30T05:36:29.321189+00:00,0.0
+Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,2026-12-01T17:00:00+00:00,"Moins de 3,5 buts",0.4976,2026-11-30T05:36:29.321189+00:00,1.0
+Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,2026-12-01T17:00:00+00:00,"Moins de 4,5 buts",0.6905,2026-11-30T05:36:29.321189+00:00,1.0
+Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,2026-12-01T17:00:00+00:00,Domicile marque,0.9608,2026-11-30T05:36:29.321189+00:00,1.0
+Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,2026-12-01T17:00:00+00:00,Extérieur marque,0.3598,2026-11-30T05:36:29.321189+00:00,1.0
+Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,2026-12-01T17:00:00+00:00,Les deux équipes marquent,0.3456,2026-11-30T05:36:29.321189+00:00,1.0
 NBA|2026-12-01|Charlotte Hornets|Washington Wizards,NBA,2026-12-01T00:00:00+00:00,Total plus de 206.5 pts,0.783,2026-11-30T05:36:29.321189+00:00,1.0
 NBA|2026-12-01|Charlotte Hornets|Washington Wizards,NBA,2026-12-01T00:00:00+00:00,Total moins de 236.5 pts,0.7579,2026-11-30T05:36:29.321189+00:00,1.0
 NBA|2026-12-01|Charlotte Hornets|Washington Wizards,NBA,2026-12-01T00:00:00+00:00,Domicile plus de 102.5 pts,0.8005,2026-11-30T05:36:29.321189+00:00,1.0
@@ -4930,56 +4930,56 @@ NBA|2026-12-01|Sacramento Kings|New Orleans Pelicans,NBA,2026-12-01T03:00:00+00:
 NBA|2026-12-01|Sacramento Kings|New Orleans Pelicans,NBA,2026-12-01T03:00:00+00:00,Total moins de 244.5 pts,0.759,2026-11-30T05:36:29.321189+00:00,1.0
 NBA|2026-12-01|Sacramento Kings|New Orleans Pelicans,NBA,2026-12-01T03:00:00+00:00,Domicile plus de 104.5 pts,0.807,2026-11-30T05:36:29.321189+00:00,1.0
 NBA|2026-12-01|Sacramento Kings|New Orleans Pelicans,NBA,2026-12-01T03:00:00+00:00,Extérieur plus de 104.5 pts,0.8026,2026-11-30T05:36:29.321189+00:00,1.0
-Tennis|2026-12-01|Alice Tubello|Oceane Dodin,Tennis,2026-12-01T05:00:00+00:00,A gagne au moins un set,0.8725,2026-11-30T05:36:29.321189+00:00,0
-Tennis|2026-12-01|Alice Tubello|Oceane Dodin,Tennis,2026-12-01T05:00:00+00:00,B gagne au moins un set,0.4752,2026-11-30T05:36:29.321189+00:00,1
-Tennis|2026-12-01|Alice Tubello|Oceane Dodin,Tennis,2026-12-01T05:00:00+00:00,A gagne sans perdre de set,0.5248,2026-11-30T05:36:29.321189+00:00,0
-Tennis|2026-12-01|Alice Tubello|Oceane Dodin,Tennis,2026-12-01T05:00:00+00:00,B gagne sans perdre de set,0.1275,2026-11-30T05:36:29.321189+00:00,1
-Tennis|2026-12-01|Alice Tubello|Oceane Dodin,Tennis,2026-12-01T05:00:00+00:00,Match qui va au bout,0.3477,2026-11-30T05:36:29.321189+00:00,0
-Tennis|2026-12-01|Alice Tubello|Oceane Dodin,Tennis,2026-12-01T05:00:00+00:00,A gagne le 1er set,0.6859,2026-11-30T05:36:29.321189+00:00,0
-Tennis|2026-12-01|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-01T05:00:00+00:00,A gagne au moins un set,0.7051,2026-11-30T05:36:29.321189+00:00,
-Tennis|2026-12-01|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-01T05:00:00+00:00,B gagne au moins un set,0.6961,2026-11-30T05:36:29.321189+00:00,
-Tennis|2026-12-01|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-01T05:00:00+00:00,A gagne sans perdre de set,0.3039,2026-11-30T05:36:29.321189+00:00,
-Tennis|2026-12-01|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-01T05:00:00+00:00,B gagne sans perdre de set,0.2949,2026-11-30T05:36:29.321189+00:00,
-Tennis|2026-12-01|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-01T05:00:00+00:00,Match qui va au bout,0.4013,2026-11-30T05:36:29.321189+00:00,
-Tennis|2026-12-01|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-01T05:00:00+00:00,A gagne le 1er set,0.5042,2026-11-30T05:36:29.321189+00:00,
+Tennis|2026-12-01|Alice Tubello|Oceane Dodin,Tennis,2026-12-01T05:00:00+00:00,A gagne au moins un set,0.8725,2026-11-30T05:36:29.321189+00:00,0.0
+Tennis|2026-12-01|Alice Tubello|Oceane Dodin,Tennis,2026-12-01T05:00:00+00:00,B gagne au moins un set,0.4752,2026-11-30T05:36:29.321189+00:00,1.0
+Tennis|2026-12-01|Alice Tubello|Oceane Dodin,Tennis,2026-12-01T05:00:00+00:00,A gagne sans perdre de set,0.5248,2026-11-30T05:36:29.321189+00:00,0.0
+Tennis|2026-12-01|Alice Tubello|Oceane Dodin,Tennis,2026-12-01T05:00:00+00:00,B gagne sans perdre de set,0.1275,2026-11-30T05:36:29.321189+00:00,1.0
+Tennis|2026-12-01|Alice Tubello|Oceane Dodin,Tennis,2026-12-01T05:00:00+00:00,Match qui va au bout,0.3477,2026-11-30T05:36:29.321189+00:00,0.0
+Tennis|2026-12-01|Alice Tubello|Oceane Dodin,Tennis,2026-12-01T05:00:00+00:00,A gagne le 1er set,0.6859,2026-11-30T05:36:29.321189+00:00,0.0
+Tennis|2026-12-01|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-01T05:00:00+00:00,A gagne au moins un set,0.7051,2026-11-30T05:36:29.321189+00:00,1
+Tennis|2026-12-01|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-01T05:00:00+00:00,B gagne au moins un set,0.6961,2026-11-30T05:36:29.321189+00:00,0
+Tennis|2026-12-01|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-01T05:00:00+00:00,A gagne sans perdre de set,0.3039,2026-11-30T05:36:29.321189+00:00,1
+Tennis|2026-12-01|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-01T05:00:00+00:00,B gagne sans perdre de set,0.2949,2026-11-30T05:36:29.321189+00:00,0
+Tennis|2026-12-01|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-01T05:00:00+00:00,Match qui va au bout,0.4013,2026-11-30T05:36:29.321189+00:00,0
+Tennis|2026-12-01|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-01T05:00:00+00:00,A gagne le 1er set,0.5042,2026-11-30T05:36:29.321189+00:00,1
 Tennis|2026-12-01|Anastasia Zolotareva|Laura Samson,Tennis,2026-12-01T05:00:00+00:00,A gagne au moins un set,0.5276,2026-11-30T05:36:29.321189+00:00,
 Tennis|2026-12-01|Anastasia Zolotareva|Laura Samson,Tennis,2026-12-01T05:00:00+00:00,B gagne au moins un set,0.8408,2026-11-30T05:36:29.321189+00:00,
 Tennis|2026-12-01|Anastasia Zolotareva|Laura Samson,Tennis,2026-12-01T05:00:00+00:00,A gagne sans perdre de set,0.1592,2026-11-30T05:36:29.321189+00:00,
 Tennis|2026-12-01|Anastasia Zolotareva|Laura Samson,Tennis,2026-12-01T05:00:00+00:00,B gagne sans perdre de set,0.4724,2026-11-30T05:36:29.321189+00:00,
 Tennis|2026-12-01|Anastasia Zolotareva|Laura Samson,Tennis,2026-12-01T05:00:00+00:00,Match qui va au bout,0.3683,2026-11-30T05:36:29.321189+00:00,
 Tennis|2026-12-01|Anastasia Zolotareva|Laura Samson,Tennis,2026-12-01T05:00:00+00:00,A gagne le 1er set,0.354,2026-11-30T05:36:29.321189+00:00,
-Foot|CDR|2026-12-01|Reus FC Reddis|Racing Santander,Foot,2026-12-01T18:00:00+00:00,"Plus de 1,5 but",0.6574,2026-11-30T06:55:13.980054+00:00,1
-Foot|CDR|2026-12-01|Reus FC Reddis|Racing Santander,Foot,2026-12-01T18:00:00+00:00,"Plus de 2,5 buts",0.3905,2026-11-30T06:55:13.980054+00:00,1
-Foot|CDR|2026-12-01|Reus FC Reddis|Racing Santander,Foot,2026-12-01T18:00:00+00:00,"Moins de 2,5 buts",0.6095,2026-11-30T06:55:13.980054+00:00,0
-Foot|CDR|2026-12-01|Reus FC Reddis|Racing Santander,Foot,2026-12-01T18:00:00+00:00,"Moins de 3,5 buts",0.8095,2026-11-30T06:55:13.980054+00:00,0
-Foot|CDR|2026-12-01|Reus FC Reddis|Racing Santander,Foot,2026-12-01T18:00:00+00:00,"Moins de 4,5 buts",0.922,2026-11-30T06:55:13.980054+00:00,1
-Foot|CDR|2026-12-01|Reus FC Reddis|Racing Santander,Foot,2026-12-01T18:00:00+00:00,Domicile marque,0.7784,2026-11-30T06:55:13.980054+00:00,1
-Foot|CDR|2026-12-01|Reus FC Reddis|Racing Santander,Foot,2026-12-01T18:00:00+00:00,Extérieur marque,0.5242,2026-11-30T06:55:13.980054+00:00,1
-Foot|CDR|2026-12-01|Reus FC Reddis|Racing Santander,Foot,2026-12-01T18:00:00+00:00,Les deux équipes marquent,0.408,2026-11-30T06:55:13.980054+00:00,1
-Foot|CDR|2026-12-01|Antequera CF|Levante,Foot,2026-12-01T18:00:00+00:00,"Plus de 1,5 but",0.7669,2026-11-30T06:55:13.980054+00:00,1
-Foot|CDR|2026-12-01|Antequera CF|Levante,Foot,2026-12-01T18:00:00+00:00,"Plus de 2,5 buts",0.5277,2026-11-30T06:55:13.980054+00:00,0
-Foot|CDR|2026-12-01|Antequera CF|Levante,Foot,2026-12-01T18:00:00+00:00,"Moins de 2,5 buts",0.4723,2026-11-30T06:55:13.980054+00:00,1
-Foot|CDR|2026-12-01|Antequera CF|Levante,Foot,2026-12-01T18:00:00+00:00,"Moins de 3,5 buts",0.6946,2026-11-30T06:55:13.980054+00:00,1
-Foot|CDR|2026-12-01|Antequera CF|Levante,Foot,2026-12-01T18:00:00+00:00,"Moins de 4,5 buts",0.8495,2026-11-30T06:55:13.980054+00:00,1
-Foot|CDR|2026-12-01|Antequera CF|Levante,Foot,2026-12-01T18:00:00+00:00,Domicile marque,0.4759,2026-11-30T06:55:13.980054+00:00,1
-Foot|CDR|2026-12-01|Antequera CF|Levante,Foot,2026-12-01T18:00:00+00:00,Extérieur marque,0.8826,2026-11-30T06:55:13.980054+00:00,0
-Foot|CDR|2026-12-01|Antequera CF|Levante,Foot,2026-12-01T18:00:00+00:00,Les deux équipes marquent,0.42,2026-11-30T06:55:13.980054+00:00,0
-Foot|CDR|2026-12-01|Huesca|Girona,Foot,2026-12-01T18:30:00+00:00,"Plus de 1,5 but",0.7076,2026-11-30T06:55:13.980054+00:00,1
-Foot|CDR|2026-12-01|Huesca|Girona,Foot,2026-12-01T18:30:00+00:00,"Plus de 2,5 buts",0.4498,2026-11-30T06:55:13.980054+00:00,1
-Foot|CDR|2026-12-01|Huesca|Girona,Foot,2026-12-01T18:30:00+00:00,"Moins de 2,5 buts",0.5502,2026-11-30T06:55:13.980054+00:00,0
-Foot|CDR|2026-12-01|Huesca|Girona,Foot,2026-12-01T18:30:00+00:00,"Moins de 3,5 buts",0.7628,2026-11-30T06:55:13.980054+00:00,0
-Foot|CDR|2026-12-01|Huesca|Girona,Foot,2026-12-01T18:30:00+00:00,"Moins de 4,5 buts",0.8944,2026-11-30T06:55:13.980054+00:00,0
-Foot|CDR|2026-12-01|Huesca|Girona,Foot,2026-12-01T18:30:00+00:00,Domicile marque,0.588,2026-11-30T06:55:13.980054+00:00,1
-Foot|CDR|2026-12-01|Huesca|Girona,Foot,2026-12-01T18:30:00+00:00,Extérieur marque,0.7958,2026-11-30T06:55:13.980054+00:00,1
-Foot|CDR|2026-12-01|Huesca|Girona,Foot,2026-12-01T18:30:00+00:00,Les deux équipes marquent,0.4679,2026-11-30T06:55:13.980054+00:00,1
-Foot|KNVB|2026-12-01|RKC Waalwijk|SC Cambuur,Foot,2026-12-01T17:45:00+00:00,"Plus de 1,5 but",0.9265,2026-11-30T06:55:13.980054+00:00,1
-Foot|KNVB|2026-12-01|RKC Waalwijk|SC Cambuur,Foot,2026-12-01T17:45:00+00:00,"Plus de 2,5 buts",0.7993,2026-11-30T06:55:13.980054+00:00,1
-Foot|KNVB|2026-12-01|RKC Waalwijk|SC Cambuur,Foot,2026-12-01T17:45:00+00:00,"Moins de 2,5 buts",0.2007,2026-11-30T06:55:13.980054+00:00,0
-Foot|KNVB|2026-12-01|RKC Waalwijk|SC Cambuur,Foot,2026-12-01T17:45:00+00:00,"Moins de 3,5 buts",0.382,2026-11-30T06:55:13.980054+00:00,1
-Foot|KNVB|2026-12-01|RKC Waalwijk|SC Cambuur,Foot,2026-12-01T17:45:00+00:00,"Moins de 4,5 buts",0.5756,2026-11-30T06:55:13.980054+00:00,1
-Foot|KNVB|2026-12-01|RKC Waalwijk|SC Cambuur,Foot,2026-12-01T17:45:00+00:00,Domicile marque,0.7503,2026-11-30T06:55:13.980054+00:00,1
-Foot|KNVB|2026-12-01|RKC Waalwijk|SC Cambuur,Foot,2026-12-01T17:45:00+00:00,Extérieur marque,0.9442,2026-11-30T06:55:13.980054+00:00,1
-Foot|KNVB|2026-12-01|RKC Waalwijk|SC Cambuur,Foot,2026-12-01T17:45:00+00:00,Les deux équipes marquent,0.7084,2026-11-30T06:55:13.980054+00:00,1
+Foot|CDR|2026-12-01|Reus FC Reddis|Racing Santander,Foot,2026-12-01T18:00:00+00:00,"Plus de 1,5 but",0.6574,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|CDR|2026-12-01|Reus FC Reddis|Racing Santander,Foot,2026-12-01T18:00:00+00:00,"Plus de 2,5 buts",0.3905,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|CDR|2026-12-01|Reus FC Reddis|Racing Santander,Foot,2026-12-01T18:00:00+00:00,"Moins de 2,5 buts",0.6095,2026-11-30T06:55:13.980054+00:00,0.0
+Foot|CDR|2026-12-01|Reus FC Reddis|Racing Santander,Foot,2026-12-01T18:00:00+00:00,"Moins de 3,5 buts",0.8095,2026-11-30T06:55:13.980054+00:00,0.0
+Foot|CDR|2026-12-01|Reus FC Reddis|Racing Santander,Foot,2026-12-01T18:00:00+00:00,"Moins de 4,5 buts",0.922,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|CDR|2026-12-01|Reus FC Reddis|Racing Santander,Foot,2026-12-01T18:00:00+00:00,Domicile marque,0.7784,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|CDR|2026-12-01|Reus FC Reddis|Racing Santander,Foot,2026-12-01T18:00:00+00:00,Extérieur marque,0.5242,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|CDR|2026-12-01|Reus FC Reddis|Racing Santander,Foot,2026-12-01T18:00:00+00:00,Les deux équipes marquent,0.408,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|CDR|2026-12-01|Antequera CF|Levante,Foot,2026-12-01T18:00:00+00:00,"Plus de 1,5 but",0.7669,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|CDR|2026-12-01|Antequera CF|Levante,Foot,2026-12-01T18:00:00+00:00,"Plus de 2,5 buts",0.5277,2026-11-30T06:55:13.980054+00:00,0.0
+Foot|CDR|2026-12-01|Antequera CF|Levante,Foot,2026-12-01T18:00:00+00:00,"Moins de 2,5 buts",0.4723,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|CDR|2026-12-01|Antequera CF|Levante,Foot,2026-12-01T18:00:00+00:00,"Moins de 3,5 buts",0.6946,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|CDR|2026-12-01|Antequera CF|Levante,Foot,2026-12-01T18:00:00+00:00,"Moins de 4,5 buts",0.8495,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|CDR|2026-12-01|Antequera CF|Levante,Foot,2026-12-01T18:00:00+00:00,Domicile marque,0.4759,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|CDR|2026-12-01|Antequera CF|Levante,Foot,2026-12-01T18:00:00+00:00,Extérieur marque,0.8826,2026-11-30T06:55:13.980054+00:00,0.0
+Foot|CDR|2026-12-01|Antequera CF|Levante,Foot,2026-12-01T18:00:00+00:00,Les deux équipes marquent,0.42,2026-11-30T06:55:13.980054+00:00,0.0
+Foot|CDR|2026-12-01|Huesca|Girona,Foot,2026-12-01T18:30:00+00:00,"Plus de 1,5 but",0.7076,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|CDR|2026-12-01|Huesca|Girona,Foot,2026-12-01T18:30:00+00:00,"Plus de 2,5 buts",0.4498,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|CDR|2026-12-01|Huesca|Girona,Foot,2026-12-01T18:30:00+00:00,"Moins de 2,5 buts",0.5502,2026-11-30T06:55:13.980054+00:00,0.0
+Foot|CDR|2026-12-01|Huesca|Girona,Foot,2026-12-01T18:30:00+00:00,"Moins de 3,5 buts",0.7628,2026-11-30T06:55:13.980054+00:00,0.0
+Foot|CDR|2026-12-01|Huesca|Girona,Foot,2026-12-01T18:30:00+00:00,"Moins de 4,5 buts",0.8944,2026-11-30T06:55:13.980054+00:00,0.0
+Foot|CDR|2026-12-01|Huesca|Girona,Foot,2026-12-01T18:30:00+00:00,Domicile marque,0.588,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|CDR|2026-12-01|Huesca|Girona,Foot,2026-12-01T18:30:00+00:00,Extérieur marque,0.7958,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|CDR|2026-12-01|Huesca|Girona,Foot,2026-12-01T18:30:00+00:00,Les deux équipes marquent,0.4679,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|KNVB|2026-12-01|RKC Waalwijk|SC Cambuur,Foot,2026-12-01T17:45:00+00:00,"Plus de 1,5 but",0.9265,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|KNVB|2026-12-01|RKC Waalwijk|SC Cambuur,Foot,2026-12-01T17:45:00+00:00,"Plus de 2,5 buts",0.7993,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|KNVB|2026-12-01|RKC Waalwijk|SC Cambuur,Foot,2026-12-01T17:45:00+00:00,"Moins de 2,5 buts",0.2007,2026-11-30T06:55:13.980054+00:00,0.0
+Foot|KNVB|2026-12-01|RKC Waalwijk|SC Cambuur,Foot,2026-12-01T17:45:00+00:00,"Moins de 3,5 buts",0.382,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|KNVB|2026-12-01|RKC Waalwijk|SC Cambuur,Foot,2026-12-01T17:45:00+00:00,"Moins de 4,5 buts",0.5756,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|KNVB|2026-12-01|RKC Waalwijk|SC Cambuur,Foot,2026-12-01T17:45:00+00:00,Domicile marque,0.7503,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|KNVB|2026-12-01|RKC Waalwijk|SC Cambuur,Foot,2026-12-01T17:45:00+00:00,Extérieur marque,0.9442,2026-11-30T06:55:13.980054+00:00,1.0
+Foot|KNVB|2026-12-01|RKC Waalwijk|SC Cambuur,Foot,2026-12-01T17:45:00+00:00,Les deux équipes marquent,0.7084,2026-11-30T06:55:13.980054+00:00,1.0
 Foot|E0|2026-12-01|Coventry|Ipswich,Foot,2026-12-01T20:00:00+00:00,"Plus de 1,5 but",0.8585,2026-11-30T16:42:27.389201+00:00,
 Foot|E0|2026-12-01|Coventry|Ipswich,Foot,2026-12-01T20:00:00+00:00,"Plus de 2,5 buts",0.6584,2026-11-30T16:42:27.389201+00:00,
 Foot|E0|2026-12-01|Coventry|Ipswich,Foot,2026-12-01T20:00:00+00:00,"Moins de 2,5 buts",0.3416,2026-11-30T16:42:27.389201+00:00,
@@ -5188,126 +5188,126 @@ Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,"Moins de 4,5 buts
 Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,Domicile marque,0.7347,2026-11-30T16:42:27.389201+00:00,
 Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,Extérieur marque,0.724,2026-11-30T16:42:27.389201+00:00,
 Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,Les deux équipes marquent,0.5558,2026-11-30T16:42:27.389201+00:00,
-Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,"Plus de 1,5 but",0.7554,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,"Plus de 2,5 buts",0.5119,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,"Moins de 2,5 buts",0.4881,2026-11-30T16:42:27.389201+00:00,0
-Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,"Moins de 3,5 buts",0.7091,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,"Moins de 4,5 buts",0.8595,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,Domicile marque,0.6233,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,Extérieur marque,0.8256,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,Les deux équipes marquent,0.5146,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,2026-12-01T19:00:00+00:00,"Plus de 1,5 but",0.7285,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,2026-12-01T19:00:00+00:00,"Plus de 2,5 buts",0.4762,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,2026-12-01T19:00:00+00:00,"Moins de 2,5 buts",0.5238,2026-11-30T16:42:27.389201+00:00,0
-Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,2026-12-01T19:00:00+00:00,"Moins de 3,5 buts",0.7406,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,2026-12-01T19:00:00+00:00,"Moins de 4,5 buts",0.8804,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,2026-12-01T19:00:00+00:00,Domicile marque,0.7125,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,2026-12-01T19:00:00+00:00,Extérieur marque,0.7361,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,2026-12-01T19:00:00+00:00,Les deux équipes marquent,0.5245,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,2026-12-01T20:00:00+00:00,"Plus de 1,5 but",0.7598,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,2026-12-01T20:00:00+00:00,"Plus de 2,5 buts",0.5179,2026-11-30T16:42:27.389201+00:00,0
-Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,2026-12-01T20:00:00+00:00,"Moins de 2,5 buts",0.4821,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,2026-12-01T20:00:00+00:00,"Moins de 3,5 buts",0.7036,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,2026-12-01T20:00:00+00:00,"Moins de 4,5 buts",0.8558,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,2026-12-01T20:00:00+00:00,Domicile marque,0.4505,2026-11-30T16:42:27.389201+00:00,0
-Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,2026-12-01T20:00:00+00:00,Extérieur marque,0.8834,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,2026-12-01T20:00:00+00:00,Les deux équipes marquent,0.398,2026-11-30T16:42:27.389201+00:00,0
-Foot|CDR|2026-12-01|Gimnástica Torrelavega|Alavés,Foot,2026-12-01T20:00:00+00:00,"Plus de 1,5 but",0.744,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Gimnástica Torrelavega|Alavés,Foot,2026-12-01T20:00:00+00:00,"Plus de 2,5 buts",0.4965,2026-11-30T16:42:27.389201+00:00,0
-Foot|CDR|2026-12-01|Gimnástica Torrelavega|Alavés,Foot,2026-12-01T20:00:00+00:00,"Moins de 2,5 buts",0.5035,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Gimnástica Torrelavega|Alavés,Foot,2026-12-01T20:00:00+00:00,"Moins de 3,5 buts",0.7229,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Gimnástica Torrelavega|Alavés,Foot,2026-12-01T20:00:00+00:00,"Moins de 4,5 buts",0.8688,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Gimnástica Torrelavega|Alavés,Foot,2026-12-01T20:00:00+00:00,Domicile marque,0.4315,2026-11-30T16:42:27.389201+00:00,0
-Foot|CDR|2026-12-01|Gimnástica Torrelavega|Alavés,Foot,2026-12-01T20:00:00+00:00,Extérieur marque,0.877,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|Gimnástica Torrelavega|Alavés,Foot,2026-12-01T20:00:00+00:00,Les deux équipes marquent,0.3784,2026-11-30T16:42:27.389201+00:00,0
-Foot|CDR|2026-12-01|FC Cartagena|Elche,Foot,2026-12-01T20:00:00+00:00,"Plus de 1,5 but",0.7941,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|FC Cartagena|Elche,Foot,2026-12-01T20:00:00+00:00,"Plus de 2,5 buts",0.5667,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|FC Cartagena|Elche,Foot,2026-12-01T20:00:00+00:00,"Moins de 2,5 buts",0.4333,2026-11-30T16:42:27.389201+00:00,0
-Foot|CDR|2026-12-01|FC Cartagena|Elche,Foot,2026-12-01T20:00:00+00:00,"Moins de 3,5 buts",0.6573,2026-11-30T16:42:27.389201+00:00,0
-Foot|CDR|2026-12-01|FC Cartagena|Elche,Foot,2026-12-01T20:00:00+00:00,"Moins de 4,5 buts",0.8227,2026-11-30T16:42:27.389201+00:00,0
-Foot|CDR|2026-12-01|FC Cartagena|Elche,Foot,2026-12-01T20:00:00+00:00,Domicile marque,0.5148,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|FC Cartagena|Elche,Foot,2026-12-01T20:00:00+00:00,Extérieur marque,0.8927,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|FC Cartagena|Elche,Foot,2026-12-01T20:00:00+00:00,Les deux équipes marquent,0.4595,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|CE Europa|Rayo Vallecano,Foot,2026-12-01T20:00:00+00:00,"Plus de 1,5 but",0.7203,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|CE Europa|Rayo Vallecano,Foot,2026-12-01T20:00:00+00:00,"Plus de 2,5 buts",0.4658,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|CE Europa|Rayo Vallecano,Foot,2026-12-01T20:00:00+00:00,"Moins de 2,5 buts",0.5342,2026-11-30T16:42:27.389201+00:00,0
-Foot|CDR|2026-12-01|CE Europa|Rayo Vallecano,Foot,2026-12-01T20:00:00+00:00,"Moins de 3,5 buts",0.7495,2026-11-30T16:42:27.389201+00:00,0
-Foot|CDR|2026-12-01|CE Europa|Rayo Vallecano,Foot,2026-12-01T20:00:00+00:00,"Moins de 4,5 buts",0.8861,2026-11-30T16:42:27.389201+00:00,0
-Foot|CDR|2026-12-01|CE Europa|Rayo Vallecano,Foot,2026-12-01T20:00:00+00:00,Domicile marque,0.4191,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|CE Europa|Rayo Vallecano,Foot,2026-12-01T20:00:00+00:00,Extérieur marque,0.8639,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|CE Europa|Rayo Vallecano,Foot,2026-12-01T20:00:00+00:00,Les deux équipes marquent,0.3621,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|CD Extremadura|Real Betis,Foot,2026-12-01T20:00:00+00:00,"Plus de 1,5 but",0.8112,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|CD Extremadura|Real Betis,Foot,2026-12-01T20:00:00+00:00,"Plus de 2,5 buts",0.5924,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|CD Extremadura|Real Betis,Foot,2026-12-01T20:00:00+00:00,"Moins de 2,5 buts",0.4076,2026-11-30T16:42:27.389201+00:00,0
-Foot|CDR|2026-12-01|CD Extremadura|Real Betis,Foot,2026-12-01T20:00:00+00:00,"Moins de 3,5 buts",0.6314,2026-11-30T16:42:27.389201+00:00,0
-Foot|CDR|2026-12-01|CD Extremadura|Real Betis,Foot,2026-12-01T20:00:00+00:00,"Moins de 4,5 buts",0.8033,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|CD Extremadura|Real Betis,Foot,2026-12-01T20:00:00+00:00,Domicile marque,0.4016,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|CD Extremadura|Real Betis,Foot,2026-12-01T20:00:00+00:00,Extérieur marque,0.9225,2026-11-30T16:42:27.389201+00:00,1
-Foot|CDR|2026-12-01|CD Extremadura|Real Betis,Foot,2026-12-01T20:00:00+00:00,Les deux équipes marquent,0.3704,2026-11-30T16:42:27.389201+00:00,1
-Foot|CIT|2026-12-01|Internazionale|Genoa,Foot,2026-12-01T20:00:00+00:00,"Plus de 1,5 but",0.8136,2026-11-30T16:42:27.389201+00:00,0
-Foot|CIT|2026-12-01|Internazionale|Genoa,Foot,2026-12-01T20:00:00+00:00,"Plus de 2,5 buts",0.5963,2026-11-30T16:42:27.389201+00:00,0
-Foot|CIT|2026-12-01|Internazionale|Genoa,Foot,2026-12-01T20:00:00+00:00,"Moins de 2,5 buts",0.4037,2026-11-30T16:42:27.389201+00:00,1
-Foot|CIT|2026-12-01|Internazionale|Genoa,Foot,2026-12-01T20:00:00+00:00,"Moins de 3,5 buts",0.6275,2026-11-30T16:42:27.389201+00:00,1
-Foot|CIT|2026-12-01|Internazionale|Genoa,Foot,2026-12-01T20:00:00+00:00,"Moins de 4,5 buts",0.8003,2026-11-30T16:42:27.389201+00:00,1
-Foot|CIT|2026-12-01|Internazionale|Genoa,Foot,2026-12-01T20:00:00+00:00,Domicile marque,0.9076,2026-11-30T16:42:27.389201+00:00,1
-Foot|CIT|2026-12-01|Internazionale|Genoa,Foot,2026-12-01T20:00:00+00:00,Extérieur marque,0.5067,2026-11-30T16:42:27.389201+00:00,0
-Foot|CIT|2026-12-01|Internazionale|Genoa,Foot,2026-12-01T20:00:00+00:00,Les deux équipes marquent,0.4599,2026-11-30T16:42:27.389201+00:00,0
-Foot|DFB|2026-12-01|Bayern Munich|Hertha Berlin,Foot,2026-12-01T19:45:00+00:00,"Plus de 1,5 but",0.9688,2026-11-30T16:42:27.389201+00:00,1
-Foot|DFB|2026-12-01|Bayern Munich|Hertha Berlin,Foot,2026-12-01T19:45:00+00:00,"Plus de 2,5 buts",0.8988,2026-11-30T16:42:27.389201+00:00,1
-Foot|DFB|2026-12-01|Bayern Munich|Hertha Berlin,Foot,2026-12-01T19:45:00+00:00,"Moins de 2,5 buts",0.1012,2026-11-30T16:42:27.389201+00:00,0
-Foot|DFB|2026-12-01|Bayern Munich|Hertha Berlin,Foot,2026-12-01T19:45:00+00:00,"Moins de 3,5 buts",0.2254,2026-11-30T16:42:27.389201+00:00,0
-Foot|DFB|2026-12-01|Bayern Munich|Hertha Berlin,Foot,2026-12-01T19:45:00+00:00,"Moins de 4,5 buts",0.3909,2026-11-30T16:42:27.389201+00:00,0
-Foot|DFB|2026-12-01|Bayern Munich|Hertha Berlin,Foot,2026-12-01T19:45:00+00:00,Domicile marque,0.9933,2026-11-30T16:42:27.389201+00:00,1
-Foot|DFB|2026-12-01|Bayern Munich|Hertha Berlin,Foot,2026-12-01T19:45:00+00:00,Extérieur marque,0.2639,2026-11-30T16:42:27.389201+00:00,1
-Foot|DFB|2026-12-01|Bayern Munich|Hertha Berlin,Foot,2026-12-01T19:45:00+00:00,Les deux équipes marquent,0.2622,2026-11-30T16:42:27.389201+00:00,1
-Foot|DFB|2026-12-01|Borussia Mönchengladbach|SV Darmstadt 98,Foot,2026-12-01T19:45:00+00:00,"Plus de 1,5 but",0.6505,2026-11-30T16:42:27.389201+00:00,1
-Foot|DFB|2026-12-01|Borussia Mönchengladbach|SV Darmstadt 98,Foot,2026-12-01T19:45:00+00:00,"Plus de 2,5 buts",0.3829,2026-11-30T16:42:27.389201+00:00,1
-Foot|DFB|2026-12-01|Borussia Mönchengladbach|SV Darmstadt 98,Foot,2026-12-01T19:45:00+00:00,"Moins de 2,5 buts",0.6171,2026-11-30T16:42:27.389201+00:00,0
-Foot|DFB|2026-12-01|Borussia Mönchengladbach|SV Darmstadt 98,Foot,2026-12-01T19:45:00+00:00,"Moins de 3,5 buts",0.8152,2026-11-30T16:42:27.389201+00:00,1
-Foot|DFB|2026-12-01|Borussia Mönchengladbach|SV Darmstadt 98,Foot,2026-12-01T19:45:00+00:00,"Moins de 4,5 buts",0.9252,2026-11-30T16:42:27.389201+00:00,1
-Foot|DFB|2026-12-01|Borussia Mönchengladbach|SV Darmstadt 98,Foot,2026-12-01T19:45:00+00:00,Domicile marque,0.7071,2026-11-30T16:42:27.389201+00:00,1
-Foot|DFB|2026-12-01|Borussia Mönchengladbach|SV Darmstadt 98,Foot,2026-12-01T19:45:00+00:00,Extérieur marque,0.6295,2026-11-30T16:42:27.389201+00:00,1
-Foot|DFB|2026-12-01|Borussia Mönchengladbach|SV Darmstadt 98,Foot,2026-12-01T19:45:00+00:00,Les deux équipes marquent,0.4451,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|AFC|Purmersteijn,Foot,2026-12-01T19:00:00+00:00,"Plus de 1,5 but",0.6426,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|AFC|Purmersteijn,Foot,2026-12-01T19:00:00+00:00,"Plus de 2,5 buts",0.3742,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|AFC|Purmersteijn,Foot,2026-12-01T19:00:00+00:00,"Moins de 2,5 buts",0.6258,2026-11-30T16:42:27.389201+00:00,0
-Foot|KNVB|2026-12-01|AFC|Purmersteijn,Foot,2026-12-01T19:00:00+00:00,"Moins de 3,5 buts",0.8216,2026-11-30T16:42:27.389201+00:00,0
-Foot|KNVB|2026-12-01|AFC|Purmersteijn,Foot,2026-12-01T19:00:00+00:00,"Moins de 4,5 buts",0.9288,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|AFC|Purmersteijn,Foot,2026-12-01T19:00:00+00:00,Domicile marque,0.7018,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|AFC|Purmersteijn,Foot,2026-12-01T19:00:00+00:00,Extérieur marque,0.624,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|AFC|Purmersteijn,Foot,2026-12-01T19:00:00+00:00,Les deux équipes marquent,0.438,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Almere City|VVSB,Foot,2026-12-01T19:00:00+00:00,"Plus de 1,5 but",0.7577,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Almere City|VVSB,Foot,2026-12-01T19:00:00+00:00,"Plus de 2,5 buts",0.5151,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Almere City|VVSB,Foot,2026-12-01T19:00:00+00:00,"Moins de 2,5 buts",0.4849,2026-11-30T16:42:27.389201+00:00,0
-Foot|KNVB|2026-12-01|Almere City|VVSB,Foot,2026-12-01T19:00:00+00:00,"Moins de 3,5 buts",0.7062,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Almere City|VVSB,Foot,2026-12-01T19:00:00+00:00,"Moins de 4,5 buts",0.8575,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Almere City|VVSB,Foot,2026-12-01T19:00:00+00:00,Domicile marque,0.8177,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Almere City|VVSB,Foot,2026-12-01T19:00:00+00:00,Extérieur marque,0.6443,2026-11-30T16:42:27.389201+00:00,0
-Foot|KNVB|2026-12-01|Almere City|VVSB,Foot,2026-12-01T19:00:00+00:00,Les deux équipes marquent,0.5268,2026-11-30T16:42:27.389201+00:00,0
-Foot|KNVB|2026-12-01|NAC Breda|SC Genemuiden,Foot,2026-12-01T19:00:00+00:00,"Plus de 1,5 but",0.728,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|NAC Breda|SC Genemuiden,Foot,2026-12-01T19:00:00+00:00,"Plus de 2,5 buts",0.4756,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|NAC Breda|SC Genemuiden,Foot,2026-12-01T19:00:00+00:00,"Moins de 2,5 buts",0.5244,2026-11-30T16:42:27.389201+00:00,0
-Foot|KNVB|2026-12-01|NAC Breda|SC Genemuiden,Foot,2026-12-01T19:00:00+00:00,"Moins de 3,5 buts",0.7412,2026-11-30T16:42:27.389201+00:00,0
-Foot|KNVB|2026-12-01|NAC Breda|SC Genemuiden,Foot,2026-12-01T19:00:00+00:00,"Moins de 4,5 buts",0.8808,2026-11-30T16:42:27.389201+00:00,0
-Foot|KNVB|2026-12-01|NAC Breda|SC Genemuiden,Foot,2026-12-01T19:00:00+00:00,Domicile marque,0.8219,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|NAC Breda|SC Genemuiden,Foot,2026-12-01T19:00:00+00:00,Extérieur marque,0.573,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|NAC Breda|SC Genemuiden,Foot,2026-12-01T19:00:00+00:00,Les deux équipes marquent,0.4709,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Willem II|Excelsior,Foot,2026-12-01T19:00:00+00:00,"Plus de 1,5 but",0.7805,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Willem II|Excelsior,Foot,2026-12-01T19:00:00+00:00,"Plus de 2,5 buts",0.5469,2026-11-30T16:42:27.389201+00:00,0
-Foot|KNVB|2026-12-01|Willem II|Excelsior,Foot,2026-12-01T19:00:00+00:00,"Moins de 2,5 buts",0.4531,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Willem II|Excelsior,Foot,2026-12-01T19:00:00+00:00,"Moins de 3,5 buts",0.6765,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Willem II|Excelsior,Foot,2026-12-01T19:00:00+00:00,"Moins de 4,5 buts",0.8367,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Willem II|Excelsior,Foot,2026-12-01T19:00:00+00:00,Domicile marque,0.6829,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Willem II|Excelsior,Foot,2026-12-01T19:00:00+00:00,Extérieur marque,0.8211,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Willem II|Excelsior,Foot,2026-12-01T19:00:00+00:00,Les deux équipes marquent,0.5607,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Go Ahead Eagles|TOP Oss,Foot,2026-12-01T20:00:00+00:00,"Plus de 1,5 but",0.869,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Go Ahead Eagles|TOP Oss,Foot,2026-12-01T20:00:00+00:00,"Plus de 2,5 buts",0.6878,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Go Ahead Eagles|TOP Oss,Foot,2026-12-01T20:00:00+00:00,"Moins de 2,5 buts",0.3122,2026-11-30T16:42:27.389201+00:00,0
-Foot|KNVB|2026-12-01|Go Ahead Eagles|TOP Oss,Foot,2026-12-01T20:00:00+00:00,"Moins de 3,5 buts",0.5265,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Go Ahead Eagles|TOP Oss,Foot,2026-12-01T20:00:00+00:00,"Moins de 4,5 buts",0.7166,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Go Ahead Eagles|TOP Oss,Foot,2026-12-01T20:00:00+00:00,Domicile marque,0.9397,2026-11-30T16:42:27.389201+00:00,1
-Foot|KNVB|2026-12-01|Go Ahead Eagles|TOP Oss,Foot,2026-12-01T20:00:00+00:00,Extérieur marque,0.5225,2026-11-30T16:42:27.389201+00:00,0
-Foot|KNVB|2026-12-01|Go Ahead Eagles|TOP Oss,Foot,2026-12-01T20:00:00+00:00,Les deux équipes marquent,0.491,2026-11-30T16:42:27.389201+00:00,0
+Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,"Plus de 1,5 but",0.7554,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,"Plus de 2,5 buts",0.5119,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,"Moins de 2,5 buts",0.4881,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,"Moins de 3,5 buts",0.7091,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,"Moins de 4,5 buts",0.8595,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,Domicile marque,0.6233,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,Extérieur marque,0.8256,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,Les deux équipes marquent,0.5146,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,2026-12-01T19:00:00+00:00,"Plus de 1,5 but",0.7285,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,2026-12-01T19:00:00+00:00,"Plus de 2,5 buts",0.4762,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,2026-12-01T19:00:00+00:00,"Moins de 2,5 buts",0.5238,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,2026-12-01T19:00:00+00:00,"Moins de 3,5 buts",0.7406,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,2026-12-01T19:00:00+00:00,"Moins de 4,5 buts",0.8804,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,2026-12-01T19:00:00+00:00,Domicile marque,0.7125,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,2026-12-01T19:00:00+00:00,Extérieur marque,0.7361,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,2026-12-01T19:00:00+00:00,Les deux équipes marquent,0.5245,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,2026-12-01T20:00:00+00:00,"Plus de 1,5 but",0.7598,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,2026-12-01T20:00:00+00:00,"Plus de 2,5 buts",0.5179,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,2026-12-01T20:00:00+00:00,"Moins de 2,5 buts",0.4821,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,2026-12-01T20:00:00+00:00,"Moins de 3,5 buts",0.7036,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,2026-12-01T20:00:00+00:00,"Moins de 4,5 buts",0.8558,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,2026-12-01T20:00:00+00:00,Domicile marque,0.4505,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,2026-12-01T20:00:00+00:00,Extérieur marque,0.8834,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,2026-12-01T20:00:00+00:00,Les deux équipes marquent,0.398,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CDR|2026-12-01|Gimnástica Torrelavega|Alavés,Foot,2026-12-01T20:00:00+00:00,"Plus de 1,5 but",0.744,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Gimnástica Torrelavega|Alavés,Foot,2026-12-01T20:00:00+00:00,"Plus de 2,5 buts",0.4965,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CDR|2026-12-01|Gimnástica Torrelavega|Alavés,Foot,2026-12-01T20:00:00+00:00,"Moins de 2,5 buts",0.5035,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Gimnástica Torrelavega|Alavés,Foot,2026-12-01T20:00:00+00:00,"Moins de 3,5 buts",0.7229,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Gimnástica Torrelavega|Alavés,Foot,2026-12-01T20:00:00+00:00,"Moins de 4,5 buts",0.8688,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Gimnástica Torrelavega|Alavés,Foot,2026-12-01T20:00:00+00:00,Domicile marque,0.4315,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CDR|2026-12-01|Gimnástica Torrelavega|Alavés,Foot,2026-12-01T20:00:00+00:00,Extérieur marque,0.877,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|Gimnástica Torrelavega|Alavés,Foot,2026-12-01T20:00:00+00:00,Les deux équipes marquent,0.3784,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CDR|2026-12-01|FC Cartagena|Elche,Foot,2026-12-01T20:00:00+00:00,"Plus de 1,5 but",0.7941,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|FC Cartagena|Elche,Foot,2026-12-01T20:00:00+00:00,"Plus de 2,5 buts",0.5667,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|FC Cartagena|Elche,Foot,2026-12-01T20:00:00+00:00,"Moins de 2,5 buts",0.4333,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CDR|2026-12-01|FC Cartagena|Elche,Foot,2026-12-01T20:00:00+00:00,"Moins de 3,5 buts",0.6573,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CDR|2026-12-01|FC Cartagena|Elche,Foot,2026-12-01T20:00:00+00:00,"Moins de 4,5 buts",0.8227,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CDR|2026-12-01|FC Cartagena|Elche,Foot,2026-12-01T20:00:00+00:00,Domicile marque,0.5148,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|FC Cartagena|Elche,Foot,2026-12-01T20:00:00+00:00,Extérieur marque,0.8927,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|FC Cartagena|Elche,Foot,2026-12-01T20:00:00+00:00,Les deux équipes marquent,0.4595,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|CE Europa|Rayo Vallecano,Foot,2026-12-01T20:00:00+00:00,"Plus de 1,5 but",0.7203,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|CE Europa|Rayo Vallecano,Foot,2026-12-01T20:00:00+00:00,"Plus de 2,5 buts",0.4658,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|CE Europa|Rayo Vallecano,Foot,2026-12-01T20:00:00+00:00,"Moins de 2,5 buts",0.5342,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CDR|2026-12-01|CE Europa|Rayo Vallecano,Foot,2026-12-01T20:00:00+00:00,"Moins de 3,5 buts",0.7495,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CDR|2026-12-01|CE Europa|Rayo Vallecano,Foot,2026-12-01T20:00:00+00:00,"Moins de 4,5 buts",0.8861,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CDR|2026-12-01|CE Europa|Rayo Vallecano,Foot,2026-12-01T20:00:00+00:00,Domicile marque,0.4191,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|CE Europa|Rayo Vallecano,Foot,2026-12-01T20:00:00+00:00,Extérieur marque,0.8639,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|CE Europa|Rayo Vallecano,Foot,2026-12-01T20:00:00+00:00,Les deux équipes marquent,0.3621,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|CD Extremadura|Real Betis,Foot,2026-12-01T20:00:00+00:00,"Plus de 1,5 but",0.8112,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|CD Extremadura|Real Betis,Foot,2026-12-01T20:00:00+00:00,"Plus de 2,5 buts",0.5924,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|CD Extremadura|Real Betis,Foot,2026-12-01T20:00:00+00:00,"Moins de 2,5 buts",0.4076,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CDR|2026-12-01|CD Extremadura|Real Betis,Foot,2026-12-01T20:00:00+00:00,"Moins de 3,5 buts",0.6314,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CDR|2026-12-01|CD Extremadura|Real Betis,Foot,2026-12-01T20:00:00+00:00,"Moins de 4,5 buts",0.8033,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|CD Extremadura|Real Betis,Foot,2026-12-01T20:00:00+00:00,Domicile marque,0.4016,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|CD Extremadura|Real Betis,Foot,2026-12-01T20:00:00+00:00,Extérieur marque,0.9225,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CDR|2026-12-01|CD Extremadura|Real Betis,Foot,2026-12-01T20:00:00+00:00,Les deux équipes marquent,0.3704,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CIT|2026-12-01|Internazionale|Genoa,Foot,2026-12-01T20:00:00+00:00,"Plus de 1,5 but",0.8136,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CIT|2026-12-01|Internazionale|Genoa,Foot,2026-12-01T20:00:00+00:00,"Plus de 2,5 buts",0.5963,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CIT|2026-12-01|Internazionale|Genoa,Foot,2026-12-01T20:00:00+00:00,"Moins de 2,5 buts",0.4037,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CIT|2026-12-01|Internazionale|Genoa,Foot,2026-12-01T20:00:00+00:00,"Moins de 3,5 buts",0.6275,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CIT|2026-12-01|Internazionale|Genoa,Foot,2026-12-01T20:00:00+00:00,"Moins de 4,5 buts",0.8003,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CIT|2026-12-01|Internazionale|Genoa,Foot,2026-12-01T20:00:00+00:00,Domicile marque,0.9076,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|CIT|2026-12-01|Internazionale|Genoa,Foot,2026-12-01T20:00:00+00:00,Extérieur marque,0.5067,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|CIT|2026-12-01|Internazionale|Genoa,Foot,2026-12-01T20:00:00+00:00,Les deux équipes marquent,0.4599,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|DFB|2026-12-01|Bayern Munich|Hertha Berlin,Foot,2026-12-01T19:45:00+00:00,"Plus de 1,5 but",0.9688,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|DFB|2026-12-01|Bayern Munich|Hertha Berlin,Foot,2026-12-01T19:45:00+00:00,"Plus de 2,5 buts",0.8988,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|DFB|2026-12-01|Bayern Munich|Hertha Berlin,Foot,2026-12-01T19:45:00+00:00,"Moins de 2,5 buts",0.1012,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|DFB|2026-12-01|Bayern Munich|Hertha Berlin,Foot,2026-12-01T19:45:00+00:00,"Moins de 3,5 buts",0.2254,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|DFB|2026-12-01|Bayern Munich|Hertha Berlin,Foot,2026-12-01T19:45:00+00:00,"Moins de 4,5 buts",0.3909,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|DFB|2026-12-01|Bayern Munich|Hertha Berlin,Foot,2026-12-01T19:45:00+00:00,Domicile marque,0.9933,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|DFB|2026-12-01|Bayern Munich|Hertha Berlin,Foot,2026-12-01T19:45:00+00:00,Extérieur marque,0.2639,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|DFB|2026-12-01|Bayern Munich|Hertha Berlin,Foot,2026-12-01T19:45:00+00:00,Les deux équipes marquent,0.2622,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|DFB|2026-12-01|Borussia Mönchengladbach|SV Darmstadt 98,Foot,2026-12-01T19:45:00+00:00,"Plus de 1,5 but",0.6505,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|DFB|2026-12-01|Borussia Mönchengladbach|SV Darmstadt 98,Foot,2026-12-01T19:45:00+00:00,"Plus de 2,5 buts",0.3829,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|DFB|2026-12-01|Borussia Mönchengladbach|SV Darmstadt 98,Foot,2026-12-01T19:45:00+00:00,"Moins de 2,5 buts",0.6171,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|DFB|2026-12-01|Borussia Mönchengladbach|SV Darmstadt 98,Foot,2026-12-01T19:45:00+00:00,"Moins de 3,5 buts",0.8152,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|DFB|2026-12-01|Borussia Mönchengladbach|SV Darmstadt 98,Foot,2026-12-01T19:45:00+00:00,"Moins de 4,5 buts",0.9252,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|DFB|2026-12-01|Borussia Mönchengladbach|SV Darmstadt 98,Foot,2026-12-01T19:45:00+00:00,Domicile marque,0.7071,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|DFB|2026-12-01|Borussia Mönchengladbach|SV Darmstadt 98,Foot,2026-12-01T19:45:00+00:00,Extérieur marque,0.6295,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|DFB|2026-12-01|Borussia Mönchengladbach|SV Darmstadt 98,Foot,2026-12-01T19:45:00+00:00,Les deux équipes marquent,0.4451,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|AFC|Purmersteijn,Foot,2026-12-01T19:00:00+00:00,"Plus de 1,5 but",0.6426,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|AFC|Purmersteijn,Foot,2026-12-01T19:00:00+00:00,"Plus de 2,5 buts",0.3742,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|AFC|Purmersteijn,Foot,2026-12-01T19:00:00+00:00,"Moins de 2,5 buts",0.6258,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|KNVB|2026-12-01|AFC|Purmersteijn,Foot,2026-12-01T19:00:00+00:00,"Moins de 3,5 buts",0.8216,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|KNVB|2026-12-01|AFC|Purmersteijn,Foot,2026-12-01T19:00:00+00:00,"Moins de 4,5 buts",0.9288,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|AFC|Purmersteijn,Foot,2026-12-01T19:00:00+00:00,Domicile marque,0.7018,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|AFC|Purmersteijn,Foot,2026-12-01T19:00:00+00:00,Extérieur marque,0.624,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|AFC|Purmersteijn,Foot,2026-12-01T19:00:00+00:00,Les deux équipes marquent,0.438,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Almere City|VVSB,Foot,2026-12-01T19:00:00+00:00,"Plus de 1,5 but",0.7577,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Almere City|VVSB,Foot,2026-12-01T19:00:00+00:00,"Plus de 2,5 buts",0.5151,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Almere City|VVSB,Foot,2026-12-01T19:00:00+00:00,"Moins de 2,5 buts",0.4849,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|KNVB|2026-12-01|Almere City|VVSB,Foot,2026-12-01T19:00:00+00:00,"Moins de 3,5 buts",0.7062,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Almere City|VVSB,Foot,2026-12-01T19:00:00+00:00,"Moins de 4,5 buts",0.8575,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Almere City|VVSB,Foot,2026-12-01T19:00:00+00:00,Domicile marque,0.8177,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Almere City|VVSB,Foot,2026-12-01T19:00:00+00:00,Extérieur marque,0.6443,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|KNVB|2026-12-01|Almere City|VVSB,Foot,2026-12-01T19:00:00+00:00,Les deux équipes marquent,0.5268,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|KNVB|2026-12-01|NAC Breda|SC Genemuiden,Foot,2026-12-01T19:00:00+00:00,"Plus de 1,5 but",0.728,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|NAC Breda|SC Genemuiden,Foot,2026-12-01T19:00:00+00:00,"Plus de 2,5 buts",0.4756,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|NAC Breda|SC Genemuiden,Foot,2026-12-01T19:00:00+00:00,"Moins de 2,5 buts",0.5244,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|KNVB|2026-12-01|NAC Breda|SC Genemuiden,Foot,2026-12-01T19:00:00+00:00,"Moins de 3,5 buts",0.7412,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|KNVB|2026-12-01|NAC Breda|SC Genemuiden,Foot,2026-12-01T19:00:00+00:00,"Moins de 4,5 buts",0.8808,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|KNVB|2026-12-01|NAC Breda|SC Genemuiden,Foot,2026-12-01T19:00:00+00:00,Domicile marque,0.8219,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|NAC Breda|SC Genemuiden,Foot,2026-12-01T19:00:00+00:00,Extérieur marque,0.573,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|NAC Breda|SC Genemuiden,Foot,2026-12-01T19:00:00+00:00,Les deux équipes marquent,0.4709,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Willem II|Excelsior,Foot,2026-12-01T19:00:00+00:00,"Plus de 1,5 but",0.7805,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Willem II|Excelsior,Foot,2026-12-01T19:00:00+00:00,"Plus de 2,5 buts",0.5469,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|KNVB|2026-12-01|Willem II|Excelsior,Foot,2026-12-01T19:00:00+00:00,"Moins de 2,5 buts",0.4531,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Willem II|Excelsior,Foot,2026-12-01T19:00:00+00:00,"Moins de 3,5 buts",0.6765,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Willem II|Excelsior,Foot,2026-12-01T19:00:00+00:00,"Moins de 4,5 buts",0.8367,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Willem II|Excelsior,Foot,2026-12-01T19:00:00+00:00,Domicile marque,0.6829,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Willem II|Excelsior,Foot,2026-12-01T19:00:00+00:00,Extérieur marque,0.8211,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Willem II|Excelsior,Foot,2026-12-01T19:00:00+00:00,Les deux équipes marquent,0.5607,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Go Ahead Eagles|TOP Oss,Foot,2026-12-01T20:00:00+00:00,"Plus de 1,5 but",0.869,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Go Ahead Eagles|TOP Oss,Foot,2026-12-01T20:00:00+00:00,"Plus de 2,5 buts",0.6878,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Go Ahead Eagles|TOP Oss,Foot,2026-12-01T20:00:00+00:00,"Moins de 2,5 buts",0.3122,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|KNVB|2026-12-01|Go Ahead Eagles|TOP Oss,Foot,2026-12-01T20:00:00+00:00,"Moins de 3,5 buts",0.5265,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Go Ahead Eagles|TOP Oss,Foot,2026-12-01T20:00:00+00:00,"Moins de 4,5 buts",0.7166,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Go Ahead Eagles|TOP Oss,Foot,2026-12-01T20:00:00+00:00,Domicile marque,0.9397,2026-11-30T16:42:27.389201+00:00,1.0
+Foot|KNVB|2026-12-01|Go Ahead Eagles|TOP Oss,Foot,2026-12-01T20:00:00+00:00,Extérieur marque,0.5225,2026-11-30T16:42:27.389201+00:00,0.0
+Foot|KNVB|2026-12-01|Go Ahead Eagles|TOP Oss,Foot,2026-12-01T20:00:00+00:00,Les deux équipes marquent,0.491,2026-11-30T16:42:27.389201+00:00,0.0
 NBA|2026-12-01|Houston Rockets|Los Angeles Lakers,NBA,2026-12-01T00:30:00+00:00,Total plus de 207.5 pts,0.7774,2026-11-30T16:42:27.389201+00:00,1.0
 NBA|2026-12-01|Houston Rockets|Los Angeles Lakers,NBA,2026-12-01T00:30:00+00:00,Total moins de 237.5 pts,0.7639,2026-11-30T16:42:27.389201+00:00,1.0
 NBA|2026-12-01|Houston Rockets|Los Angeles Lakers,NBA,2026-12-01T00:30:00+00:00,Domicile plus de 103.5 pts,0.7973,2026-11-30T16:42:27.389201+00:00,1.0
@@ -5322,38 +5322,38 @@ NBA|2026-12-01|Dallas Mavericks|Boston Celtics,NBA,2026-12-01T01:00:00+00:00,Dom
 NBA|2026-12-01|Sacramento Kings|New Orleans Pelicans,NBA,2026-12-01T03:00:00+00:00,Total plus de 216.5 pts,0.775,2026-11-30T16:42:27.389201+00:00,1.0
 NBA|2026-12-01|Sacramento Kings|New Orleans Pelicans,NBA,2026-12-01T03:00:00+00:00,Total moins de 246.5 pts,0.7664,2026-11-30T16:42:27.389201+00:00,1.0
 NBA|2026-12-01|Sacramento Kings|New Orleans Pelicans,NBA,2026-12-01T03:00:00+00:00,Extérieur plus de 105.5 pts,0.8127,2026-11-30T16:42:27.389201+00:00,1.0
-NBA|2026-12-02|Philadelphia 76ers|Memphis Grizzlies,NBA,2026-12-02T00:00:00+00:00,Total plus de 212.5 pts,0.7793,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Philadelphia 76ers|Memphis Grizzlies,NBA,2026-12-02T00:00:00+00:00,Total moins de 242.5 pts,0.7619,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Philadelphia 76ers|Memphis Grizzlies,NBA,2026-12-02T00:00:00+00:00,Domicile plus de 101.5 pts,0.8022,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Philadelphia 76ers|Memphis Grizzlies,NBA,2026-12-02T00:00:00+00:00,Extérieur plus de 105.5 pts,0.8032,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Cleveland Cavaliers|Indiana Pacers,NBA,2026-12-02T00:00:00+00:00,Total plus de 218.5 pts,0.7816,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Cleveland Cavaliers|Indiana Pacers,NBA,2026-12-02T00:00:00+00:00,Total moins de 248.5 pts,0.7595,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Cleveland Cavaliers|Indiana Pacers,NBA,2026-12-02T00:00:00+00:00,Domicile plus de 109.5 pts,0.8007,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Cleveland Cavaliers|Indiana Pacers,NBA,2026-12-02T00:00:00+00:00,Extérieur plus de 103.5 pts,0.8082,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Miami Heat|Atlanta Hawks,NBA,2026-12-02T00:30:00+00:00,Total plus de 222.5 pts,0.785,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Miami Heat|Atlanta Hawks,NBA,2026-12-02T00:30:00+00:00,Total moins de 252.5 pts,0.7559,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Miami Heat|Atlanta Hawks,NBA,2026-12-02T00:30:00+00:00,Domicile plus de 109.5 pts,0.7957,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Miami Heat|Atlanta Hawks,NBA,2026-12-02T00:30:00+00:00,Extérieur plus de 108.5 pts,0.7959,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Chicago Bulls|New York Knicks,NBA,2026-12-02T01:00:00+00:00,Total plus de 207.5 pts,0.7766,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Chicago Bulls|New York Knicks,NBA,2026-12-02T01:00:00+00:00,Total moins de 237.5 pts,0.7648,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Chicago Bulls|New York Knicks,NBA,2026-12-02T01:00:00+00:00,Domicile plus de 98.5 pts,0.7953,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Chicago Bulls|New York Knicks,NBA,2026-12-02T01:00:00+00:00,Extérieur plus de 103.5 pts,0.8058,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Houston Rockets|Toronto Raptors,NBA,2026-12-02T01:30:00+00:00,Total plus de 205.5 pts,0.7798,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Houston Rockets|Toronto Raptors,NBA,2026-12-02T01:30:00+00:00,Total moins de 235.5 pts,0.7615,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Houston Rockets|Toronto Raptors,NBA,2026-12-02T01:30:00+00:00,Domicile plus de 103.5 pts,0.8129,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Houston Rockets|Toronto Raptors,NBA,2026-12-02T01:30:00+00:00,Extérieur plus de 96.5 pts,0.7929,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Phoenix Suns|LA Clippers,NBA,2026-12-02T02:00:00+00:00,Total plus de 207.5 pts,0.7743,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Phoenix Suns|LA Clippers,NBA,2026-12-02T02:00:00+00:00,Total moins de 237.5 pts,0.7671,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Phoenix Suns|LA Clippers,NBA,2026-12-02T02:00:00+00:00,Domicile plus de 104.5 pts,0.7911,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Phoenix Suns|LA Clippers,NBA,2026-12-02T02:00:00+00:00,Extérieur plus de 97.5 pts,0.8065,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Total plus de 205.5 pts,0.7788,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Total moins de 235.5 pts,0.7624,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Domicile plus de 101.5 pts,0.8109,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Extérieur plus de 98.5 pts,0.7936,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Portland Trail Blazers|Minnesota Timberwolves,NBA,2026-12-02T04:00:00+00:00,Total plus de 200.5 pts,0.7744,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Portland Trail Blazers|Minnesota Timberwolves,NBA,2026-12-02T04:00:00+00:00,Total moins de 230.5 pts,0.767,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Portland Trail Blazers|Minnesota Timberwolves,NBA,2026-12-02T04:00:00+00:00,Domicile plus de 97.5 pts,0.7923,2026-11-30T16:42:27.389201+00:00,
-NBA|2026-12-02|Portland Trail Blazers|Minnesota Timberwolves,NBA,2026-12-02T04:00:00+00:00,Extérieur plus de 97.5 pts,0.8055,2026-11-30T16:42:27.389201+00:00,
+NBA|2026-12-02|Philadelphia 76ers|Memphis Grizzlies,NBA,2026-12-02T00:00:00+00:00,Total plus de 212.5 pts,0.7793,2026-11-30T16:42:27.389201+00:00,0
+NBA|2026-12-02|Philadelphia 76ers|Memphis Grizzlies,NBA,2026-12-02T00:00:00+00:00,Total moins de 242.5 pts,0.7619,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Philadelphia 76ers|Memphis Grizzlies,NBA,2026-12-02T00:00:00+00:00,Domicile plus de 101.5 pts,0.8022,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Philadelphia 76ers|Memphis Grizzlies,NBA,2026-12-02T00:00:00+00:00,Extérieur plus de 105.5 pts,0.8032,2026-11-30T16:42:27.389201+00:00,0
+NBA|2026-12-02|Cleveland Cavaliers|Indiana Pacers,NBA,2026-12-02T00:00:00+00:00,Total plus de 218.5 pts,0.7816,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Cleveland Cavaliers|Indiana Pacers,NBA,2026-12-02T00:00:00+00:00,Total moins de 248.5 pts,0.7595,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Cleveland Cavaliers|Indiana Pacers,NBA,2026-12-02T00:00:00+00:00,Domicile plus de 109.5 pts,0.8007,2026-11-30T16:42:27.389201+00:00,0
+NBA|2026-12-02|Cleveland Cavaliers|Indiana Pacers,NBA,2026-12-02T00:00:00+00:00,Extérieur plus de 103.5 pts,0.8082,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Miami Heat|Atlanta Hawks,NBA,2026-12-02T00:30:00+00:00,Total plus de 222.5 pts,0.785,2026-11-30T16:42:27.389201+00:00,0
+NBA|2026-12-02|Miami Heat|Atlanta Hawks,NBA,2026-12-02T00:30:00+00:00,Total moins de 252.5 pts,0.7559,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Miami Heat|Atlanta Hawks,NBA,2026-12-02T00:30:00+00:00,Domicile plus de 109.5 pts,0.7957,2026-11-30T16:42:27.389201+00:00,0
+NBA|2026-12-02|Miami Heat|Atlanta Hawks,NBA,2026-12-02T00:30:00+00:00,Extérieur plus de 108.5 pts,0.7959,2026-11-30T16:42:27.389201+00:00,0
+NBA|2026-12-02|Chicago Bulls|New York Knicks,NBA,2026-12-02T01:00:00+00:00,Total plus de 207.5 pts,0.7766,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Chicago Bulls|New York Knicks,NBA,2026-12-02T01:00:00+00:00,Total moins de 237.5 pts,0.7648,2026-11-30T16:42:27.389201+00:00,0
+NBA|2026-12-02|Chicago Bulls|New York Knicks,NBA,2026-12-02T01:00:00+00:00,Domicile plus de 98.5 pts,0.7953,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Chicago Bulls|New York Knicks,NBA,2026-12-02T01:00:00+00:00,Extérieur plus de 103.5 pts,0.8058,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Houston Rockets|Toronto Raptors,NBA,2026-12-02T01:30:00+00:00,Total plus de 205.5 pts,0.7798,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Houston Rockets|Toronto Raptors,NBA,2026-12-02T01:30:00+00:00,Total moins de 235.5 pts,0.7615,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Houston Rockets|Toronto Raptors,NBA,2026-12-02T01:30:00+00:00,Domicile plus de 103.5 pts,0.8129,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Houston Rockets|Toronto Raptors,NBA,2026-12-02T01:30:00+00:00,Extérieur plus de 96.5 pts,0.7929,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Phoenix Suns|LA Clippers,NBA,2026-12-02T02:00:00+00:00,Total plus de 207.5 pts,0.7743,2026-11-30T16:42:27.389201+00:00,0
+NBA|2026-12-02|Phoenix Suns|LA Clippers,NBA,2026-12-02T02:00:00+00:00,Total moins de 237.5 pts,0.7671,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Phoenix Suns|LA Clippers,NBA,2026-12-02T02:00:00+00:00,Domicile plus de 104.5 pts,0.7911,2026-11-30T16:42:27.389201+00:00,0
+NBA|2026-12-02|Phoenix Suns|LA Clippers,NBA,2026-12-02T02:00:00+00:00,Extérieur plus de 97.5 pts,0.8065,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Total plus de 205.5 pts,0.7788,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Total moins de 235.5 pts,0.7624,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Domicile plus de 101.5 pts,0.8109,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Extérieur plus de 98.5 pts,0.7936,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Portland Trail Blazers|Minnesota Timberwolves,NBA,2026-12-02T04:00:00+00:00,Total plus de 200.5 pts,0.7744,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Portland Trail Blazers|Minnesota Timberwolves,NBA,2026-12-02T04:00:00+00:00,Total moins de 230.5 pts,0.767,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Portland Trail Blazers|Minnesota Timberwolves,NBA,2026-12-02T04:00:00+00:00,Domicile plus de 97.5 pts,0.7923,2026-11-30T16:42:27.389201+00:00,1
+NBA|2026-12-02|Portland Trail Blazers|Minnesota Timberwolves,NBA,2026-12-02T04:00:00+00:00,Extérieur plus de 97.5 pts,0.8055,2026-11-30T16:42:27.389201+00:00,1
 Foot|E0|2026-12-02|Chelsea|Crystal Palace,Foot,2026-12-02T19:30:00+00:00,"Plus de 1,5 but",0.8365,2026-12-01T07:49:57.703245+00:00,
 Foot|E0|2026-12-02|Chelsea|Crystal Palace,Foot,2026-12-02T19:30:00+00:00,"Plus de 2,5 buts",0.622,2026-12-01T07:49:57.703245+00:00,
 Foot|E0|2026-12-02|Chelsea|Crystal Palace,Foot,2026-12-02T19:30:00+00:00,"Moins de 2,5 buts",0.378,2026-12-01T07:49:57.703245+00:00,
@@ -5562,41 +5562,41 @@ Foot|KNVB|2026-12-02|FC Eindhoven|Quick Boys,Foot,2026-12-02T19:00:00+00:00,"Moi
 Foot|KNVB|2026-12-02|FC Eindhoven|Quick Boys,Foot,2026-12-02T19:00:00+00:00,Domicile marque,0.6849,2026-12-01T07:49:57.703245+00:00,
 Foot|KNVB|2026-12-02|FC Eindhoven|Quick Boys,Foot,2026-12-02T19:00:00+00:00,Extérieur marque,0.7744,2026-12-01T07:49:57.703245+00:00,
 Foot|KNVB|2026-12-02|FC Eindhoven|Quick Boys,Foot,2026-12-02T19:00:00+00:00,Les deux équipes marquent,0.5304,2026-12-01T07:49:57.703245+00:00,
-NBA|2026-12-02|Philadelphia 76ers|Memphis Grizzlies,NBA,2026-12-02T00:00:00+00:00,Domicile plus de 102.5 pts,0.7967,2026-12-01T07:49:57.703245+00:00,
-NBA|2026-12-02|Philadelphia 76ers|Memphis Grizzlies,NBA,2026-12-02T00:00:00+00:00,Extérieur plus de 104.5 pts,0.7989,2026-12-01T07:49:57.703245+00:00,
-NBA|2026-12-02|Cleveland Cavaliers|Indiana Pacers,NBA,2026-12-02T00:00:00+00:00,Total plus de 219.5 pts,0.7743,2026-12-01T07:49:57.703245+00:00,
-NBA|2026-12-02|Cleveland Cavaliers|Indiana Pacers,NBA,2026-12-02T00:00:00+00:00,Total moins de 249.5 pts,0.7671,2026-12-01T07:49:57.703245+00:00,
-NBA|2026-12-02|Cleveland Cavaliers|Indiana Pacers,NBA,2026-12-02T00:00:00+00:00,Extérieur plus de 104.5 pts,0.7971,2026-12-01T07:49:57.703245+00:00,
-NBA|2026-12-02|Miami Heat|Atlanta Hawks,NBA,2026-12-02T00:30:00+00:00,Total plus de 220.5 pts,0.7775,2026-12-01T07:49:57.703245+00:00,
-NBA|2026-12-02|Miami Heat|Atlanta Hawks,NBA,2026-12-02T00:30:00+00:00,Total moins de 250.5 pts,0.7638,2026-12-01T07:49:57.703245+00:00,
-NBA|2026-12-02|Miami Heat|Atlanta Hawks,NBA,2026-12-02T00:30:00+00:00,Domicile plus de 106.5 pts,0.8067,2026-12-01T07:49:57.703245+00:00,
-NBA|2026-12-02|Houston Rockets|Toronto Raptors,NBA,2026-12-02T01:30:00+00:00,Extérieur plus de 95.5 pts,0.8041,2026-12-01T07:49:57.703245+00:00,
-NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Total plus de 202.5 pts,0.7854,2026-12-01T07:49:57.703245+00:00,
-NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Total moins de 232.5 pts,0.7555,2026-12-01T07:49:57.703245+00:00,
-NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Domicile plus de 99.5 pts,0.8118,2026-12-01T07:49:57.703245+00:00,
-NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Extérieur plus de 97.5 pts,0.8028,2026-12-01T07:49:57.703245+00:00,
-NBA|2026-12-02|Portland Trail Blazers|Minnesota Timberwolves,NBA,2026-12-02T04:00:00+00:00,Total plus de 198.5 pts,0.775,2026-12-01T07:49:57.703245+00:00,
-NBA|2026-12-02|Portland Trail Blazers|Minnesota Timberwolves,NBA,2026-12-02T04:00:00+00:00,Total moins de 228.5 pts,0.7664,2026-12-01T07:49:57.703245+00:00,
-NBA|2026-12-02|Portland Trail Blazers|Minnesota Timberwolves,NBA,2026-12-02T04:00:00+00:00,Domicile plus de 95.5 pts,0.8124,2026-12-01T07:49:57.703245+00:00,
-NBA|2026-12-02|Portland Trail Blazers|Minnesota Timberwolves,NBA,2026-12-02T04:00:00+00:00,Extérieur plus de 96.5 pts,0.8087,2026-12-01T07:49:57.703245+00:00,
-Tennis|2026-12-02|Jessika Ponchet|Teodora Kostovic,Tennis,2026-12-02T05:00:00+00:00,A gagne au moins un set,0.6665,2026-12-01T07:49:57.703245+00:00,
-Tennis|2026-12-02|Jessika Ponchet|Teodora Kostovic,Tennis,2026-12-02T05:00:00+00:00,B gagne au moins un set,0.7333,2026-12-01T07:49:57.703245+00:00,
-Tennis|2026-12-02|Jessika Ponchet|Teodora Kostovic,Tennis,2026-12-02T05:00:00+00:00,A gagne sans perdre de set,0.2667,2026-12-01T07:49:57.703245+00:00,
-Tennis|2026-12-02|Jessika Ponchet|Teodora Kostovic,Tennis,2026-12-02T05:00:00+00:00,B gagne sans perdre de set,0.3335,2026-12-01T07:49:57.703245+00:00,
-Tennis|2026-12-02|Jessika Ponchet|Teodora Kostovic,Tennis,2026-12-02T05:00:00+00:00,Match qui va au bout,0.3998,2026-12-01T07:49:57.703245+00:00,
-Tennis|2026-12-02|Jessika Ponchet|Teodora Kostovic,Tennis,2026-12-02T05:00:00+00:00,A gagne le 1er set,0.4691,2026-12-01T07:49:57.703245+00:00,
+NBA|2026-12-02|Philadelphia 76ers|Memphis Grizzlies,NBA,2026-12-02T00:00:00+00:00,Domicile plus de 102.5 pts,0.7967,2026-12-01T07:49:57.703245+00:00,1
+NBA|2026-12-02|Philadelphia 76ers|Memphis Grizzlies,NBA,2026-12-02T00:00:00+00:00,Extérieur plus de 104.5 pts,0.7989,2026-12-01T07:49:57.703245+00:00,0
+NBA|2026-12-02|Cleveland Cavaliers|Indiana Pacers,NBA,2026-12-02T00:00:00+00:00,Total plus de 219.5 pts,0.7743,2026-12-01T07:49:57.703245+00:00,1
+NBA|2026-12-02|Cleveland Cavaliers|Indiana Pacers,NBA,2026-12-02T00:00:00+00:00,Total moins de 249.5 pts,0.7671,2026-12-01T07:49:57.703245+00:00,1
+NBA|2026-12-02|Cleveland Cavaliers|Indiana Pacers,NBA,2026-12-02T00:00:00+00:00,Extérieur plus de 104.5 pts,0.7971,2026-12-01T07:49:57.703245+00:00,1
+NBA|2026-12-02|Miami Heat|Atlanta Hawks,NBA,2026-12-02T00:30:00+00:00,Total plus de 220.5 pts,0.7775,2026-12-01T07:49:57.703245+00:00,0
+NBA|2026-12-02|Miami Heat|Atlanta Hawks,NBA,2026-12-02T00:30:00+00:00,Total moins de 250.5 pts,0.7638,2026-12-01T07:49:57.703245+00:00,1
+NBA|2026-12-02|Miami Heat|Atlanta Hawks,NBA,2026-12-02T00:30:00+00:00,Domicile plus de 106.5 pts,0.8067,2026-12-01T07:49:57.703245+00:00,0
+NBA|2026-12-02|Houston Rockets|Toronto Raptors,NBA,2026-12-02T01:30:00+00:00,Extérieur plus de 95.5 pts,0.8041,2026-12-01T07:49:57.703245+00:00,1
+NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Total plus de 202.5 pts,0.7854,2026-12-01T07:49:57.703245+00:00,1
+NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Total moins de 232.5 pts,0.7555,2026-12-01T07:49:57.703245+00:00,1
+NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Domicile plus de 99.5 pts,0.8118,2026-12-01T07:49:57.703245+00:00,1
+NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Extérieur plus de 97.5 pts,0.8028,2026-12-01T07:49:57.703245+00:00,1
+NBA|2026-12-02|Portland Trail Blazers|Minnesota Timberwolves,NBA,2026-12-02T04:00:00+00:00,Total plus de 198.5 pts,0.775,2026-12-01T07:49:57.703245+00:00,1
+NBA|2026-12-02|Portland Trail Blazers|Minnesota Timberwolves,NBA,2026-12-02T04:00:00+00:00,Total moins de 228.5 pts,0.7664,2026-12-01T07:49:57.703245+00:00,1
+NBA|2026-12-02|Portland Trail Blazers|Minnesota Timberwolves,NBA,2026-12-02T04:00:00+00:00,Domicile plus de 95.5 pts,0.8124,2026-12-01T07:49:57.703245+00:00,1
+NBA|2026-12-02|Portland Trail Blazers|Minnesota Timberwolves,NBA,2026-12-02T04:00:00+00:00,Extérieur plus de 96.5 pts,0.8087,2026-12-01T07:49:57.703245+00:00,1
+Tennis|2026-12-02|Jessika Ponchet|Teodora Kostovic,Tennis,2026-12-02T05:00:00+00:00,A gagne au moins un set,0.6665,2026-12-01T07:49:57.703245+00:00,1
+Tennis|2026-12-02|Jessika Ponchet|Teodora Kostovic,Tennis,2026-12-02T05:00:00+00:00,B gagne au moins un set,0.7333,2026-12-01T07:49:57.703245+00:00,1
+Tennis|2026-12-02|Jessika Ponchet|Teodora Kostovic,Tennis,2026-12-02T05:00:00+00:00,A gagne sans perdre de set,0.2667,2026-12-01T07:49:57.703245+00:00,0
+Tennis|2026-12-02|Jessika Ponchet|Teodora Kostovic,Tennis,2026-12-02T05:00:00+00:00,B gagne sans perdre de set,0.3335,2026-12-01T07:49:57.703245+00:00,0
+Tennis|2026-12-02|Jessika Ponchet|Teodora Kostovic,Tennis,2026-12-02T05:00:00+00:00,Match qui va au bout,0.3998,2026-12-01T07:49:57.703245+00:00,1
+Tennis|2026-12-02|Jessika Ponchet|Teodora Kostovic,Tennis,2026-12-02T05:00:00+00:00,A gagne le 1er set,0.4691,2026-12-01T07:49:57.703245+00:00,0
 Tennis|2026-12-02|Elena Pridankina|Lisa Pigato,Tennis,2026-12-02T05:00:00+00:00,A gagne au moins un set,0.7,2026-12-01T07:49:57.703245+00:00,
 Tennis|2026-12-02|Elena Pridankina|Lisa Pigato,Tennis,2026-12-02T05:00:00+00:00,B gagne au moins un set,0.7013,2026-12-01T07:49:57.703245+00:00,
 Tennis|2026-12-02|Elena Pridankina|Lisa Pigato,Tennis,2026-12-02T05:00:00+00:00,A gagne sans perdre de set,0.2987,2026-12-01T07:49:57.703245+00:00,
 Tennis|2026-12-02|Elena Pridankina|Lisa Pigato,Tennis,2026-12-02T05:00:00+00:00,B gagne sans perdre de set,0.3,2026-12-01T07:49:57.703245+00:00,
 Tennis|2026-12-02|Elena Pridankina|Lisa Pigato,Tennis,2026-12-02T05:00:00+00:00,Match qui va au bout,0.4013,2026-12-01T07:49:57.703245+00:00,
 Tennis|2026-12-02|Elena Pridankina|Lisa Pigato,Tennis,2026-12-02T05:00:00+00:00,A gagne le 1er set,0.4994,2026-12-01T07:49:57.703245+00:00,
-Tennis|2026-12-02|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-02T05:00:00+00:00,A gagne au moins un set,0.7052,2026-12-01T07:49:57.703245+00:00,
-Tennis|2026-12-02|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-02T05:00:00+00:00,B gagne au moins un set,0.6961,2026-12-01T07:49:57.703245+00:00,
-Tennis|2026-12-02|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-02T05:00:00+00:00,A gagne sans perdre de set,0.3039,2026-12-01T07:49:57.703245+00:00,
-Tennis|2026-12-02|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-02T05:00:00+00:00,B gagne sans perdre de set,0.2948,2026-12-01T07:49:57.703245+00:00,
-Tennis|2026-12-02|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-02T05:00:00+00:00,Match qui va au bout,0.4013,2026-12-01T07:49:57.703245+00:00,
-Tennis|2026-12-02|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-02T05:00:00+00:00,A gagne le 1er set,0.5042,2026-12-01T07:49:57.703245+00:00,
+Tennis|2026-12-02|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-02T05:00:00+00:00,A gagne au moins un set,0.7052,2026-12-01T07:49:57.703245+00:00,1
+Tennis|2026-12-02|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-02T05:00:00+00:00,B gagne au moins un set,0.6961,2026-12-01T07:49:57.703245+00:00,0
+Tennis|2026-12-02|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-02T05:00:00+00:00,A gagne sans perdre de set,0.3039,2026-12-01T07:49:57.703245+00:00,1
+Tennis|2026-12-02|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-02T05:00:00+00:00,B gagne sans perdre de set,0.2948,2026-12-01T07:49:57.703245+00:00,0
+Tennis|2026-12-02|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-02T05:00:00+00:00,Match qui va au bout,0.4013,2026-12-01T07:49:57.703245+00:00,0
+Tennis|2026-12-02|Veronika Podrez|Mariam Bolkvadze,Tennis,2026-12-02T05:00:00+00:00,A gagne le 1er set,0.5042,2026-12-01T07:49:57.703245+00:00,1
 Foot|E0|2026-12-02|Aston Villa|Everton,Foot,2026-12-02T20:15:00+00:00,"Plus de 1,5 but",0.7327,2026-12-01T17:32:29.005890+00:00,
 Foot|E0|2026-12-02|Aston Villa|Everton,Foot,2026-12-02T20:15:00+00:00,"Plus de 2,5 buts",0.4709,2026-12-01T17:32:29.005890+00:00,
 Foot|E0|2026-12-02|Aston Villa|Everton,Foot,2026-12-02T20:15:00+00:00,"Moins de 2,5 buts",0.5291,2026-12-01T17:32:29.005890+00:00,
@@ -5677,12 +5677,12 @@ Foot|KNVB|2026-12-02|Fortuna Sittard|FC Twente,Foot,2026-12-02T20:00:00+00:00,"M
 Foot|KNVB|2026-12-02|Fortuna Sittard|FC Twente,Foot,2026-12-02T20:00:00+00:00,Domicile marque,0.4623,2026-12-01T17:32:29.005890+00:00,
 Foot|KNVB|2026-12-02|Fortuna Sittard|FC Twente,Foot,2026-12-02T20:00:00+00:00,Extérieur marque,0.8937,2026-12-01T17:32:29.005890+00:00,
 Foot|KNVB|2026-12-02|Fortuna Sittard|FC Twente,Foot,2026-12-02T20:00:00+00:00,Les deux équipes marquent,0.4132,2026-12-01T17:32:29.005890+00:00,
-NBA|2026-12-02|Houston Rockets|Toronto Raptors,NBA,2026-12-02T01:30:00+00:00,Total plus de 204.5 pts,0.7748,2026-12-01T17:32:29.005890+00:00,
-NBA|2026-12-02|Houston Rockets|Toronto Raptors,NBA,2026-12-02T01:30:00+00:00,Total moins de 234.5 pts,0.7664,2026-12-01T17:32:29.005890+00:00,
-NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Total plus de 203.5 pts,0.776,2026-12-01T17:32:29.005890+00:00,
-NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Total moins de 233.5 pts,0.7652,2026-12-01T17:32:29.005890+00:00,
-NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Domicile plus de 100.5 pts,0.7935,2026-12-01T17:32:29.005890+00:00,
-NBA|2026-12-02|Portland Trail Blazers|Minnesota Timberwolves,NBA,2026-12-02T04:00:00+00:00,Domicile plus de 96.5 pts,0.7941,2026-12-01T17:32:29.005890+00:00,
+NBA|2026-12-02|Houston Rockets|Toronto Raptors,NBA,2026-12-02T01:30:00+00:00,Total plus de 204.5 pts,0.7748,2026-12-01T17:32:29.005890+00:00,1
+NBA|2026-12-02|Houston Rockets|Toronto Raptors,NBA,2026-12-02T01:30:00+00:00,Total moins de 234.5 pts,0.7664,2026-12-01T17:32:29.005890+00:00,1
+NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Total plus de 203.5 pts,0.776,2026-12-01T17:32:29.005890+00:00,1
+NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Total moins de 233.5 pts,0.7652,2026-12-01T17:32:29.005890+00:00,1
+NBA|2026-12-02|Golden State Warriors|Utah Jazz,NBA,2026-12-02T03:00:00+00:00,Domicile plus de 100.5 pts,0.7935,2026-12-01T17:32:29.005890+00:00,1
+NBA|2026-12-02|Portland Trail Blazers|Minnesota Timberwolves,NBA,2026-12-02T04:00:00+00:00,Domicile plus de 96.5 pts,0.7941,2026-12-01T17:32:29.005890+00:00,1
 NBA|2026-12-03|Philadelphia 76ers|Denver Nuggets,NBA,2026-12-03T00:00:00+00:00,Total plus de 210.5 pts,0.7713,2026-12-01T17:32:29.005890+00:00,
 NBA|2026-12-03|Philadelphia 76ers|Denver Nuggets,NBA,2026-12-03T00:00:00+00:00,Total moins de 240.5 pts,0.77,2026-12-01T17:32:29.005890+00:00,
 NBA|2026-12-03|Philadelphia 76ers|Denver Nuggets,NBA,2026-12-03T00:00:00+00:00,Domicile plus de 104.5 pts,0.7972,2026-12-01T17:32:29.005890+00:00,
@@ -5739,12 +5739,12 @@ Tennis|2026-12-02|Julia Riera|Carolina Alves,Tennis,2026-12-02T05:00:00+00:00,A 
 Tennis|2026-12-02|Julia Riera|Carolina Alves,Tennis,2026-12-02T05:00:00+00:00,B gagne sans perdre de set,0.1305,2026-12-01T17:32:29.005890+00:00,
 Tennis|2026-12-02|Julia Riera|Carolina Alves,Tennis,2026-12-02T05:00:00+00:00,Match qui va au bout,0.35,2026-12-01T17:32:29.005890+00:00,
 Tennis|2026-12-02|Julia Riera|Carolina Alves,Tennis,2026-12-02T05:00:00+00:00,A gagne le 1er set,0.682,2026-12-01T17:32:29.005890+00:00,
-Tennis|2026-12-02|Zhibek Kulambayeva|Anastasia Zolotareva,Tennis,2026-12-02T05:00:00+00:00,A gagne au moins un set,0.6726,2026-12-01T17:32:29.005890+00:00,
-Tennis|2026-12-02|Zhibek Kulambayeva|Anastasia Zolotareva,Tennis,2026-12-02T05:00:00+00:00,B gagne au moins un set,0.7277,2026-12-01T17:32:29.005890+00:00,
-Tennis|2026-12-02|Zhibek Kulambayeva|Anastasia Zolotareva,Tennis,2026-12-02T05:00:00+00:00,A gagne sans perdre de set,0.2723,2026-12-01T17:32:29.005890+00:00,
-Tennis|2026-12-02|Zhibek Kulambayeva|Anastasia Zolotareva,Tennis,2026-12-02T05:00:00+00:00,B gagne sans perdre de set,0.3274,2026-12-01T17:32:29.005890+00:00,
-Tennis|2026-12-02|Zhibek Kulambayeva|Anastasia Zolotareva,Tennis,2026-12-02T05:00:00+00:00,Match qui va au bout,0.4003,2026-12-01T17:32:29.005890+00:00,
-Tennis|2026-12-02|Zhibek Kulambayeva|Anastasia Zolotareva,Tennis,2026-12-02T05:00:00+00:00,A gagne le 1er set,0.4744,2026-12-01T17:32:29.005890+00:00,
+Tennis|2026-12-02|Zhibek Kulambayeva|Anastasia Zolotareva,Tennis,2026-12-02T05:00:00+00:00,A gagne au moins un set,0.6726,2026-12-01T17:32:29.005890+00:00,0
+Tennis|2026-12-02|Zhibek Kulambayeva|Anastasia Zolotareva,Tennis,2026-12-02T05:00:00+00:00,B gagne au moins un set,0.7277,2026-12-01T17:32:29.005890+00:00,1
+Tennis|2026-12-02|Zhibek Kulambayeva|Anastasia Zolotareva,Tennis,2026-12-02T05:00:00+00:00,A gagne sans perdre de set,0.2723,2026-12-01T17:32:29.005890+00:00,0
+Tennis|2026-12-02|Zhibek Kulambayeva|Anastasia Zolotareva,Tennis,2026-12-02T05:00:00+00:00,B gagne sans perdre de set,0.3274,2026-12-01T17:32:29.005890+00:00,1
+Tennis|2026-12-02|Zhibek Kulambayeva|Anastasia Zolotareva,Tennis,2026-12-02T05:00:00+00:00,Match qui va au bout,0.4003,2026-12-01T17:32:29.005890+00:00,0
+Tennis|2026-12-02|Zhibek Kulambayeva|Anastasia Zolotareva,Tennis,2026-12-02T05:00:00+00:00,A gagne le 1er set,0.4744,2026-12-01T17:32:29.005890+00:00,0
 Tennis|2026-12-02|Sonay Kartal|Greet Minnen,Tennis,2026-12-02T14:30:00+00:00,A gagne au moins un set,0.9007,2026-12-01T17:32:29.005890+00:00,
 Tennis|2026-12-02|Sonay Kartal|Greet Minnen,Tennis,2026-12-02T14:30:00+00:00,B gagne au moins un set,0.4217,2026-12-01T17:32:29.005890+00:00,
 Tennis|2026-12-02|Sonay Kartal|Greet Minnen,Tennis,2026-12-02T14:30:00+00:00,A gagne sans perdre de set,0.5783,2026-12-01T17:32:29.005890+00:00,
@@ -5801,3 +5801,107 @@ Tennis|2026-12-02|Tatjana Maria|Laura Pigossi,Tennis,2026-12-02T17:00:00+00:00,A
 Tennis|2026-12-02|Tatjana Maria|Laura Pigossi,Tennis,2026-12-02T17:00:00+00:00,B gagne sans perdre de set,0.0988,2026-12-02T07:48:25.659134+00:00,
 Tennis|2026-12-02|Tatjana Maria|Laura Pigossi,Tennis,2026-12-02T17:00:00+00:00,Match qui va au bout,0.322,2026-12-02T07:48:25.659134+00:00,
 Tennis|2026-12-02|Tatjana Maria|Laura Pigossi,Tennis,2026-12-02T17:00:00+00:00,A gagne le 1er set,0.7259,2026-12-02T07:48:25.659134+00:00,
+Foot|E0|2026-12-03|Tottenham|Fulham,Foot,2026-12-03T20:00:00+00:00,"Plus de 1,5 but",0.711,2026-12-02T17:38:35.267516+00:00,
+Foot|E0|2026-12-03|Tottenham|Fulham,Foot,2026-12-03T20:00:00+00:00,"Plus de 2,5 buts",0.4434,2026-12-02T17:38:35.267516+00:00,
+Foot|E0|2026-12-03|Tottenham|Fulham,Foot,2026-12-03T20:00:00+00:00,"Moins de 2,5 buts",0.5566,2026-12-02T17:38:35.267516+00:00,
+Foot|E0|2026-12-03|Tottenham|Fulham,Foot,2026-12-03T20:00:00+00:00,"Moins de 3,5 buts",0.7681,2026-12-02T17:38:35.267516+00:00,
+Foot|E0|2026-12-03|Tottenham|Fulham,Foot,2026-12-03T20:00:00+00:00,"Moins de 4,5 buts",0.8977,2026-12-02T17:38:35.267516+00:00,
+Foot|E0|2026-12-03|Tottenham|Fulham,Foot,2026-12-03T20:00:00+00:00,Domicile marque,0.7246,2026-12-02T17:38:35.267516+00:00,
+Foot|E0|2026-12-03|Tottenham|Fulham,Foot,2026-12-03T20:00:00+00:00,Extérieur marque,0.6867,2026-12-02T17:38:35.267516+00:00,
+Foot|E0|2026-12-03|Tottenham|Fulham,Foot,2026-12-03T20:00:00+00:00,Les deux équipes marquent,0.5063,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Real Jaen CF|Valencia,Foot,2026-12-03T20:00:00+00:00,"Plus de 1,5 but",0.7338,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Real Jaen CF|Valencia,Foot,2026-12-03T20:00:00+00:00,"Plus de 2,5 buts",0.4831,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Real Jaen CF|Valencia,Foot,2026-12-03T20:00:00+00:00,"Moins de 2,5 buts",0.5169,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Real Jaen CF|Valencia,Foot,2026-12-03T20:00:00+00:00,"Moins de 3,5 buts",0.7346,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Real Jaen CF|Valencia,Foot,2026-12-03T20:00:00+00:00,"Moins de 4,5 buts",0.8765,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Real Jaen CF|Valencia,Foot,2026-12-03T20:00:00+00:00,Domicile marque,0.7059,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Real Jaen CF|Valencia,Foot,2026-12-03T20:00:00+00:00,Extérieur marque,0.749,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Real Jaen CF|Valencia,Foot,2026-12-03T20:00:00+00:00,Les deux équipes marquent,0.5287,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Amorebieta|Osasuna,Foot,2026-12-03T20:00:00+00:00,"Plus de 1,5 but",0.4017,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Amorebieta|Osasuna,Foot,2026-12-03T20:00:00+00:00,"Plus de 2,5 buts",0.162,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Amorebieta|Osasuna,Foot,2026-12-03T20:00:00+00:00,"Moins de 2,5 buts",0.838,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Amorebieta|Osasuna,Foot,2026-12-03T20:00:00+00:00,"Moins de 3,5 buts",0.9484,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Amorebieta|Osasuna,Foot,2026-12-03T20:00:00+00:00,"Moins de 4,5 buts",0.9865,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Amorebieta|Osasuna,Foot,2026-12-03T20:00:00+00:00,Domicile marque,0.6418,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Amorebieta|Osasuna,Foot,2026-12-03T20:00:00+00:00,Extérieur marque,0.2985,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Amorebieta|Osasuna,Foot,2026-12-03T20:00:00+00:00,Les deux équipes marquent,0.1916,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Coria|Málaga,Foot,2026-12-03T20:00:00+00:00,"Plus de 1,5 but",0.7554,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Coria|Málaga,Foot,2026-12-03T20:00:00+00:00,"Plus de 2,5 buts",0.5119,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Coria|Málaga,Foot,2026-12-03T20:00:00+00:00,"Moins de 2,5 buts",0.4881,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Coria|Málaga,Foot,2026-12-03T20:00:00+00:00,"Moins de 3,5 buts",0.7091,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Coria|Málaga,Foot,2026-12-03T20:00:00+00:00,"Moins de 4,5 buts",0.8595,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Coria|Málaga,Foot,2026-12-03T20:00:00+00:00,Domicile marque,0.5514,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Coria|Málaga,Foot,2026-12-03T20:00:00+00:00,Extérieur marque,0.8535,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Coria|Málaga,Foot,2026-12-03T20:00:00+00:00,Les deux équipes marquent,0.4707,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Real Zaragoza|Burgos,Foot,2026-12-03T20:00:00+00:00,"Plus de 1,5 but",0.6385,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Real Zaragoza|Burgos,Foot,2026-12-03T20:00:00+00:00,"Plus de 2,5 buts",0.3698,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Real Zaragoza|Burgos,Foot,2026-12-03T20:00:00+00:00,"Moins de 2,5 buts",0.6302,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Real Zaragoza|Burgos,Foot,2026-12-03T20:00:00+00:00,"Moins de 3,5 buts",0.8248,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Real Zaragoza|Burgos,Foot,2026-12-03T20:00:00+00:00,"Moins de 4,5 buts",0.9305,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Real Zaragoza|Burgos,Foot,2026-12-03T20:00:00+00:00,Domicile marque,0.4757,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Real Zaragoza|Burgos,Foot,2026-12-03T20:00:00+00:00,Extérieur marque,0.7827,2026-12-02T17:38:35.267516+00:00,
+Foot|CDR|2026-12-03|Real Zaragoza|Burgos,Foot,2026-12-03T20:00:00+00:00,Les deux équipes marquent,0.3723,2026-12-02T17:38:35.267516+00:00,
+Foot|CIT|2026-12-03|Juventus|Sassuolo,Foot,2026-12-03T20:00:00+00:00,"Plus de 1,5 but",0.8158,2026-12-02T17:38:35.267516+00:00,
+Foot|CIT|2026-12-03|Juventus|Sassuolo,Foot,2026-12-03T20:00:00+00:00,"Plus de 2,5 buts",0.5996,2026-12-02T17:38:35.267516+00:00,
+Foot|CIT|2026-12-03|Juventus|Sassuolo,Foot,2026-12-03T20:00:00+00:00,"Moins de 2,5 buts",0.4004,2026-12-02T17:38:35.267516+00:00,
+Foot|CIT|2026-12-03|Juventus|Sassuolo,Foot,2026-12-03T20:00:00+00:00,"Moins de 3,5 buts",0.624,2026-12-02T17:38:35.267516+00:00,
+Foot|CIT|2026-12-03|Juventus|Sassuolo,Foot,2026-12-03T20:00:00+00:00,"Moins de 4,5 buts",0.7976,2026-12-02T17:38:35.267516+00:00,
+Foot|CIT|2026-12-03|Juventus|Sassuolo,Foot,2026-12-03T20:00:00+00:00,Domicile marque,0.8929,2026-12-02T17:38:35.267516+00:00,
+Foot|CIT|2026-12-03|Juventus|Sassuolo,Foot,2026-12-03T20:00:00+00:00,Extérieur marque,0.5808,2026-12-02T17:38:35.267516+00:00,
+Foot|CIT|2026-12-03|Juventus|Sassuolo,Foot,2026-12-03T20:00:00+00:00,Les deux équipes marquent,0.5186,2026-12-02T17:38:35.267516+00:00,
+Foot|KNVB|2026-12-03|Ajax Amsterdam|FC Den Bosch,Foot,2026-12-03T20:00:00+00:00,"Plus de 1,5 but",0.9466,2026-12-02T17:38:35.267516+00:00,
+Foot|KNVB|2026-12-03|Ajax Amsterdam|FC Den Bosch,Foot,2026-12-03T20:00:00+00:00,"Plus de 2,5 buts",0.8441,2026-12-02T17:38:35.267516+00:00,
+Foot|KNVB|2026-12-03|Ajax Amsterdam|FC Den Bosch,Foot,2026-12-03T20:00:00+00:00,"Moins de 2,5 buts",0.1559,2026-12-02T17:38:35.267516+00:00,
+Foot|KNVB|2026-12-03|Ajax Amsterdam|FC Den Bosch,Foot,2026-12-03T20:00:00+00:00,"Moins de 3,5 buts",0.3156,2026-12-02T17:38:35.267516+00:00,
+Foot|KNVB|2026-12-03|Ajax Amsterdam|FC Den Bosch,Foot,2026-12-03T20:00:00+00:00,"Moins de 4,5 buts",0.502,2026-12-02T17:38:35.267516+00:00,
+Foot|KNVB|2026-12-03|Ajax Amsterdam|FC Den Bosch,Foot,2026-12-03T20:00:00+00:00,Domicile marque,0.9838,2026-12-02T17:38:35.267516+00:00,
+Foot|KNVB|2026-12-03|Ajax Amsterdam|FC Den Bosch,Foot,2026-12-03T20:00:00+00:00,Extérieur marque,0.419,2026-12-02T17:38:35.267516+00:00,
+Foot|KNVB|2026-12-03|Ajax Amsterdam|FC Den Bosch,Foot,2026-12-03T20:00:00+00:00,Les deux équipes marquent,0.4122,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|Philadelphia 76ers|Denver Nuggets,NBA,2026-12-03T00:00:00+00:00,Domicile plus de 103.5 pts,0.801,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|Philadelphia 76ers|Denver Nuggets,NBA,2026-12-03T00:00:00+00:00,Extérieur plus de 101.5 pts,0.8034,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|Detroit Pistons|Memphis Grizzlies,NBA,2026-12-03T00:00:00+00:00,Total plus de 205.5 pts,0.7751,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|Detroit Pistons|Memphis Grizzlies,NBA,2026-12-03T00:00:00+00:00,Total moins de 235.5 pts,0.7662,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|Detroit Pistons|Memphis Grizzlies,NBA,2026-12-03T00:00:00+00:00,Domicile plus de 100.5 pts,0.8044,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|San Antonio Spurs|Toronto Raptors,NBA,2026-12-03T01:00:00+00:00,Total plus de 202.5 pts,0.7726,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|San Antonio Spurs|Toronto Raptors,NBA,2026-12-03T01:00:00+00:00,Total moins de 232.5 pts,0.7686,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|Atlanta Hawks|Indiana Pacers,NBA,2026-12-03T01:00:00+00:00,Total plus de 212.5 pts,0.7706,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|Atlanta Hawks|Indiana Pacers,NBA,2026-12-03T01:00:00+00:00,Total moins de 242.5 pts,0.7706,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|Atlanta Hawks|Indiana Pacers,NBA,2026-12-03T01:00:00+00:00,Domicile plus de 106.5 pts,0.8076,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|Atlanta Hawks|Indiana Pacers,NBA,2026-12-03T01:00:00+00:00,Extérieur plus de 99.5 pts,0.8072,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|New Orleans Pelicans|Los Angeles Lakers,NBA,2026-12-03T01:00:00+00:00,Total plus de 212.5 pts,0.7803,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|New Orleans Pelicans|Los Angeles Lakers,NBA,2026-12-03T01:00:00+00:00,Total moins de 242.5 pts,0.7608,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|Milwaukee Bucks|New York Knicks,NBA,2026-12-03T01:00:00+00:00,Total plus de 203.5 pts,0.7725,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|Milwaukee Bucks|New York Knicks,NBA,2026-12-03T01:00:00+00:00,Total moins de 233.5 pts,0.7688,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|Dallas Mavericks|Orlando Magic,NBA,2026-12-03T01:00:00+00:00,Total plus de 204.5 pts,0.7825,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|Dallas Mavericks|Orlando Magic,NBA,2026-12-03T01:00:00+00:00,Total moins de 234.5 pts,0.7584,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|Phoenix Suns|Sacramento Kings,NBA,2026-12-03T02:00:00+00:00,Total plus de 207.5 pts,0.772,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|Phoenix Suns|Sacramento Kings,NBA,2026-12-03T02:00:00+00:00,Total moins de 237.5 pts,0.7693,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|Phoenix Suns|Sacramento Kings,NBA,2026-12-03T02:00:00+00:00,Domicile plus de 106.5 pts,0.8041,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|Phoenix Suns|Sacramento Kings,NBA,2026-12-03T02:00:00+00:00,Extérieur plus de 94.5 pts,0.8127,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|LA Clippers|Minnesota Timberwolves,NBA,2026-12-03T03:30:00+00:00,Total plus de 199.5 pts,0.7758,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|LA Clippers|Minnesota Timberwolves,NBA,2026-12-03T03:30:00+00:00,Total moins de 229.5 pts,0.7654,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-03|LA Clippers|Minnesota Timberwolves,NBA,2026-12-03T03:30:00+00:00,Extérieur plus de 100.5 pts,0.805,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-04|Miami Heat|Washington Wizards,NBA,2026-12-04T00:30:00+00:00,Total plus de 223.5 pts,0.781,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-04|Miami Heat|Washington Wizards,NBA,2026-12-04T00:30:00+00:00,Total moins de 253.5 pts,0.76,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-04|Miami Heat|Washington Wizards,NBA,2026-12-04T00:30:00+00:00,Domicile plus de 115.5 pts,0.7911,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-04|Miami Heat|Washington Wizards,NBA,2026-12-04T00:30:00+00:00,Extérieur plus de 103.5 pts,0.7943,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-04|Chicago Bulls|Cleveland Cavaliers,NBA,2026-12-04T01:00:00+00:00,Total plus de 226.5 pts,0.7759,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-04|Chicago Bulls|Cleveland Cavaliers,NBA,2026-12-04T01:00:00+00:00,Total moins de 256.5 pts,0.7653,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-04|Chicago Bulls|Cleveland Cavaliers,NBA,2026-12-04T01:00:00+00:00,Domicile plus de 112.5 pts,0.7911,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-04|Chicago Bulls|Cleveland Cavaliers,NBA,2026-12-04T01:00:00+00:00,Extérieur plus de 108.5 pts,0.809,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-04|Portland Trail Blazers|Utah Jazz,NBA,2026-12-04T03:00:00+00:00,Total plus de 205.5 pts,0.7838,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-04|Portland Trail Blazers|Utah Jazz,NBA,2026-12-04T03:00:00+00:00,Total moins de 235.5 pts,0.757,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-04|Portland Trail Blazers|Utah Jazz,NBA,2026-12-04T03:00:00+00:00,Domicile plus de 104.5 pts,0.8028,2026-12-02T17:38:35.267516+00:00,
+NBA|2026-12-04|Portland Trail Blazers|Utah Jazz,NBA,2026-12-04T03:00:00+00:00,Extérieur plus de 95.5 pts,0.8096,2026-12-02T17:38:35.267516+00:00,
+Tennis|2026-12-03|Veronika Podrez|Weronika Falkowska,Tennis,2026-12-03T10:00:00+00:00,A gagne au moins un set,0.7522,2026-12-02T17:38:35.267516+00:00,
+Tennis|2026-12-03|Veronika Podrez|Weronika Falkowska,Tennis,2026-12-03T10:00:00+00:00,B gagne au moins un set,0.6454,2026-12-02T17:38:35.267516+00:00,
+Tennis|2026-12-03|Veronika Podrez|Weronika Falkowska,Tennis,2026-12-03T10:00:00+00:00,A gagne sans perdre de set,0.3546,2026-12-02T17:38:35.267516+00:00,
+Tennis|2026-12-03|Veronika Podrez|Weronika Falkowska,Tennis,2026-12-03T10:00:00+00:00,B gagne sans perdre de set,0.2478,2026-12-02T17:38:35.267516+00:00,
+Tennis|2026-12-03|Veronika Podrez|Weronika Falkowska,Tennis,2026-12-03T10:00:00+00:00,Match qui va au bout,0.3975,2026-12-02T17:38:35.267516+00:00,
+Tennis|2026-12-03|Veronika Podrez|Weronika Falkowska,Tennis,2026-12-03T10:00:00+00:00,A gagne le 1er set,0.5495,2026-12-02T17:38:35.267516+00:00,
+Tennis|2026-12-03|Katarina Zavatska|Clara Burel,Tennis,2026-12-03T18:00:00+00:00,A gagne au moins un set,0.3815,2026-12-02T17:38:35.267516+00:00,
+Tennis|2026-12-03|Katarina Zavatska|Clara Burel,Tennis,2026-12-03T18:00:00+00:00,B gagne au moins un set,0.9194,2026-12-02T17:38:35.267516+00:00,
+Tennis|2026-12-03|Katarina Zavatska|Clara Burel,Tennis,2026-12-03T18:00:00+00:00,A gagne sans perdre de set,0.0806,2026-12-02T17:38:35.267516+00:00,
+Tennis|2026-12-03|Katarina Zavatska|Clara Burel,Tennis,2026-12-03T18:00:00+00:00,B gagne sans perdre de set,0.6185,2026-12-02T17:38:35.267516+00:00,
+Tennis|2026-12-03|Katarina Zavatska|Clara Burel,Tennis,2026-12-03T18:00:00+00:00,Match qui va au bout,0.3009,2026-12-02T17:38:35.267516+00:00,
+Tennis|2026-12-03|Katarina Zavatska|Clara Burel,Tennis,2026-12-03T18:00:00+00:00,A gagne le 1er set,0.2461,2026-12-02T17:38:35.267516+00:00,
