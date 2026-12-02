@@ -843,13 +843,13 @@ Foot|F1|2026-11-27|Brest|Paris FC,Foot,Ligue 1,2026-11-27T19:45:00+00:00,Brest,P
 Foot|P1|2026-11-27|Maritimo|Nacional,Foot,Liga Portugal,2026-11-27T20:15:00+00:00,Maritimo,Nacional,0.3007,0.2329,0.4664,2026-11-26T16:46:39.294681+00:00,B,1-2
 Foot|E1|2026-11-27|Southampton|Middlesbrough,Foot,Championship,2026-11-27T20:00:00+00:00,Southampton,Middlesbrough,0.4979,0.2438,0.2583,2026-11-26T16:46:39.294681+00:00,A,2-0
 Foot|SP2|2026-11-27|Leganes|Sabadell,Foot,Segunda,2026-11-27T19:30:00+00:00,Leganes,Sabadell,0.3544,0.3447,0.3009,2026-11-26T16:46:39.294681+00:00,N,0-0
-Foot|N2|2026-11-27|FC Dordrecht|Vitesse,Foot,Eerste Divisie,2026-11-27T19:00:00+00:00,FC Dordrecht,Vitesse,0.3088,0.2411,0.4501,2026-11-26T16:46:39.294681+00:00,,
+Foot|N2|2026-11-27|FC Dordrecht|Vitesse,Foot,Eerste Divisie,2026-11-27T19:00:00+00:00,FC Dordrecht,Vitesse,0.3088,0.2411,0.4501,2026-11-26T16:46:39.294681+00:00,X,
 Foot|N2|2026-11-27|Jong Ajax|Heracles Almelo,Foot,Eerste Divisie,2026-11-27T19:00:00+00:00,Jong Ajax,Heracles Almelo,0.0977,0.1225,0.7798,2026-11-26T16:46:39.294681+00:00,N,4-4
-Foot|N2|2026-11-27|Jong AZ|TOP Oss,Foot,Eerste Divisie,2026-11-27T19:00:00+00:00,Jong AZ,TOP Oss,0.4636,0.2055,0.3309,2026-11-26T16:46:39.294681+00:00,,
-Foot|N2|2026-11-27|Jong FC Utrecht|Almere City,Foot,Eerste Divisie,2026-11-27T19:00:00+00:00,Jong FC Utrecht,Almere City,0.273,0.1929,0.5341,2026-11-26T16:46:39.294681+00:00,,
+Foot|N2|2026-11-27|Jong AZ|TOP Oss,Foot,Eerste Divisie,2026-11-27T19:00:00+00:00,Jong AZ,TOP Oss,0.4636,0.2055,0.3309,2026-11-26T16:46:39.294681+00:00,X,
+Foot|N2|2026-11-27|Jong FC Utrecht|Almere City,Foot,Eerste Divisie,2026-11-27T19:00:00+00:00,Jong FC Utrecht,Almere City,0.273,0.1929,0.5341,2026-11-26T16:46:39.294681+00:00,X,
 Foot|N2|2026-11-27|MVV Maastricht|Jong PSV,Foot,Eerste Divisie,2026-11-27T19:00:00+00:00,MVV Maastricht,Jong PSV,0.3026,0.2286,0.4688,2026-11-26T16:46:39.294681+00:00,A,3-2
 Foot|N2|2026-11-27|NAC Breda|FC Den Bosch,Foot,Eerste Divisie,2026-11-27T19:00:00+00:00,NAC Breda,FC Den Bosch,0.6295,0.1791,0.1914,2026-11-26T16:46:39.294681+00:00,A,6-2
-Foot|N2|2026-11-27|VVV-Venlo|RKC Waalwijk,Foot,Eerste Divisie,2026-11-27T19:00:00+00:00,VVV-Venlo,RKC Waalwijk,0.4215,0.2165,0.362,2026-11-26T16:46:39.294681+00:00,,
+Foot|N2|2026-11-27|VVV-Venlo|RKC Waalwijk,Foot,Eerste Divisie,2026-11-27T19:00:00+00:00,VVV-Venlo,RKC Waalwijk,0.4215,0.2165,0.362,2026-11-26T16:46:39.294681+00:00,X,
 Foot|CDF|2026-11-27|Le Pays Du Valois|Valenciennes,Foot,Coupe de France,2026-11-27T19:00:00+00:00,Le Pays Du Valois,Valenciennes,0.8343,0.1371,0.0286,2026-11-26T16:46:39.294681+00:00,B,1-2
 Foot|CDF|2026-11-27|Pays de Saint-Omer|Caen,Foot,Coupe de France,2026-11-27T19:00:00+00:00,Pays de Saint-Omer,Caen,0.7586,0.149,0.0924,2026-11-26T16:46:39.294681+00:00,A,1-0
 Foot|SCC|2026-11-27|Largs Thistle|Ayr United,Foot,Scottish Cup,2026-11-27T19:30:00+00:00,Largs Thistle,Ayr United,0.3967,0.3142,0.2891,2026-11-26T16:46:39.294681+00:00,B,0-3
@@ -1093,7 +1093,7 @@ Foot|T1|2026-11-30|Besiktas|Galatasaray,Foot,Süper Lig,2026-11-30T18:00:00+00:0
 Foot|CDF|2026-11-29|Biesheim|Racing Besancon,Foot,Coupe de France,2026-11-29T14:00:00+00:00,Biesheim,Racing Besancon,0.4984,0.2082,0.2934,2026-11-29T06:27:51.107415+00:00,N,0-0
 Tennis|2026-11-29|Veronika Erjavec|Guiomar Maristany Zuleta De Reales,Tennis,WTA · IEB+ Argentina Open · Finale,2026-11-29T16:00:00+00:00,Veronika Erjavec,Guiomar Maristany Zuleta De Reales,0.2912,,0.7088,2026-11-29T06:27:51.107415+00:00,A,
 Tennis|2026-11-30|Sonay Kartal|Barbora Palicova,Tennis,WTA · Open Angers Loire Trélazé · 1er tour,2026-11-30T05:00:00+00:00,Sonay Kartal,Barbora Palicova,0.874,,0.126,2026-11-29T06:27:51.107415+00:00,A,
-Tennis|2026-11-30|Alice Tubello|Oceane Dodin,Tennis,WTA · Open Angers Loire Trélazé · 1er tour,2026-11-30T05:00:00+00:00,Alice Tubello,Oceane Dodin,0.7635,,0.2365,2026-11-29T06:27:51.107415+00:00,,
+Tennis|2026-11-30|Alice Tubello|Oceane Dodin,Tennis,WTA · Open Angers Loire Trélazé · 1er tour,2026-11-30T05:00:00+00:00,Alice Tubello,Oceane Dodin,0.7635,,0.2365,2026-11-29T06:27:51.107415+00:00,B,
 Tennis|2026-11-30|Darya Astakhova|Zhang Shuai,Tennis,WTA · Open Angers Loire Trélazé · 1er tour,2026-11-30T05:00:00+00:00,Darya Astakhova,Zhang Shuai,0.3507,,0.6493,2026-11-29T06:27:51.107415+00:00,B,
 Tennis|2026-11-30|Veronika Podrez|Mariam Bolkvadze,Tennis,WTA · Open Angers Loire Trélazé · 1er tour,2026-11-30T05:00:00+00:00,Veronika Podrez,Mariam Bolkvadze,0.5062,,0.4938,2026-11-29T06:27:51.107415+00:00,,
 Tennis|2026-11-30|Anna-Lena Friedsam|Lisa Pigato,Tennis,WTA · Open Angers Loire Trélazé · 1er tour,2026-11-30T05:00:00+00:00,Anna-Lena Friedsam,Lisa Pigato,0.4541,,0.5459,2026-11-29T06:27:51.107415+00:00,B,
@@ -1110,15 +1110,15 @@ NBA|2026-12-01|Houston Rockets|Los Angeles Lakers,NBA,NBA,2026-12-01T00:30:00+00
 NBA|2026-12-01|Milwaukee Bucks|San Antonio Spurs,NBA,NBA,2026-12-01T01:00:00+00:00,Milwaukee Bucks,San Antonio Spurs,0.1311,,0.8689,2026-11-29T16:29:33.699091+00:00,A,132-125
 NBA|2026-12-01|Dallas Mavericks|Boston Celtics,NBA,NBA,2026-12-01T01:00:00+00:00,Dallas Mavericks,Boston Celtics,0.3701,,0.6299,2026-11-29T16:29:33.699091+00:00,B,101-125
 NBA|2026-12-01|Sacramento Kings|New Orleans Pelicans,NBA,NBA,2026-12-01T03:00:00+00:00,Sacramento Kings,New Orleans Pelicans,0.4568,,0.5432,2026-11-29T16:29:33.699091+00:00,B,105-113
-Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,DFB-Pokal,2026-12-01T17:00:00+00:00,Holstein Kiel,FC Cologne,0.6599,0.2147,0.1254,2026-11-30T05:36:29.054714+00:00,,
-Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,DFB-Pokal,2026-12-01T17:00:00+00:00,VfB Stuttgart,Dynamo Dresden,0.9036,0.0717,0.0247,2026-11-30T05:36:29.054714+00:00,,
-Tennis|2026-12-01|Alice Tubello|Oceane Dodin,Tennis,WTA · Open Angers Loire Trélazé · 1er tour,2026-12-01T05:00:00+00:00,Alice Tubello,Oceane Dodin,0.7633,,0.2367,2026-11-30T05:36:29.054714+00:00,,
+Foot|DFB|2026-12-01|Holstein Kiel|FC Cologne,Foot,DFB-Pokal,2026-12-01T17:00:00+00:00,Holstein Kiel,FC Cologne,0.6599,0.2147,0.1254,2026-11-30T05:36:29.054714+00:00,A,5-2
+Foot|DFB|2026-12-01|VfB Stuttgart|Dynamo Dresden,Foot,DFB-Pokal,2026-12-01T17:00:00+00:00,VfB Stuttgart,Dynamo Dresden,0.9036,0.0717,0.0247,2026-11-30T05:36:29.054714+00:00,A,2-1
+Tennis|2026-12-01|Alice Tubello|Oceane Dodin,Tennis,WTA · Open Angers Loire Trélazé · 1er tour,2026-12-01T05:00:00+00:00,Alice Tubello,Oceane Dodin,0.7633,,0.2367,2026-11-30T05:36:29.054714+00:00,B,
 Tennis|2026-12-01|Veronika Podrez|Mariam Bolkvadze,Tennis,WTA · Open Angers Loire Trélazé · 1er tour,2026-12-01T05:00:00+00:00,Veronika Podrez,Mariam Bolkvadze,0.5062,,0.4938,2026-11-30T05:36:29.054714+00:00,,
 Tennis|2026-12-01|Anastasia Zolotareva|Laura Samson,Tennis,WTA · Quito Open · 1er tour,2026-12-01T05:00:00+00:00,Anastasia Zolotareva,Laura Samson,0.2896,,0.7104,2026-11-30T05:36:29.054714+00:00,A,
-Foot|CDR|2026-12-01|Reus FC Reddis|Racing Santander,Foot,Copa del Rey,2026-12-01T18:00:00+00:00,Reus FC Reddis,Racing Santander,0.5405,0.2754,0.1841,2026-11-30T06:55:13.662156+00:00,,
-Foot|CDR|2026-12-01|Antequera CF|Levante,Foot,Copa del Rey,2026-12-01T18:00:00+00:00,Antequera CF,Levante,0.0989,0.1815,0.7196,2026-11-30T06:55:13.662156+00:00,,
-Foot|CDR|2026-12-01|Huesca|Girona,Foot,Copa del Rey,2026-12-01T18:30:00+00:00,Huesca,Girona,0.2098,0.259,0.5312,2026-11-30T06:55:13.662156+00:00,,
-Foot|KNVB|2026-12-01|RKC Waalwijk|SC Cambuur,Foot,KNVB Beker,2026-12-01T17:45:00+00:00,RKC Waalwijk,SC Cambuur,0.1533,0.1448,0.7019,2026-11-30T06:55:13.662156+00:00,,
+Foot|CDR|2026-12-01|Reus FC Reddis|Racing Santander,Foot,Copa del Rey,2026-12-01T18:00:00+00:00,Reus FC Reddis,Racing Santander,0.5405,0.2754,0.1841,2026-11-30T06:55:13.662156+00:00,A,3-1
+Foot|CDR|2026-12-01|Antequera CF|Levante,Foot,Copa del Rey,2026-12-01T18:00:00+00:00,Antequera CF,Levante,0.0989,0.1815,0.7196,2026-11-30T06:55:13.662156+00:00,A,2-0
+Foot|CDR|2026-12-01|Huesca|Girona,Foot,Copa del Rey,2026-12-01T18:30:00+00:00,Huesca,Girona,0.2098,0.259,0.5312,2026-11-30T06:55:13.662156+00:00,B,2-3
+Foot|KNVB|2026-12-01|RKC Waalwijk|SC Cambuur,Foot,KNVB Beker,2026-12-01T17:45:00+00:00,RKC Waalwijk,SC Cambuur,0.1533,0.1448,0.7019,2026-11-30T06:55:13.662156+00:00,B,1-2
 Foot|E0|2026-12-01|Coventry|Ipswich,Foot,Premier League,2026-12-01T20:00:00+00:00,Coventry,Ipswich,0.4755,0.2259,0.2985,2026-11-30T16:42:27.030623+00:00,,
 Foot|E2|2026-12-01|Leyton Orient|Peterboro,Foot,League One,2026-12-01T19:00:00+00:00,Leyton Orient,Peterboro,0.5557,0.2302,0.2141,2026-11-30T16:42:27.030623+00:00,,
 Foot|E2|2026-12-01|Barnsley|Wycombe,Foot,League One,2026-12-01T19:45:00+00:00,Barnsley,Wycombe,0.3236,0.2361,0.4403,2026-11-30T16:42:27.030623+00:00,,
@@ -1145,21 +1145,21 @@ Foot|E3|2026-12-01|Oldham|Bristol Rvs,Foot,League Two,2026-12-01T19:45:00+00:00,
 Foot|E3|2026-12-01|York|Shrewsbury,Foot,League Two,2026-12-01T19:45:00+00:00,York,Shrewsbury,0.6209,0.2146,0.1645,2026-11-30T16:42:27.030623+00:00,,
 Foot|SC1|2026-12-01|Dunfermline|Arbroath,Foot,Scottish Championship,2026-12-01T19:45:00+00:00,Dunfermline,Arbroath,0.5155,0.3166,0.1679,2026-11-30T16:42:27.030623+00:00,,
 Foot|SC1|2026-12-01|Morton|Ayr,Foot,Scottish Championship,2026-12-01T19:45:00+00:00,Morton,Ayr,0.3567,0.3053,0.338,2026-11-30T16:42:27.030623+00:00,,
-Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,Copa del Rey,2026-12-01T19:00:00+00:00,Ponferradina,FC Andorra,0.2098,0.2375,0.5528,2026-11-30T16:42:27.030623+00:00,,
-Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,Copa del Rey,2026-12-01T19:00:00+00:00,Albacete,Las Palmas,0.3453,0.2696,0.3851,2026-11-30T16:42:27.030623+00:00,,
-Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,Copa del Rey,2026-12-01T20:00:00+00:00,Numancia,Athletic Club,0.0902,0.1789,0.7309,2026-11-30T16:42:27.030623+00:00,,
-Foot|CDR|2026-12-01|Gimnástica Torrelavega|Alavés,Foot,Copa del Rey,2026-12-01T20:00:00+00:00,Gimnástica Torrelavega,Alavés,0.0882,0.1846,0.7272,2026-11-30T16:42:27.030623+00:00,,
-Foot|CDR|2026-12-01|FC Cartagena|Elche,Foot,Copa del Rey,2026-12-01T20:00:00+00:00,FC Cartagena,Elche,0.1051,0.174,0.7209,2026-11-30T16:42:27.030623+00:00,,
-Foot|CDR|2026-12-01|CE Europa|Rayo Vallecano,Foot,Copa del Rey,2026-12-01T20:00:00+00:00,CE Europa,Rayo Vallecano,0.0917,0.1981,0.7102,2026-11-30T16:42:27.030623+00:00,,
-Foot|CDR|2026-12-01|CD Extremadura|Real Betis,Foot,Copa del Rey,2026-12-01T20:00:00+00:00,CD Extremadura,Real Betis,0.0529,0.1255,0.8216,2026-11-30T16:42:27.030623+00:00,,
-Foot|CIT|2026-12-01|Internazionale|Genoa,Foot,Coppa Italia,2026-12-01T20:00:00+00:00,Internazionale,Genoa,0.753,0.1563,0.0907,2026-11-30T16:42:27.030623+00:00,,
-Foot|DFB|2026-12-01|Bayern Munich|Hertha Berlin,Foot,DFB-Pokal,2026-12-01T19:45:00+00:00,Bayern Munich,Hertha Berlin,0.9887,0.0092,0.0021,2026-11-30T16:42:27.030623+00:00,,
-Foot|DFB|2026-12-01|Borussia Mönchengladbach|SV Darmstadt 98,Foot,DFB-Pokal,2026-12-01T19:45:00+00:00,Borussia Mönchengladbach,SV Darmstadt 98,0.3988,0.3114,0.2898,2026-11-30T16:42:27.030623+00:00,,
-Foot|KNVB|2026-12-01|AFC|Purmersteijn,Foot,KNVB Beker,2026-12-01T19:00:00+00:00,AFC,Purmersteijn,0.3988,0.3114,0.2898,2026-11-30T16:42:27.030623+00:00,,
-Foot|KNVB|2026-12-01|Almere City|VVSB,Foot,KNVB Beker,2026-12-01T19:00:00+00:00,Almere City,VVSB,0.5234,0.2471,0.2295,2026-11-30T16:42:27.030623+00:00,,
-Foot|KNVB|2026-12-01|NAC Breda|SC Genemuiden,Foot,KNVB Beker,2026-12-01T19:00:00+00:00,NAC Breda,SC Genemuiden,0.5689,0.2474,0.1837,2026-11-30T16:42:27.030623+00:00,,
-Foot|KNVB|2026-12-01|Willem II|Excelsior,Foot,KNVB Beker,2026-12-01T19:00:00+00:00,Willem II,Excelsior,0.2541,0.2423,0.5037,2026-11-30T16:42:27.030623+00:00,,
-Foot|KNVB|2026-12-01|Go Ahead Eagles|TOP Oss,Foot,KNVB Beker,2026-12-01T20:00:00+00:00,Go Ahead Eagles,TOP Oss,0.81,0.1211,0.069,2026-11-30T16:42:27.030623+00:00,,
+Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,Copa del Rey,2026-12-01T19:00:00+00:00,Ponferradina,FC Andorra,0.2098,0.2375,0.5528,2026-11-30T16:42:27.030623+00:00,B,1-2
+Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,Copa del Rey,2026-12-01T19:00:00+00:00,Albacete,Las Palmas,0.3453,0.2696,0.3851,2026-11-30T16:42:27.030623+00:00,A,2-1
+Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,Copa del Rey,2026-12-01T20:00:00+00:00,Numancia,Athletic Club,0.0902,0.1789,0.7309,2026-11-30T16:42:27.030623+00:00,B,0-2
+Foot|CDR|2026-12-01|Gimnástica Torrelavega|Alavés,Foot,Copa del Rey,2026-12-01T20:00:00+00:00,Gimnástica Torrelavega,Alavés,0.0882,0.1846,0.7272,2026-11-30T16:42:27.030623+00:00,B,0-2
+Foot|CDR|2026-12-01|FC Cartagena|Elche,Foot,Copa del Rey,2026-12-01T20:00:00+00:00,FC Cartagena,Elche,0.1051,0.174,0.7209,2026-11-30T16:42:27.030623+00:00,A,4-3
+Foot|CDR|2026-12-01|CE Europa|Rayo Vallecano,Foot,Copa del Rey,2026-12-01T20:00:00+00:00,CE Europa,Rayo Vallecano,0.0917,0.1981,0.7102,2026-11-30T16:42:27.030623+00:00,N,4-4
+Foot|CDR|2026-12-01|CD Extremadura|Real Betis,Foot,Copa del Rey,2026-12-01T20:00:00+00:00,CD Extremadura,Real Betis,0.0529,0.1255,0.8216,2026-11-30T16:42:27.030623+00:00,B,1-3
+Foot|CIT|2026-12-01|Internazionale|Genoa,Foot,Coppa Italia,2026-12-01T20:00:00+00:00,Internazionale,Genoa,0.753,0.1563,0.0907,2026-11-30T16:42:27.030623+00:00,A,1-0
+Foot|DFB|2026-12-01|Bayern Munich|Hertha Berlin,Foot,DFB-Pokal,2026-12-01T19:45:00+00:00,Bayern Munich,Hertha Berlin,0.9887,0.0092,0.0021,2026-11-30T16:42:27.030623+00:00,A,6-1
+Foot|DFB|2026-12-01|Borussia Mönchengladbach|SV Darmstadt 98,Foot,DFB-Pokal,2026-12-01T19:45:00+00:00,Borussia Mönchengladbach,SV Darmstadt 98,0.3988,0.3114,0.2898,2026-11-30T16:42:27.030623+00:00,B,1-2
+Foot|KNVB|2026-12-01|AFC|Purmersteijn,Foot,KNVB Beker,2026-12-01T19:00:00+00:00,AFC,Purmersteijn,0.3988,0.3114,0.2898,2026-11-30T16:42:27.030623+00:00,N,2-2
+Foot|KNVB|2026-12-01|Almere City|VVSB,Foot,KNVB Beker,2026-12-01T19:00:00+00:00,Almere City,VVSB,0.5234,0.2471,0.2295,2026-11-30T16:42:27.030623+00:00,A,3-0
+Foot|KNVB|2026-12-01|NAC Breda|SC Genemuiden,Foot,KNVB Beker,2026-12-01T19:00:00+00:00,NAC Breda,SC Genemuiden,0.5689,0.2474,0.1837,2026-11-30T16:42:27.030623+00:00,A,5-1
+Foot|KNVB|2026-12-01|Willem II|Excelsior,Foot,KNVB Beker,2026-12-01T19:00:00+00:00,Willem II,Excelsior,0.2541,0.2423,0.5037,2026-11-30T16:42:27.030623+00:00,N,1-1
+Foot|KNVB|2026-12-01|Go Ahead Eagles|TOP Oss,Foot,KNVB Beker,2026-12-01T20:00:00+00:00,Go Ahead Eagles,TOP Oss,0.81,0.1211,0.069,2026-11-30T16:42:27.030623+00:00,A,3-0
 NBA|2026-12-02|Philadelphia 76ers|Memphis Grizzlies,NBA,NBA,2026-12-02T00:00:00+00:00,Philadelphia 76ers,Memphis Grizzlies,0.3884,,0.6116,2026-11-30T16:42:27.030623+00:00,,
 NBA|2026-12-02|Cleveland Cavaliers|Indiana Pacers,NBA,NBA,2026-12-02T00:00:00+00:00,Cleveland Cavaliers,Indiana Pacers,0.6543,,0.3457,2026-11-30T16:42:27.030623+00:00,,
 NBA|2026-12-02|Miami Heat|Atlanta Hawks,NBA,NBA,2026-12-02T00:30:00+00:00,Miami Heat,Atlanta Hawks,0.5277,,0.4723,2026-11-30T16:42:27.030623+00:00,,
@@ -1223,3 +1223,8 @@ Tennis|2026-12-02|Julia Riera|Carolina Alves,Tennis,WTA · Quito Open · 2e tour
 Tennis|2026-12-02|Zhibek Kulambayeva|Anastasia Zolotareva,Tennis,WTA · Quito Open · 2e tour,2026-12-02T05:00:00+00:00,Zhibek Kulambayeva,Anastasia Zolotareva,0.4622,,0.5378,2026-12-01T17:32:28.730021+00:00,,
 Tennis|2026-12-02|Sonay Kartal|Greet Minnen,Tennis,WTA · Open Angers Loire Trélazé · 2e tour,2026-12-02T14:30:00+00:00,Sonay Kartal,Greet Minnen,0.8121,,0.1879,2026-12-01T17:32:28.730021+00:00,,
 Tennis|2026-12-03|Elsa Jacquemot|Aliona Falei,Tennis,WTA · Open Angers Loire Trélazé · 2e tour,2026-12-03T05:00:00+00:00,Elsa Jacquemot,Aliona Falei,0.4702,,0.5298,2026-12-01T17:32:28.730021+00:00,,
+Foot|CDR|2026-12-03|Atlético Paso|Sevilla,Foot,Copa del Rey,2026-12-03T18:00:00+00:00,Atlético Paso,Sevilla,0.0873,0.1667,0.746,2026-12-02T07:48:25.273341+00:00,,
+Foot|CDR|2026-12-03|Real Ávila|Getafe,Foot,Copa del Rey,2026-12-03T18:00:00+00:00,Real Ávila,Getafe,0.1419,0.2926,0.5655,2026-12-02T07:48:25.273341+00:00,,
+Foot|KNVB|2026-12-03|FC Emmen|FC Utrecht,Foot,KNVB Beker,2026-12-03T17:45:00+00:00,FC Emmen,FC Utrecht,0.091,0.125,0.784,2026-12-02T07:48:25.273341+00:00,,
+Foot|KNVB|2026-12-03|Roda JC Kerkrade|RKAV Volendam,Foot,KNVB Beker,2026-12-03T19:00:00+00:00,Roda JC Kerkrade,RKAV Volendam,0.3868,0.2988,0.3144,2026-12-02T07:48:25.273341+00:00,,
+Tennis|2026-12-02|Tatjana Maria|Laura Pigossi,Tennis,WTA · Quito Open · 2e tour,2026-12-02T17:00:00+00:00,Tatjana Maria,Laura Pigossi,0.813,,0.187,2026-12-02T07:48:25.273341+00:00,,
