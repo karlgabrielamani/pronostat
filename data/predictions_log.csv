@@ -1228,7 +1228,7 @@ Foot|CDR|2026-12-03|Real Ávila|Getafe,Foot,Copa del Rey,2026-12-03T18:00:00+00:
 Foot|KNVB|2026-12-03|FC Emmen|FC Utrecht,Foot,KNVB Beker,2026-12-03T17:45:00+00:00,FC Emmen,FC Utrecht,0.091,0.125,0.784,2026-12-02T07:48:25.273341+00:00,B,2-5
 Foot|KNVB|2026-12-03|Roda JC Kerkrade|RKAV Volendam,Foot,KNVB Beker,2026-12-03T19:00:00+00:00,Roda JC Kerkrade,RKAV Volendam,0.3868,0.2988,0.3144,2026-12-02T07:48:25.273341+00:00,N,2-2
 Tennis|2026-12-02|Tatjana Maria|Laura Pigossi,Tennis,WTA · Quito Open · 2e tour,2026-12-02T17:00:00+00:00,Tatjana Maria,Laura Pigossi,0.813,,0.187,2026-12-02T07:48:25.273341+00:00,B,
-Foot|E0|2026-12-03|Tottenham|Fulham,Foot,Premier League,2026-12-03T20:00:00+00:00,Tottenham,Fulham,0.3813,0.2978,0.3209,2026-12-02T17:38:34.867239+00:00,,
+Foot|E0|2026-12-03|Tottenham|Fulham,Foot,Premier League,2026-12-03T20:00:00+00:00,Tottenham,Fulham,0.3813,0.2978,0.3209,2026-12-02T17:38:34.867239+00:00,N,1-1
 Foot|CDR|2026-12-03|Real Jaen CF|Valencia,Foot,Copa del Rey,2026-12-03T20:00:00+00:00,Real Jaen CF,Valencia,0.3285,0.2712,0.4003,2026-12-02T17:38:34.867239+00:00,B,0-2
 Foot|CDR|2026-12-03|Amorebieta|Osasuna,Foot,Copa del Rey,2026-12-03T20:00:00+00:00,Amorebieta,Osasuna,0.4549,0.4254,0.1198,2026-12-02T17:38:34.867239+00:00,B,0-3
 Foot|CDR|2026-12-03|Coria|Málaga,Foot,Copa del Rey,2026-12-03T20:00:00+00:00,Coria,Málaga,0.1505,0.2204,0.6291,2026-12-02T17:38:34.867239+00:00,B,0-2
@@ -1341,5 +1341,23 @@ Foot|FAC|2026-12-05|Reading|Stockport County,Foot,FA Cup,2026-12-05T15:00:00+00:
 Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,FA Cup,2026-12-05T17:15:00+00:00,Dover Athletic,Leicester City,0.7671,0.1763,0.0566,2026-12-04T06:37:18.010951+00:00,,
 Tennis|2026-12-04|Aliona Falei|Elena Pridankina,Tennis,WTA · Open Angers Loire Trélazé · Quart de finale,2026-12-04T15:00:00+00:00,Aliona Falei,Elena Pridankina,0.5472,,0.4528,2026-12-04T06:37:18.010951+00:00,,
 Tennis|2026-12-04|Valeriya Strakhova|Anastasia Zolotareva,Tennis,WTA · Quito Open · Quart de finale,2026-12-04T15:00:00+00:00,Valeriya Strakhova,Anastasia Zolotareva,0.4756,,0.5244,2026-12-04T06:37:18.010951+00:00,,
-Tennis|2026-12-04|Diletta Cherubini|Darja Semenistaja,Tennis,WTA · Quito Open · Quart de finale,2026-12-04T15:00:00+00:00,Diletta Cherubini,Darja Semenistaja,0.5232,,0.4768,2026-12-04T06:37:18.010951+00:00,,
+Tennis|2026-12-04|Diletta Cherubini|Darja Semenistaja,Tennis,WTA · Quito Open · Quart de finale,2026-12-04T15:00:00+00:00,Diletta Cherubini,Darja Semenistaja,0.5232,,0.4768,2026-12-04T06:37:18.010951+00:00,B,
 Tennis|2026-12-04|Sonay Kartal|Clara Burel,Tennis,WTA · Open Angers Loire Trélazé · Quart de finale,2026-12-04T17:30:00+00:00,Sonay Kartal,Clara Burel,0.6609,,0.3391,2026-12-04T06:37:18.010951+00:00,,
+Foot|N1|2026-12-05|AZ Alkmaar|PSV Eindhoven,Foot,Eredivisie,2026-12-05T19:00:00+00:00,AZ Alkmaar,PSV Eindhoven,0.2345,0.2056,0.56,2026-12-04T16:40:56.098066+00:00,,
+Foot|N1|2026-12-05|For Sittard|Zwolle,Foot,Eredivisie,2026-12-05T20:00:00+00:00,For Sittard,Zwolle,0.4725,0.2574,0.2701,2026-12-04T16:40:56.098066+00:00,,
+Foot|E0|2026-12-05|Brentford|Man City,Foot,Premier League,2026-12-05T20:00:00+00:00,Brentford,Man City,0.3261,0.266,0.4079,2026-12-04T16:40:56.098066+00:00,,
+Foot|SP1|2026-12-05|Barcelona|Celta,Foot,La Liga,2026-12-05T20:00:00+00:00,Barcelona,Celta,0.7919,0.1315,0.0766,2026-12-04T16:40:56.098066+00:00,,
+Foot|I1|2026-12-05|Napoli|Lecce,Foot,Serie A,2026-12-05T19:45:00+00:00,Napoli,Lecce,0.683,0.209,0.108,2026-12-04T16:40:56.098066+00:00,,
+Foot|D1|2026-12-05|Augsburg|FC Koln,Foot,Bundesliga,2026-12-05T14:30:00+00:00,Augsburg,FC Koln,0.4965,0.236,0.2675,2026-12-04T16:40:56.098066+00:00,,
+Foot|F1|2026-12-05|Lens|Le Havre,Foot,Ligue 1,2026-12-05T19:45:00+00:00,Lens,Le Havre,0.7301,0.1665,0.1034,2026-12-04T16:40:56.098066+00:00,,
+Foot|F1|2026-12-05|Monaco|Angers,Foot,Ligue 1,2026-12-05T19:45:00+00:00,Monaco,Angers,0.7268,0.1741,0.0991,2026-12-04T16:40:56.098066+00:00,,
+Foot|F1|2026-12-05|Paris FC|Le Mans,Foot,Ligue 1,2026-12-05T19:45:00+00:00,Paris FC,Le Mans,0.5672,0.2227,0.2101,2026-12-04T16:40:56.098066+00:00,,
+Foot|F1|2026-12-05|Strasbourg|Lorient,Foot,Ligue 1,2026-12-05T19:45:00+00:00,Strasbourg,Lorient,0.4872,0.2562,0.2566,2026-12-04T16:40:56.098066+00:00,,
+Foot|P1|2026-12-05|Sp Braga|Arouca,Foot,Liga Portugal,2026-12-05T20:30:00+00:00,Sp Braga,Arouca,0.581,0.2221,0.1969,2026-12-04T16:40:56.098066+00:00,,
+Foot|D2|2026-12-05|Hannover|Hertha,Foot,2. Bundesliga,2026-12-05T19:30:00+00:00,Hannover,Hertha,0.3618,0.2807,0.3575,2026-12-04T16:40:56.098066+00:00,,
+Foot|SP2|2026-12-05|Tenerife|Eldense,Foot,Segunda,2026-12-05T20:00:00+00:00,Tenerife,Eldense,0.4186,0.278,0.3034,2026-12-04T16:40:56.098066+00:00,,
+Foot|F2|2026-12-05|St Etienne|Nancy,Foot,Ligue 2,2026-12-05T19:45:00+00:00,St Etienne,Nancy,0.5971,0.2224,0.1805,2026-12-04T16:40:56.098066+00:00,,
+Foot|T1|2026-12-05|Buyuksehyr|Fenerbahce,Foot,Süper Lig,2026-12-05T16:00:00+00:00,Buyuksehyr,Fenerbahce,0.3302,0.226,0.4439,2026-12-04T16:40:56.098066+00:00,,
+Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,FA Cup,2026-12-05T20:00:00+00:00,Barrow,Kidderminster Harriers,0.0135,0.0975,0.8889,2026-12-04T16:40:56.098066+00:00,,
+NBA|2026-12-06|Detroit Pistons|Boston Celtics,NBA,NBA,2026-12-06T00:30:00+00:00,Detroit Pistons,Boston Celtics,0.4908,,0.5092,2026-12-04T16:40:56.098066+00:00,,
+NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,NBA,2026-12-06T03:00:00+00:00,Portland Trail Blazers,Memphis Grizzlies,0.5203,,0.4797,2026-12-04T16:40:56.098066+00:00,,
