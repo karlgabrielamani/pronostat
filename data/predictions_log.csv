@@ -1144,7 +1144,7 @@ Foot|E3|2026-12-01|Northampton|Fleetwood Town,Foot,League Two,2026-12-01T19:45:0
 Foot|E3|2026-12-01|Oldham|Bristol Rvs,Foot,League Two,2026-12-01T19:45:00+00:00,Oldham,Bristol Rvs,0.4766,0.268,0.2554,2026-11-30T16:42:27.030623+00:00,N,0-0
 Foot|E3|2026-12-01|York|Shrewsbury,Foot,League Two,2026-12-01T19:45:00+00:00,York,Shrewsbury,0.6209,0.2146,0.1645,2026-11-30T16:42:27.030623+00:00,A,4-1
 Foot|SC1|2026-12-01|Dunfermline|Arbroath,Foot,Scottish Championship,2026-12-01T19:45:00+00:00,Dunfermline,Arbroath,0.5155,0.3166,0.1679,2026-11-30T16:42:27.030623+00:00,A,1-0
-Foot|SC1|2026-12-01|Morton|Ayr,Foot,Scottish Championship,2026-12-01T19:45:00+00:00,Morton,Ayr,0.3567,0.3053,0.338,2026-11-30T16:42:27.030623+00:00,,
+Foot|SC1|2026-12-01|Morton|Ayr,Foot,Scottish Championship,2026-12-01T19:45:00+00:00,Morton,Ayr,0.3567,0.3053,0.338,2026-11-30T16:42:27.030623+00:00,X,
 Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,Copa del Rey,2026-12-01T19:00:00+00:00,Ponferradina,FC Andorra,0.2098,0.2375,0.5528,2026-11-30T16:42:27.030623+00:00,B,1-2
 Foot|CDR|2026-12-01|Albacete|Las Palmas,Foot,Copa del Rey,2026-12-01T19:00:00+00:00,Albacete,Las Palmas,0.3453,0.2696,0.3851,2026-11-30T16:42:27.030623+00:00,A,2-1
 Foot|CDR|2026-12-01|Numancia|Athletic Club,Foot,Copa del Rey,2026-12-01T20:00:00+00:00,Numancia,Athletic Club,0.0902,0.1789,0.7309,2026-11-30T16:42:27.030623+00:00,B,0-2
@@ -1327,18 +1327,18 @@ Foot|SC1|2026-12-05|Queens Park|Arbroath,Foot,Scottish Championship,2026-12-05T1
 Foot|SC1|2026-12-05|Stenhousemuir|Ayr,Foot,Scottish Championship,2026-12-05T15:00:00+00:00,Stenhousemuir,Ayr,0.4514,0.3208,0.2278,2026-12-04T06:37:18.010951+00:00,,
 Foot|T1|2026-12-05|Konyaspor|Gaziantep,Foot,Süper Lig,2026-12-05T10:30:00+00:00,Konyaspor,Gaziantep,0.4885,0.28,0.2315,2026-12-04T06:37:18.010951+00:00,,
 Foot|T1|2026-12-05|Amedspor|Alanyaspor,Foot,Süper Lig,2026-12-05T13:00:00+00:00,Amedspor,Alanyaspor,0.722,0.1616,0.1164,2026-12-04T06:37:18.010951+00:00,,
-Foot|FAC|2026-12-05|York City|Carlisle United,Foot,FA Cup,2026-12-05T15:00:00+00:00,York City,Carlisle United,0.2884,0.6082,0.1033,2026-12-04T06:37:18.010951+00:00,,
-Foot|FAC|2026-12-05|Wigan Athletic|Barnsley,Foot,FA Cup,2026-12-05T15:00:00+00:00,Wigan Athletic,Barnsley,0.9293,0.0612,0.0095,2026-12-04T06:37:18.010951+00:00,,
-Foot|FAC|2026-12-05|Shrewsbury Town|Burton Albion,Foot,FA Cup,2026-12-05T15:00:00+00:00,Shrewsbury Town,Burton Albion,0.0674,0.2287,0.7039,2026-12-04T06:37:18.010951+00:00,,
-Foot|FAC|2026-12-05|Chesterfield|Cheltenham Town,Foot,FA Cup,2026-12-05T15:00:00+00:00,Chesterfield,Cheltenham Town,0.049,0.2219,0.7291,2026-12-04T06:37:18.010951+00:00,,
-Foot|FAC|2026-12-05|Rochdale|Newport County,Foot,FA Cup,2026-12-05T15:00:00+00:00,Rochdale,Newport County,0.4226,0.2309,0.3465,2026-12-04T06:37:18.010951+00:00,,
-Foot|FAC|2026-12-05|Rotherham United|Bristol Rovers,Foot,FA Cup,2026-12-05T15:00:00+00:00,Rotherham United,Bristol Rovers,0.922,0.0752,0.0028,2026-12-04T06:37:18.010951+00:00,,
-Foot|FAC|2026-12-05|Port Vale|Leyton Orient,Foot,FA Cup,2026-12-05T15:00:00+00:00,Port Vale,Leyton Orient,0.2847,0.2706,0.4447,2026-12-04T06:37:18.010951+00:00,,
-Foot|FAC|2026-12-05|Grimsby Town|Oldham Athletic,Foot,FA Cup,2026-12-05T15:00:00+00:00,Grimsby Town,Oldham Athletic,0.4281,0.2034,0.3685,2026-12-04T06:37:18.010951+00:00,,
-Foot|FAC|2026-12-05|Exeter City|Stevenage,Foot,FA Cup,2026-12-05T15:00:00+00:00,Exeter City,Stevenage,0.532,0.2709,0.1971,2026-12-04T06:37:18.010951+00:00,,
-Foot|FAC|2026-12-05|Colchester United|Mansfield Town,Foot,FA Cup,2026-12-05T15:00:00+00:00,Colchester United,Mansfield Town,0.1406,0.6542,0.2052,2026-12-04T06:37:18.010951+00:00,,
-Foot|FAC|2026-12-05|Reading|Stockport County,Foot,FA Cup,2026-12-05T15:00:00+00:00,Reading,Stockport County,0.4011,0.2163,0.3826,2026-12-04T06:37:18.010951+00:00,,
-Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,FA Cup,2026-12-05T17:15:00+00:00,Dover Athletic,Leicester City,0.7671,0.1763,0.0566,2026-12-04T06:37:18.010951+00:00,,
+Foot|FAC|2026-12-05|York City|Carlisle United,Foot,FA Cup,2026-12-05T15:00:00+00:00,York City,Carlisle United,0.2884,0.6082,0.1033,2026-12-04T06:37:18.010951+00:00,A,6-2
+Foot|FAC|2026-12-05|Wigan Athletic|Barnsley,Foot,FA Cup,2026-12-05T15:00:00+00:00,Wigan Athletic,Barnsley,0.9293,0.0612,0.0095,2026-12-04T06:37:18.010951+00:00,A,2-1
+Foot|FAC|2026-12-05|Shrewsbury Town|Burton Albion,Foot,FA Cup,2026-12-05T15:00:00+00:00,Shrewsbury Town,Burton Albion,0.0674,0.2287,0.7039,2026-12-04T06:37:18.010951+00:00,A,3-2
+Foot|FAC|2026-12-05|Chesterfield|Cheltenham Town,Foot,FA Cup,2026-12-05T15:00:00+00:00,Chesterfield,Cheltenham Town,0.049,0.2219,0.7291,2026-12-04T06:37:18.010951+00:00,A,3-1
+Foot|FAC|2026-12-05|Rochdale|Newport County,Foot,FA Cup,2026-12-05T15:00:00+00:00,Rochdale,Newport County,0.4226,0.2309,0.3465,2026-12-04T06:37:18.010951+00:00,B,2-3
+Foot|FAC|2026-12-05|Rotherham United|Bristol Rovers,Foot,FA Cup,2026-12-05T15:00:00+00:00,Rotherham United,Bristol Rovers,0.922,0.0752,0.0028,2026-12-04T06:37:18.010951+00:00,A,3-0
+Foot|FAC|2026-12-05|Port Vale|Leyton Orient,Foot,FA Cup,2026-12-05T15:00:00+00:00,Port Vale,Leyton Orient,0.2847,0.2706,0.4447,2026-12-04T06:37:18.010951+00:00,N,2-2
+Foot|FAC|2026-12-05|Grimsby Town|Oldham Athletic,Foot,FA Cup,2026-12-05T15:00:00+00:00,Grimsby Town,Oldham Athletic,0.4281,0.2034,0.3685,2026-12-04T06:37:18.010951+00:00,A,3-2
+Foot|FAC|2026-12-05|Exeter City|Stevenage,Foot,FA Cup,2026-12-05T15:00:00+00:00,Exeter City,Stevenage,0.532,0.2709,0.1971,2026-12-04T06:37:18.010951+00:00,A,3-1
+Foot|FAC|2026-12-05|Colchester United|Mansfield Town,Foot,FA Cup,2026-12-05T15:00:00+00:00,Colchester United,Mansfield Town,0.1406,0.6542,0.2052,2026-12-04T06:37:18.010951+00:00,B,0-1
+Foot|FAC|2026-12-05|Reading|Stockport County,Foot,FA Cup,2026-12-05T15:00:00+00:00,Reading,Stockport County,0.4011,0.2163,0.3826,2026-12-04T06:37:18.010951+00:00,A,2-1
+Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,FA Cup,2026-12-05T17:15:00+00:00,Dover Athletic,Leicester City,0.7671,0.1763,0.0566,2026-12-04T06:37:18.010951+00:00,B,0-5
 Tennis|2026-12-04|Aliona Falei|Elena Pridankina,Tennis,WTA · Open Angers Loire Trélazé · Quart de finale,2026-12-04T15:00:00+00:00,Aliona Falei,Elena Pridankina,0.5472,,0.4528,2026-12-04T06:37:18.010951+00:00,A,
 Tennis|2026-12-04|Valeriya Strakhova|Anastasia Zolotareva,Tennis,WTA · Quito Open · Quart de finale,2026-12-04T15:00:00+00:00,Valeriya Strakhova,Anastasia Zolotareva,0.4756,,0.5244,2026-12-04T06:37:18.010951+00:00,B,
 Tennis|2026-12-04|Diletta Cherubini|Darja Semenistaja,Tennis,WTA · Quito Open · Quart de finale,2026-12-04T15:00:00+00:00,Diletta Cherubini,Darja Semenistaja,0.5232,,0.4768,2026-12-04T06:37:18.010951+00:00,B,
@@ -1358,7 +1358,7 @@ Foot|D2|2026-12-05|Hannover|Hertha,Foot,2. Bundesliga,2026-12-05T19:30:00+00:00,
 Foot|SP2|2026-12-05|Tenerife|Eldense,Foot,Segunda,2026-12-05T20:00:00+00:00,Tenerife,Eldense,0.4186,0.278,0.3034,2026-12-04T16:40:56.098066+00:00,,
 Foot|F2|2026-12-05|St Etienne|Nancy,Foot,Ligue 2,2026-12-05T19:45:00+00:00,St Etienne,Nancy,0.5971,0.2224,0.1805,2026-12-04T16:40:56.098066+00:00,,
 Foot|T1|2026-12-05|Buyuksehyr|Fenerbahce,Foot,Süper Lig,2026-12-05T16:00:00+00:00,Buyuksehyr,Fenerbahce,0.3302,0.226,0.4439,2026-12-04T16:40:56.098066+00:00,,
-Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,FA Cup,2026-12-05T20:00:00+00:00,Barrow,Kidderminster Harriers,0.0135,0.0975,0.8889,2026-12-04T16:40:56.098066+00:00,,
+Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,FA Cup,2026-12-05T20:00:00+00:00,Barrow,Kidderminster Harriers,0.0135,0.0975,0.8889,2026-12-04T16:40:56.098066+00:00,N,3-3
 NBA|2026-12-06|Detroit Pistons|Boston Celtics,NBA,NBA,2026-12-06T00:30:00+00:00,Detroit Pistons,Boston Celtics,0.4908,,0.5092,2026-12-04T16:40:56.098066+00:00,,
 NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,NBA,2026-12-06T03:00:00+00:00,Portland Trail Blazers,Memphis Grizzlies,0.5203,,0.4797,2026-12-04T16:40:56.098066+00:00,,
 Foot|N1|2026-12-06|Heerenveen|Cambuur,Foot,Eredivisie,2026-12-06T11:15:00+00:00,Heerenveen,Cambuur,0.5419,0.1991,0.259,2026-12-05T06:29:04.789121+00:00,,
@@ -1410,9 +1410,9 @@ Foot|FAC|2026-12-06|AFC Fylde|Luton Town,Foot,FA Cup,2026-12-06T14:30:00+00:00,A
 Foot|FAC|2026-12-06|Crewe Alexandra|Plymouth Argyle,Foot,FA Cup,2026-12-06T15:15:00+00:00,Crewe Alexandra,Plymouth Argyle,0.0351,0.1322,0.8327,2026-12-05T06:29:04.789121+00:00,,
 Foot|FAC|2026-12-06|Plymouth Parkway|Barnet,Foot,FA Cup,2026-12-06T17:30:00+00:00,Plymouth Parkway,Barnet,0.5799,0.2147,0.2054,2026-12-05T06:29:04.789121+00:00,,
 Tennis|2026-12-05|Aliona Falei|Zhang Shuai,Tennis,WTA · Open Angers Loire Trélazé · Demi-finale,2026-12-05T14:00:00+00:00,Aliona Falei,Zhang Shuai,0.4868,,0.5132,2026-12-05T06:29:04.789121+00:00,A,
-Tennis|2026-12-05|Clara Burel|Teodora Kostovic,Tennis,WTA · Open Angers Loire Trélazé · Demi-finale,2026-12-05T15:30:00+00:00,Clara Burel,Teodora Kostovic,0.7147,,0.2853,2026-12-05T06:29:04.789121+00:00,,
-Tennis|2026-12-05|Laura Pigossi|Ipek Oz,Tennis,WTA · Quito Open · Demi-finale,2026-12-05T15:30:00+00:00,Laura Pigossi,Ipek Oz,0.4385,,0.5615,2026-12-05T06:29:04.789121+00:00,,
-Tennis|2026-12-05|Darja Semenistaja|Anastasia Zolotareva,Tennis,WTA · Quito Open · Demi-finale,2026-12-05T17:00:00+00:00,Darja Semenistaja,Anastasia Zolotareva,0.5345,,0.4655,2026-12-05T06:29:04.789121+00:00,,
+Tennis|2026-12-05|Clara Burel|Teodora Kostovic,Tennis,WTA · Open Angers Loire Trélazé · Demi-finale,2026-12-05T15:30:00+00:00,Clara Burel,Teodora Kostovic,0.7147,,0.2853,2026-12-05T06:29:04.789121+00:00,A,
+Tennis|2026-12-05|Laura Pigossi|Ipek Oz,Tennis,WTA · Quito Open · Demi-finale,2026-12-05T15:30:00+00:00,Laura Pigossi,Ipek Oz,0.4385,,0.5615,2026-12-05T06:29:04.789121+00:00,B,
+Tennis|2026-12-05|Darja Semenistaja|Anastasia Zolotareva,Tennis,WTA · Quito Open · Demi-finale,2026-12-05T17:00:00+00:00,Darja Semenistaja,Anastasia Zolotareva,0.5345,,0.4655,2026-12-05T06:29:04.789121+00:00,A,
 Foot|SP1|2026-12-06|Ath Madrid|Betis,Foot,La Liga,2026-12-06T20:00:00+00:00,Ath Madrid,Betis,0.5609,0.2325,0.2066,2026-12-05T16:31:36.387452+00:00,,
 Foot|I1|2026-12-06|Milan|Parma,Foot,Serie A,2026-12-06T19:45:00+00:00,Milan,Parma,0.6737,0.2105,0.1158,2026-12-05T16:31:36.387452+00:00,,
 Foot|F1|2026-12-06|Marseille|Nice,Foot,Ligue 1,2026-12-06T19:45:00+00:00,Marseille,Nice,0.6028,0.1997,0.1975,2026-12-05T16:31:36.387452+00:00,,
@@ -1426,3 +1426,10 @@ NBA|2026-12-06|Cleveland Cavaliers|Orlando Magic,NBA,NBA,2026-12-06T23:00:00+00:
 NBA|2026-12-07|Oklahoma City Thunder|Los Angeles Lakers,NBA,NBA,2026-12-07T00:00:00+00:00,Oklahoma City Thunder,Los Angeles Lakers,0.4509,,0.5491,2026-12-05T16:31:36.387452+00:00,,
 NBA|2026-12-07|Minnesota Timberwolves|LA Clippers,NBA,NBA,2026-12-07T00:00:00+00:00,Minnesota Timberwolves,LA Clippers,0.8424,,0.1576,2026-12-05T16:31:36.387452+00:00,,
 NBA|2026-12-07|Denver Nuggets|Sacramento Kings,NBA,NBA,2026-12-07T02:00:00+00:00,Denver Nuggets,Sacramento Kings,0.7747,,0.2253,2026-12-05T16:31:36.387452+00:00,,
+Foot|I1|2026-12-07|Venezia|Sassuolo,Foot,Serie A,2026-12-07T17:30:00+00:00,Venezia,Sassuolo,0.2681,0.2699,0.462,2026-12-06T06:30:58.871538+00:00,,
+Foot|SP2|2026-12-07|Burgos|Cadiz,Foot,Segunda,2026-12-07T15:15:00+00:00,Burgos,Cadiz,0.5216,0.2803,0.1982,2026-12-06T06:30:58.871538+00:00,,
+Foot|SP2|2026-12-07|Cordoba|Las Palmas,Foot,Segunda,2026-12-07T17:30:00+00:00,Cordoba,Las Palmas,0.419,0.2365,0.3445,2026-12-06T06:30:58.871538+00:00,,
+Foot|T1|2026-12-07|Kasimpasa|Goztep,Foot,Süper Lig,2026-12-07T17:00:00+00:00,Kasimpasa,Goztep,0.3808,0.2767,0.3425,2026-12-06T06:30:58.871538+00:00,,
+Foot|G1|2026-12-07|Panetolikos|Atromitos,Foot,Super League Grèce,2026-12-07T17:00:00+00:00,Panetolikos,Atromitos,0.2584,0.3544,0.3872,2026-12-06T06:30:58.871538+00:00,,
+Tennis|2026-12-06|Clara Burel|Aliona Falei,Tennis,WTA · Open Angers Loire Trélazé · Finale,2026-12-06T14:00:00+00:00,Clara Burel,Aliona Falei,0.6282,,0.3718,2026-12-06T06:30:58.871538+00:00,,
+Tennis|2026-12-06|Ipek Oz|Darja Semenistaja,Tennis,WTA · Quito Open · Finale,2026-12-06T16:00:00+00:00,Ipek Oz,Darja Semenistaja,0.5394,,0.4606,2026-12-06T06:30:58.871538+00:00,,
