@@ -5180,14 +5180,14 @@ Foot|SC1|2026-12-01|Dunfermline|Arbroath,Foot,2026-12-01T19:45:00+00:00,"Moins d
 Foot|SC1|2026-12-01|Dunfermline|Arbroath,Foot,2026-12-01T19:45:00+00:00,Domicile marque,0.7699,2026-11-30T16:42:27.389201+00:00,1.0
 Foot|SC1|2026-12-01|Dunfermline|Arbroath,Foot,2026-12-01T19:45:00+00:00,Extérieur marque,0.5274,2026-11-30T16:42:27.389201+00:00,0.0
 Foot|SC1|2026-12-01|Dunfermline|Arbroath,Foot,2026-12-01T19:45:00+00:00,Les deux équipes marquent,0.4288,2026-11-30T16:42:27.389201+00:00,0.0
-Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,"Plus de 1,5 but",0.7592,2026-11-30T16:42:27.389201+00:00,-1
-Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,"Plus de 2,5 buts",0.4852,2026-11-30T16:42:27.389201+00:00,-1
-Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,"Moins de 2,5 buts",0.5148,2026-11-30T16:42:27.389201+00:00,-1
-Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,"Moins de 3,5 buts",0.7329,2026-11-30T16:42:27.389201+00:00,-1
-Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,"Moins de 4,5 buts",0.8754,2026-11-30T16:42:27.389201+00:00,-1
-Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,Domicile marque,0.7347,2026-11-30T16:42:27.389201+00:00,-1
-Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,Extérieur marque,0.724,2026-11-30T16:42:27.389201+00:00,-1
-Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,Les deux équipes marquent,0.5558,2026-11-30T16:42:27.389201+00:00,-1
+Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,"Plus de 1,5 but",0.7592,2026-11-30T16:42:27.389201+00:00,-1.0
+Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,"Plus de 2,5 buts",0.4852,2026-11-30T16:42:27.389201+00:00,-1.0
+Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,"Moins de 2,5 buts",0.5148,2026-11-30T16:42:27.389201+00:00,-1.0
+Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,"Moins de 3,5 buts",0.7329,2026-11-30T16:42:27.389201+00:00,-1.0
+Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,"Moins de 4,5 buts",0.8754,2026-11-30T16:42:27.389201+00:00,-1.0
+Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,Domicile marque,0.7347,2026-11-30T16:42:27.389201+00:00,-1.0
+Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,Extérieur marque,0.724,2026-11-30T16:42:27.389201+00:00,-1.0
+Foot|SC1|2026-12-01|Morton|Ayr,Foot,2026-12-01T19:45:00+00:00,Les deux équipes marquent,0.5558,2026-11-30T16:42:27.389201+00:00,-1.0
 Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,"Plus de 1,5 but",0.7554,2026-11-30T16:42:27.389201+00:00,1.0
 Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,"Plus de 2,5 buts",0.5119,2026-11-30T16:42:27.389201+00:00,1.0
 Foot|CDR|2026-12-01|Ponferradina|FC Andorra,Foot,2026-12-01T19:00:00+00:00,"Moins de 2,5 buts",0.4881,2026-11-30T16:42:27.389201+00:00,0.0
@@ -6588,102 +6588,102 @@ Foot|T1|2026-12-05|Amedspor|Alanyaspor,Foot,2026-12-05T13:00:00+00:00,"Moins de 
 Foot|T1|2026-12-05|Amedspor|Alanyaspor,Foot,2026-12-05T13:00:00+00:00,Domicile marque,0.922,2026-12-04T06:37:18.354293+00:00,
 Foot|T1|2026-12-05|Amedspor|Alanyaspor,Foot,2026-12-05T13:00:00+00:00,Extérieur marque,0.6243,2026-12-04T06:37:18.354293+00:00,
 Foot|T1|2026-12-05|Amedspor|Alanyaspor,Foot,2026-12-05T13:00:00+00:00,Les deux équipes marquent,0.5799,2026-12-04T06:37:18.354293+00:00,
-Foot|FAC|2026-12-05|York City|Carlisle United,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.2079,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|York City|Carlisle United,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.0543,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|York City|Carlisle United,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.9457,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|York City|Carlisle United,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.989,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|York City|Carlisle United,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.9982,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|York City|Carlisle United,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.4525,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|York City|Carlisle United,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.2165,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|York City|Carlisle United,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.098,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Wigan Athletic|Barnsley,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.8276,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Wigan Athletic|Barnsley,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.6181,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Wigan Athletic|Barnsley,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.3819,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Wigan Athletic|Barnsley,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.6047,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Wigan Athletic|Barnsley,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.7824,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Wigan Athletic|Barnsley,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.951,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Wigan Athletic|Barnsley,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.16,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Wigan Athletic|Barnsley,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.1521,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Shrewsbury Town|Burton Albion,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.6301,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Shrewsbury Town|Burton Albion,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.3607,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Shrewsbury Town|Burton Albion,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.6393,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Shrewsbury Town|Burton Albion,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.8314,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Shrewsbury Town|Burton Albion,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.934,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Shrewsbury Town|Burton Albion,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.2934,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Shrewsbury Town|Burton Albion,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.8332,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Shrewsbury Town|Burton Albion,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.2445,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Chesterfield|Cheltenham Town,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.6135,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Chesterfield|Cheltenham Town,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.3431,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Chesterfield|Cheltenham Town,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.6569,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Chesterfield|Cheltenham Town,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.8437,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Chesterfield|Cheltenham Town,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.9405,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Chesterfield|Cheltenham Town,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.2293,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Chesterfield|Cheltenham Town,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.8368,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Chesterfield|Cheltenham Town,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.1919,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Rochdale|Newport County,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.8246,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Rochdale|Newport County,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.6133,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Rochdale|Newport County,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.3867,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Rochdale|Newport County,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.6097,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Rochdale|Newport County,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.7863,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Rochdale|Newport County,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.812,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Rochdale|Newport County,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.7761,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Rochdale|Newport County,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.6302,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Rotherham United|Bristol Rovers,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.7585,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Rotherham United|Bristol Rovers,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.5162,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Rotherham United|Bristol Rovers,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.4838,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Rotherham United|Bristol Rovers,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.7053,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Rotherham United|Bristol Rovers,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.8569,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Rotherham United|Bristol Rovers,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.9329,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Rotherham United|Bristol Rovers,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.038,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Rotherham United|Bristol Rovers,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.0355,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Port Vale|Leyton Orient,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.7195,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Port Vale|Leyton Orient,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.4647,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Port Vale|Leyton Orient,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.5353,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Port Vale|Leyton Orient,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.7504,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Port Vale|Leyton Orient,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.8867,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Port Vale|Leyton Orient,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.6646,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Port Vale|Leyton Orient,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.7633,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Port Vale|Leyton Orient,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.5073,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Grimsby Town|Oldham Athletic,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.8901,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Grimsby Town|Oldham Athletic,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.7263,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Grimsby Town|Oldham Athletic,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.2737,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Grimsby Town|Oldham Athletic,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.4795,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Grimsby Town|Oldham Athletic,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.6736,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Grimsby Town|Oldham Athletic,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.8587,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Grimsby Town|Oldham Athletic,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.8369,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Grimsby Town|Oldham Athletic,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.7187,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Exeter City|Stevenage,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.6795,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Exeter City|Stevenage,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.416,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Exeter City|Stevenage,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.584,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Exeter City|Stevenage,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.79,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Exeter City|Stevenage,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.9108,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Exeter City|Stevenage,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.7849,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Exeter City|Stevenage,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.5546,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Exeter City|Stevenage,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.4353,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Colchester United|Mansfield Town,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.1743,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Colchester United|Mansfield Town,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.0408,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Colchester United|Mansfield Town,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.9592,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Colchester United|Mansfield Town,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.9926,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Colchester United|Mansfield Town,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.9989,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Colchester United|Mansfield Town,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.2691,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Colchester United|Mansfield Town,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.3554,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Colchester United|Mansfield Town,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.0956,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Reading|Stockport County,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.8617,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Reading|Stockport County,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.6749,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Reading|Stockport County,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.3251,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Reading|Stockport County,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.5416,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Reading|Stockport County,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.7298,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Reading|Stockport County,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.828,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Reading|Stockport County,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.8203,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Reading|Stockport County,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.6793,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,2026-12-05T17:15:00+00:00,"Plus de 1,5 but",0.7089,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,2026-12-05T17:15:00+00:00,"Plus de 2,5 buts",0.4514,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,2026-12-05T17:15:00+00:00,"Moins de 2,5 buts",0.5486,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,2026-12-05T17:15:00+00:00,"Moins de 3,5 buts",0.7615,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,2026-12-05T17:15:00+00:00,"Moins de 4,5 buts",0.8937,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,2026-12-05T17:15:00+00:00,Domicile marque,0.8779,2026-12-04T06:37:18.354293+00:00,0
-Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,2026-12-05T17:15:00+00:00,Extérieur marque,0.3151,2026-12-04T06:37:18.354293+00:00,1
-Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,2026-12-05T17:15:00+00:00,Les deux équipes marquent,0.2766,2026-12-04T06:37:18.354293+00:00,0
+Foot|FAC|2026-12-05|York City|Carlisle United,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.2079,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|York City|Carlisle United,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.0543,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|York City|Carlisle United,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.9457,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|York City|Carlisle United,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.989,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|York City|Carlisle United,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.9982,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|York City|Carlisle United,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.4525,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|York City|Carlisle United,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.2165,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|York City|Carlisle United,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.098,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Wigan Athletic|Barnsley,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.8276,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Wigan Athletic|Barnsley,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.6181,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Wigan Athletic|Barnsley,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.3819,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Wigan Athletic|Barnsley,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.6047,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Wigan Athletic|Barnsley,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.7824,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Wigan Athletic|Barnsley,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.951,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Wigan Athletic|Barnsley,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.16,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Wigan Athletic|Barnsley,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.1521,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Shrewsbury Town|Burton Albion,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.6301,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Shrewsbury Town|Burton Albion,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.3607,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Shrewsbury Town|Burton Albion,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.6393,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Shrewsbury Town|Burton Albion,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.8314,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Shrewsbury Town|Burton Albion,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.934,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Shrewsbury Town|Burton Albion,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.2934,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Shrewsbury Town|Burton Albion,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.8332,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Shrewsbury Town|Burton Albion,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.2445,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Chesterfield|Cheltenham Town,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.6135,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Chesterfield|Cheltenham Town,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.3431,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Chesterfield|Cheltenham Town,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.6569,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Chesterfield|Cheltenham Town,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.8437,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Chesterfield|Cheltenham Town,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.9405,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Chesterfield|Cheltenham Town,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.2293,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Chesterfield|Cheltenham Town,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.8368,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Chesterfield|Cheltenham Town,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.1919,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Rochdale|Newport County,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.8246,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Rochdale|Newport County,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.6133,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Rochdale|Newport County,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.3867,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Rochdale|Newport County,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.6097,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Rochdale|Newport County,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.7863,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Rochdale|Newport County,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.812,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Rochdale|Newport County,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.7761,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Rochdale|Newport County,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.6302,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Rotherham United|Bristol Rovers,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.7585,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Rotherham United|Bristol Rovers,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.5162,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Rotherham United|Bristol Rovers,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.4838,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Rotherham United|Bristol Rovers,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.7053,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Rotherham United|Bristol Rovers,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.8569,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Rotherham United|Bristol Rovers,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.9329,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Rotherham United|Bristol Rovers,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.038,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Rotherham United|Bristol Rovers,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.0355,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Port Vale|Leyton Orient,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.7195,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Port Vale|Leyton Orient,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.4647,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Port Vale|Leyton Orient,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.5353,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Port Vale|Leyton Orient,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.7504,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Port Vale|Leyton Orient,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.8867,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Port Vale|Leyton Orient,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.6646,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Port Vale|Leyton Orient,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.7633,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Port Vale|Leyton Orient,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.5073,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Grimsby Town|Oldham Athletic,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.8901,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Grimsby Town|Oldham Athletic,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.7263,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Grimsby Town|Oldham Athletic,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.2737,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Grimsby Town|Oldham Athletic,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.4795,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Grimsby Town|Oldham Athletic,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.6736,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Grimsby Town|Oldham Athletic,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.8587,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Grimsby Town|Oldham Athletic,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.8369,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Grimsby Town|Oldham Athletic,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.7187,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Exeter City|Stevenage,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.6795,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Exeter City|Stevenage,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.416,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Exeter City|Stevenage,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.584,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Exeter City|Stevenage,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.79,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Exeter City|Stevenage,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.9108,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Exeter City|Stevenage,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.7849,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Exeter City|Stevenage,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.5546,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Exeter City|Stevenage,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.4353,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Colchester United|Mansfield Town,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.1743,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Colchester United|Mansfield Town,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.0408,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Colchester United|Mansfield Town,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.9592,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Colchester United|Mansfield Town,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.9926,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Colchester United|Mansfield Town,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.9989,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Colchester United|Mansfield Town,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.2691,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Colchester United|Mansfield Town,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.3554,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Colchester United|Mansfield Town,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.0956,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Reading|Stockport County,Foot,2026-12-05T15:00:00+00:00,"Plus de 1,5 but",0.8617,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Reading|Stockport County,Foot,2026-12-05T15:00:00+00:00,"Plus de 2,5 buts",0.6749,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Reading|Stockport County,Foot,2026-12-05T15:00:00+00:00,"Moins de 2,5 buts",0.3251,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Reading|Stockport County,Foot,2026-12-05T15:00:00+00:00,"Moins de 3,5 buts",0.5416,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Reading|Stockport County,Foot,2026-12-05T15:00:00+00:00,"Moins de 4,5 buts",0.7298,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Reading|Stockport County,Foot,2026-12-05T15:00:00+00:00,Domicile marque,0.828,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Reading|Stockport County,Foot,2026-12-05T15:00:00+00:00,Extérieur marque,0.8203,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Reading|Stockport County,Foot,2026-12-05T15:00:00+00:00,Les deux équipes marquent,0.6793,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,2026-12-05T17:15:00+00:00,"Plus de 1,5 but",0.7089,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,2026-12-05T17:15:00+00:00,"Plus de 2,5 buts",0.4514,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,2026-12-05T17:15:00+00:00,"Moins de 2,5 buts",0.5486,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,2026-12-05T17:15:00+00:00,"Moins de 3,5 buts",0.7615,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,2026-12-05T17:15:00+00:00,"Moins de 4,5 buts",0.8937,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,2026-12-05T17:15:00+00:00,Domicile marque,0.8779,2026-12-04T06:37:18.354293+00:00,0.0
+Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,2026-12-05T17:15:00+00:00,Extérieur marque,0.3151,2026-12-04T06:37:18.354293+00:00,1.0
+Foot|FAC|2026-12-05|Dover Athletic|Leicester City,Foot,2026-12-05T17:15:00+00:00,Les deux équipes marquent,0.2766,2026-12-04T06:37:18.354293+00:00,0.0
 NBA|2026-12-05|Atlanta Hawks|Philadelphia 76ers,NBA,2026-12-05T00:00:00+00:00,Total plus de 207.5 pts,0.7709,2026-12-04T06:37:18.354293+00:00,0.0
 NBA|2026-12-05|Atlanta Hawks|Philadelphia 76ers,NBA,2026-12-05T00:00:00+00:00,Total moins de 237.5 pts,0.7704,2026-12-04T06:37:18.354293+00:00,1.0
 NBA|2026-12-05|Atlanta Hawks|Philadelphia 76ers,NBA,2026-12-05T00:00:00+00:00,Extérieur plus de 97.5 pts,0.8077,2026-12-04T06:37:18.354293+00:00,1.0
@@ -6834,22 +6834,22 @@ Foot|T1|2026-12-05|Buyuksehyr|Fenerbahce,Foot,2026-12-05T16:00:00+00:00,"Moins d
 Foot|T1|2026-12-05|Buyuksehyr|Fenerbahce,Foot,2026-12-05T16:00:00+00:00,Domicile marque,0.7964,2026-12-04T16:40:56.387643+00:00,
 Foot|T1|2026-12-05|Buyuksehyr|Fenerbahce,Foot,2026-12-05T16:00:00+00:00,Extérieur marque,0.8443,2026-12-04T16:40:56.387643+00:00,
 Foot|T1|2026-12-05|Buyuksehyr|Fenerbahce,Foot,2026-12-05T16:00:00+00:00,Les deux équipes marquent,0.6779,2026-12-04T16:40:56.387643+00:00,
-Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,2026-12-05T20:00:00+00:00,"Plus de 1,5 but",0.7582,2026-12-04T16:40:56.387643+00:00,1
-Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,2026-12-05T20:00:00+00:00,"Plus de 2,5 buts",0.5156,2026-12-04T16:40:56.387643+00:00,1
-Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,2026-12-05T20:00:00+00:00,"Moins de 2,5 buts",0.4844,2026-12-04T16:40:56.387643+00:00,0
-Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,2026-12-05T20:00:00+00:00,"Moins de 3,5 buts",0.7057,2026-12-04T16:40:56.387643+00:00,0
-Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,2026-12-05T20:00:00+00:00,"Moins de 4,5 buts",0.8572,2026-12-04T16:40:56.387643+00:00,0
-Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,2026-12-05T20:00:00+00:00,Domicile marque,0.1443,2026-12-04T16:40:56.387643+00:00,1
-Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,2026-12-05T20:00:00+00:00,Extérieur marque,0.9244,2026-12-04T16:40:56.387643+00:00,1
-Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,2026-12-05T20:00:00+00:00,Les deux équipes marquent,0.1334,2026-12-04T16:40:56.387643+00:00,1
-NBA|2026-12-06|Detroit Pistons|Boston Celtics,NBA,2026-12-06T00:30:00+00:00,Total plus de 194.5 pts,0.7729,2026-12-04T16:40:56.387643+00:00,
-NBA|2026-12-06|Detroit Pistons|Boston Celtics,NBA,2026-12-06T00:30:00+00:00,Total moins de 224.5 pts,0.7684,2026-12-04T16:40:56.387643+00:00,
-NBA|2026-12-06|Detroit Pistons|Boston Celtics,NBA,2026-12-06T00:30:00+00:00,Domicile plus de 94.5 pts,0.7941,2026-12-04T16:40:56.387643+00:00,
-NBA|2026-12-06|Detroit Pistons|Boston Celtics,NBA,2026-12-06T00:30:00+00:00,Extérieur plus de 94.5 pts,0.8016,2026-12-04T16:40:56.387643+00:00,
-NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Total plus de 209.5 pts,0.7834,2026-12-04T16:40:56.387643+00:00,
-NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Total moins de 239.5 pts,0.7575,2026-12-04T16:40:56.387643+00:00,
-NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Domicile plus de 102.5 pts,0.8028,2026-12-04T16:40:56.387643+00:00,
-NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Extérieur plus de 101.5 pts,0.8089,2026-12-04T16:40:56.387643+00:00,
+Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,2026-12-05T20:00:00+00:00,"Plus de 1,5 but",0.7582,2026-12-04T16:40:56.387643+00:00,1.0
+Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,2026-12-05T20:00:00+00:00,"Plus de 2,5 buts",0.5156,2026-12-04T16:40:56.387643+00:00,1.0
+Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,2026-12-05T20:00:00+00:00,"Moins de 2,5 buts",0.4844,2026-12-04T16:40:56.387643+00:00,0.0
+Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,2026-12-05T20:00:00+00:00,"Moins de 3,5 buts",0.7057,2026-12-04T16:40:56.387643+00:00,0.0
+Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,2026-12-05T20:00:00+00:00,"Moins de 4,5 buts",0.8572,2026-12-04T16:40:56.387643+00:00,0.0
+Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,2026-12-05T20:00:00+00:00,Domicile marque,0.1443,2026-12-04T16:40:56.387643+00:00,1.0
+Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,2026-12-05T20:00:00+00:00,Extérieur marque,0.9244,2026-12-04T16:40:56.387643+00:00,1.0
+Foot|FAC|2026-12-05|Barrow|Kidderminster Harriers,Foot,2026-12-05T20:00:00+00:00,Les deux équipes marquent,0.1334,2026-12-04T16:40:56.387643+00:00,1.0
+NBA|2026-12-06|Detroit Pistons|Boston Celtics,NBA,2026-12-06T00:30:00+00:00,Total plus de 194.5 pts,0.7729,2026-12-04T16:40:56.387643+00:00,1
+NBA|2026-12-06|Detroit Pistons|Boston Celtics,NBA,2026-12-06T00:30:00+00:00,Total moins de 224.5 pts,0.7684,2026-12-04T16:40:56.387643+00:00,1
+NBA|2026-12-06|Detroit Pistons|Boston Celtics,NBA,2026-12-06T00:30:00+00:00,Domicile plus de 94.5 pts,0.7941,2026-12-04T16:40:56.387643+00:00,1
+NBA|2026-12-06|Detroit Pistons|Boston Celtics,NBA,2026-12-06T00:30:00+00:00,Extérieur plus de 94.5 pts,0.8016,2026-12-04T16:40:56.387643+00:00,1
+NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Total plus de 209.5 pts,0.7834,2026-12-04T16:40:56.387643+00:00,0
+NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Total moins de 239.5 pts,0.7575,2026-12-04T16:40:56.387643+00:00,1
+NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Domicile plus de 102.5 pts,0.8028,2026-12-04T16:40:56.387643+00:00,0
+NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Extérieur plus de 101.5 pts,0.8089,2026-12-04T16:40:56.387643+00:00,1
 Foot|N1|2026-12-06|Heerenveen|Cambuur,Foot,2026-12-06T11:15:00+00:00,"Plus de 1,5 but",0.915,2026-12-05T06:29:05.196817+00:00,
 Foot|N1|2026-12-06|Heerenveen|Cambuur,Foot,2026-12-06T11:15:00+00:00,"Plus de 2,5 buts",0.7649,2026-12-05T06:29:05.196817+00:00,
 Foot|N1|2026-12-06|Heerenveen|Cambuur,Foot,2026-12-06T11:15:00+00:00,"Moins de 2,5 buts",0.2351,2026-12-05T06:29:05.196817+00:00,
@@ -7178,14 +7178,14 @@ Foot|N2|2026-12-06|FC Eindhoven|Roda JC Kerkrade,Foot,2026-12-06T13:30:00+00:00,
 Foot|N2|2026-12-06|FC Eindhoven|Roda JC Kerkrade,Foot,2026-12-06T13:30:00+00:00,Domicile marque,0.7257,2026-12-05T06:29:05.196817+00:00,
 Foot|N2|2026-12-06|FC Eindhoven|Roda JC Kerkrade,Foot,2026-12-06T13:30:00+00:00,Extérieur marque,0.794,2026-12-05T06:29:05.196817+00:00,
 Foot|N2|2026-12-06|FC Eindhoven|Roda JC Kerkrade,Foot,2026-12-06T13:30:00+00:00,Les deux équipes marquent,0.5695,2026-12-05T06:29:05.196817+00:00,
-Foot|N2|2026-12-06|Heracles Almelo|FC Emmen,Foot,2026-12-06T13:30:00+00:00,"Plus de 1,5 but",0.9384,2026-12-05T06:29:05.196817+00:00,
-Foot|N2|2026-12-06|Heracles Almelo|FC Emmen,Foot,2026-12-06T13:30:00+00:00,"Plus de 2,5 buts",0.8301,2026-12-05T06:29:05.196817+00:00,
-Foot|N2|2026-12-06|Heracles Almelo|FC Emmen,Foot,2026-12-06T13:30:00+00:00,"Moins de 2,5 buts",0.1699,2026-12-05T06:29:05.196817+00:00,
-Foot|N2|2026-12-06|Heracles Almelo|FC Emmen,Foot,2026-12-06T13:30:00+00:00,"Moins de 3,5 buts",0.3368,2026-12-05T06:29:05.196817+00:00,
-Foot|N2|2026-12-06|Heracles Almelo|FC Emmen,Foot,2026-12-06T13:30:00+00:00,"Moins de 4,5 buts",0.526,2026-12-05T06:29:05.196817+00:00,
-Foot|N2|2026-12-06|Heracles Almelo|FC Emmen,Foot,2026-12-06T13:30:00+00:00,Domicile marque,0.9709,2026-12-05T06:29:05.196817+00:00,
-Foot|N2|2026-12-06|Heracles Almelo|FC Emmen,Foot,2026-12-06T13:30:00+00:00,Extérieur marque,0.6309,2026-12-05T06:29:05.196817+00:00,
-Foot|N2|2026-12-06|Heracles Almelo|FC Emmen,Foot,2026-12-06T13:30:00+00:00,Les deux équipes marquent,0.6103,2026-12-05T06:29:05.196817+00:00,
+Foot|N2|2026-12-06|Heracles Almelo|FC Emmen,Foot,2026-12-06T13:30:00+00:00,"Plus de 1,5 but",0.9384,2026-12-05T06:29:05.196817+00:00,1
+Foot|N2|2026-12-06|Heracles Almelo|FC Emmen,Foot,2026-12-06T13:30:00+00:00,"Plus de 2,5 buts",0.8301,2026-12-05T06:29:05.196817+00:00,1
+Foot|N2|2026-12-06|Heracles Almelo|FC Emmen,Foot,2026-12-06T13:30:00+00:00,"Moins de 2,5 buts",0.1699,2026-12-05T06:29:05.196817+00:00,0
+Foot|N2|2026-12-06|Heracles Almelo|FC Emmen,Foot,2026-12-06T13:30:00+00:00,"Moins de 3,5 buts",0.3368,2026-12-05T06:29:05.196817+00:00,0
+Foot|N2|2026-12-06|Heracles Almelo|FC Emmen,Foot,2026-12-06T13:30:00+00:00,"Moins de 4,5 buts",0.526,2026-12-05T06:29:05.196817+00:00,0
+Foot|N2|2026-12-06|Heracles Almelo|FC Emmen,Foot,2026-12-06T13:30:00+00:00,Domicile marque,0.9709,2026-12-05T06:29:05.196817+00:00,1
+Foot|N2|2026-12-06|Heracles Almelo|FC Emmen,Foot,2026-12-06T13:30:00+00:00,Extérieur marque,0.6309,2026-12-05T06:29:05.196817+00:00,0
+Foot|N2|2026-12-06|Heracles Almelo|FC Emmen,Foot,2026-12-06T13:30:00+00:00,Les deux équipes marquent,0.6103,2026-12-05T06:29:05.196817+00:00,0
 Foot|N2|2026-12-06|FC Den Bosch|Jong Ajax,Foot,2026-12-06T15:45:00+00:00,"Plus de 1,5 but",0.8676,2026-12-05T06:29:05.196817+00:00,
 Foot|N2|2026-12-06|FC Den Bosch|Jong Ajax,Foot,2026-12-06T15:45:00+00:00,"Plus de 2,5 buts",0.6941,2026-12-05T06:29:05.196817+00:00,
 Foot|N2|2026-12-06|FC Den Bosch|Jong Ajax,Foot,2026-12-06T15:45:00+00:00,"Moins de 2,5 buts",0.3059,2026-12-05T06:29:05.196817+00:00,
@@ -7202,22 +7202,22 @@ Foot|N2|2026-12-06|NAC Breda|FC Volendam,Foot,2026-12-06T15:45:00+00:00,"Moins d
 Foot|N2|2026-12-06|NAC Breda|FC Volendam,Foot,2026-12-06T15:45:00+00:00,Domicile marque,0.9322,2026-12-05T06:29:05.196817+00:00,
 Foot|N2|2026-12-06|NAC Breda|FC Volendam,Foot,2026-12-06T15:45:00+00:00,Extérieur marque,0.7865,2026-12-05T06:29:05.196817+00:00,
 Foot|N2|2026-12-06|NAC Breda|FC Volendam,Foot,2026-12-06T15:45:00+00:00,Les deux équipes marquent,0.7297,2026-12-05T06:29:05.196817+00:00,
-Foot|FAC|2026-12-06|Salisbury FC|Blackpool,Foot,2026-12-06T12:15:00+00:00,"Plus de 1,5 but",0.8582,2026-12-05T06:29:05.196817+00:00,
-Foot|FAC|2026-12-06|Salisbury FC|Blackpool,Foot,2026-12-06T12:15:00+00:00,"Plus de 2,5 buts",0.6689,2026-12-05T06:29:05.196817+00:00,
-Foot|FAC|2026-12-06|Salisbury FC|Blackpool,Foot,2026-12-06T12:15:00+00:00,"Moins de 2,5 buts",0.3311,2026-12-05T06:29:05.196817+00:00,
-Foot|FAC|2026-12-06|Salisbury FC|Blackpool,Foot,2026-12-06T12:15:00+00:00,"Moins de 3,5 buts",0.5486,2026-12-05T06:29:05.196817+00:00,
-Foot|FAC|2026-12-06|Salisbury FC|Blackpool,Foot,2026-12-06T12:15:00+00:00,"Moins de 4,5 buts",0.736,2026-12-05T06:29:05.196817+00:00,
-Foot|FAC|2026-12-06|Salisbury FC|Blackpool,Foot,2026-12-06T12:15:00+00:00,Domicile marque,0.9614,2026-12-05T06:29:05.196817+00:00,
-Foot|FAC|2026-12-06|Salisbury FC|Blackpool,Foot,2026-12-06T12:15:00+00:00,Extérieur marque,0.1746,2026-12-05T06:29:05.196817+00:00,
-Foot|FAC|2026-12-06|Salisbury FC|Blackpool,Foot,2026-12-06T12:15:00+00:00,Les deux équipes marquent,0.1679,2026-12-05T06:29:05.196817+00:00,
-Foot|FAC|2026-12-06|AFC Fylde|Luton Town,Foot,2026-12-06T14:30:00+00:00,"Plus de 1,5 but",0.5933,2026-12-05T06:29:05.196817+00:00,
-Foot|FAC|2026-12-06|AFC Fylde|Luton Town,Foot,2026-12-06T14:30:00+00:00,"Plus de 2,5 buts",0.3226,2026-12-05T06:29:05.196817+00:00,
-Foot|FAC|2026-12-06|AFC Fylde|Luton Town,Foot,2026-12-06T14:30:00+00:00,"Moins de 2,5 buts",0.6774,2026-12-05T06:29:05.196817+00:00,
-Foot|FAC|2026-12-06|AFC Fylde|Luton Town,Foot,2026-12-06T14:30:00+00:00,"Moins de 3,5 buts",0.8576,2026-12-05T06:29:05.196817+00:00,
-Foot|FAC|2026-12-06|AFC Fylde|Luton Town,Foot,2026-12-06T14:30:00+00:00,"Moins de 4,5 buts",0.9476,2026-12-05T06:29:05.196817+00:00,
-Foot|FAC|2026-12-06|AFC Fylde|Luton Town,Foot,2026-12-06T14:30:00+00:00,Domicile marque,0.4348,2026-12-05T06:29:05.196817+00:00,
-Foot|FAC|2026-12-06|AFC Fylde|Luton Town,Foot,2026-12-06T14:30:00+00:00,Extérieur marque,0.7599,2026-12-05T06:29:05.196817+00:00,
-Foot|FAC|2026-12-06|AFC Fylde|Luton Town,Foot,2026-12-06T14:30:00+00:00,Les deux équipes marquent,0.3304,2026-12-05T06:29:05.196817+00:00,
+Foot|FAC|2026-12-06|Salisbury FC|Blackpool,Foot,2026-12-06T12:15:00+00:00,"Plus de 1,5 but",0.8582,2026-12-05T06:29:05.196817+00:00,1
+Foot|FAC|2026-12-06|Salisbury FC|Blackpool,Foot,2026-12-06T12:15:00+00:00,"Plus de 2,5 buts",0.6689,2026-12-05T06:29:05.196817+00:00,1
+Foot|FAC|2026-12-06|Salisbury FC|Blackpool,Foot,2026-12-06T12:15:00+00:00,"Moins de 2,5 buts",0.3311,2026-12-05T06:29:05.196817+00:00,0
+Foot|FAC|2026-12-06|Salisbury FC|Blackpool,Foot,2026-12-06T12:15:00+00:00,"Moins de 3,5 buts",0.5486,2026-12-05T06:29:05.196817+00:00,1
+Foot|FAC|2026-12-06|Salisbury FC|Blackpool,Foot,2026-12-06T12:15:00+00:00,"Moins de 4,5 buts",0.736,2026-12-05T06:29:05.196817+00:00,1
+Foot|FAC|2026-12-06|Salisbury FC|Blackpool,Foot,2026-12-06T12:15:00+00:00,Domicile marque,0.9614,2026-12-05T06:29:05.196817+00:00,0
+Foot|FAC|2026-12-06|Salisbury FC|Blackpool,Foot,2026-12-06T12:15:00+00:00,Extérieur marque,0.1746,2026-12-05T06:29:05.196817+00:00,1
+Foot|FAC|2026-12-06|Salisbury FC|Blackpool,Foot,2026-12-06T12:15:00+00:00,Les deux équipes marquent,0.1679,2026-12-05T06:29:05.196817+00:00,0
+Foot|FAC|2026-12-06|AFC Fylde|Luton Town,Foot,2026-12-06T14:30:00+00:00,"Plus de 1,5 but",0.5933,2026-12-05T06:29:05.196817+00:00,1
+Foot|FAC|2026-12-06|AFC Fylde|Luton Town,Foot,2026-12-06T14:30:00+00:00,"Plus de 2,5 buts",0.3226,2026-12-05T06:29:05.196817+00:00,1
+Foot|FAC|2026-12-06|AFC Fylde|Luton Town,Foot,2026-12-06T14:30:00+00:00,"Moins de 2,5 buts",0.6774,2026-12-05T06:29:05.196817+00:00,0
+Foot|FAC|2026-12-06|AFC Fylde|Luton Town,Foot,2026-12-06T14:30:00+00:00,"Moins de 3,5 buts",0.8576,2026-12-05T06:29:05.196817+00:00,0
+Foot|FAC|2026-12-06|AFC Fylde|Luton Town,Foot,2026-12-06T14:30:00+00:00,"Moins de 4,5 buts",0.9476,2026-12-05T06:29:05.196817+00:00,0
+Foot|FAC|2026-12-06|AFC Fylde|Luton Town,Foot,2026-12-06T14:30:00+00:00,Domicile marque,0.4348,2026-12-05T06:29:05.196817+00:00,1
+Foot|FAC|2026-12-06|AFC Fylde|Luton Town,Foot,2026-12-06T14:30:00+00:00,Extérieur marque,0.7599,2026-12-05T06:29:05.196817+00:00,1
+Foot|FAC|2026-12-06|AFC Fylde|Luton Town,Foot,2026-12-06T14:30:00+00:00,Les deux équipes marquent,0.3304,2026-12-05T06:29:05.196817+00:00,1
 Foot|FAC|2026-12-06|Crewe Alexandra|Plymouth Argyle,Foot,2026-12-06T15:15:00+00:00,"Plus de 1,5 but",0.7862,2026-12-05T06:29:05.196817+00:00,
 Foot|FAC|2026-12-06|Crewe Alexandra|Plymouth Argyle,Foot,2026-12-06T15:15:00+00:00,"Plus de 2,5 buts",0.5552,2026-12-05T06:29:05.196817+00:00,
 Foot|FAC|2026-12-06|Crewe Alexandra|Plymouth Argyle,Foot,2026-12-06T15:15:00+00:00,"Moins de 2,5 buts",0.4448,2026-12-05T06:29:05.196817+00:00,
@@ -7234,33 +7234,33 @@ Foot|FAC|2026-12-06|Plymouth Parkway|Barnet,Foot,2026-12-06T17:30:00+00:00,"Moin
 Foot|FAC|2026-12-06|Plymouth Parkway|Barnet,Foot,2026-12-06T17:30:00+00:00,Domicile marque,0.8788,2026-12-05T06:29:05.196817+00:00,
 Foot|FAC|2026-12-06|Plymouth Parkway|Barnet,Foot,2026-12-06T17:30:00+00:00,Extérieur marque,0.689,2026-12-05T06:29:05.196817+00:00,
 Foot|FAC|2026-12-06|Plymouth Parkway|Barnet,Foot,2026-12-06T17:30:00+00:00,Les deux équipes marquent,0.6055,2026-12-05T06:29:05.196817+00:00,
-NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Total plus de 208.5 pts,0.7849,2026-12-05T06:29:05.196817+00:00,
-NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Total moins de 238.5 pts,0.7558,2026-12-05T06:29:05.196817+00:00,
-NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Domicile plus de 101.5 pts,0.8052,2026-12-05T06:29:05.196817+00:00,
+NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Total plus de 208.5 pts,0.7849,2026-12-05T06:29:05.196817+00:00,0
+NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Total moins de 238.5 pts,0.7558,2026-12-05T06:29:05.196817+00:00,1
+NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Domicile plus de 101.5 pts,0.8052,2026-12-05T06:29:05.196817+00:00,0
 Tennis|2026-12-05|Aliona Falei|Zhang Shuai,Tennis,2026-12-05T14:00:00+00:00,A gagne au moins un set,0.691,2026-12-05T06:29:05.196817+00:00,1.0
 Tennis|2026-12-05|Aliona Falei|Zhang Shuai,Tennis,2026-12-05T14:00:00+00:00,B gagne au moins un set,0.7102,2026-12-05T06:29:05.196817+00:00,0.0
 Tennis|2026-12-05|Aliona Falei|Zhang Shuai,Tennis,2026-12-05T14:00:00+00:00,A gagne sans perdre de set,0.2898,2026-12-05T06:29:05.196817+00:00,1.0
 Tennis|2026-12-05|Aliona Falei|Zhang Shuai,Tennis,2026-12-05T14:00:00+00:00,B gagne sans perdre de set,0.309,2026-12-05T06:29:05.196817+00:00,0.0
 Tennis|2026-12-05|Aliona Falei|Zhang Shuai,Tennis,2026-12-05T14:00:00+00:00,Match qui va au bout,0.4012,2026-12-05T06:29:05.196817+00:00,0.0
 Tennis|2026-12-05|Aliona Falei|Zhang Shuai,Tennis,2026-12-05T14:00:00+00:00,A gagne le 1er set,0.4911,2026-12-05T06:29:05.196817+00:00,1.0
-Tennis|2026-12-05|Clara Burel|Teodora Kostovic,Tennis,2026-12-05T15:30:00+00:00,A gagne au moins un set,0.8434,2026-12-05T06:29:05.196817+00:00,1
-Tennis|2026-12-05|Clara Burel|Teodora Kostovic,Tennis,2026-12-05T15:30:00+00:00,B gagne au moins un set,0.5234,2026-12-05T06:29:05.196817+00:00,1
-Tennis|2026-12-05|Clara Burel|Teodora Kostovic,Tennis,2026-12-05T15:30:00+00:00,A gagne sans perdre de set,0.4766,2026-12-05T06:29:05.196817+00:00,0
-Tennis|2026-12-05|Clara Burel|Teodora Kostovic,Tennis,2026-12-05T15:30:00+00:00,B gagne sans perdre de set,0.1566,2026-12-05T06:29:05.196817+00:00,0
-Tennis|2026-12-05|Clara Burel|Teodora Kostovic,Tennis,2026-12-05T15:30:00+00:00,Match qui va au bout,0.3668,2026-12-05T06:29:05.196817+00:00,1
-Tennis|2026-12-05|Clara Burel|Teodora Kostovic,Tennis,2026-12-05T15:30:00+00:00,A gagne le 1er set,0.6492,2026-12-05T06:29:05.196817+00:00,0
-Tennis|2026-12-05|Laura Pigossi|Ipek Oz,Tennis,2026-12-05T15:30:00+00:00,A gagne au moins un set,0.6544,2026-12-05T06:29:05.196817+00:00,0
-Tennis|2026-12-05|Laura Pigossi|Ipek Oz,Tennis,2026-12-05T15:30:00+00:00,B gagne au moins un set,0.7442,2026-12-05T06:29:05.196817+00:00,1
-Tennis|2026-12-05|Laura Pigossi|Ipek Oz,Tennis,2026-12-05T15:30:00+00:00,A gagne sans perdre de set,0.2558,2026-12-05T06:29:05.196817+00:00,0
-Tennis|2026-12-05|Laura Pigossi|Ipek Oz,Tennis,2026-12-05T15:30:00+00:00,B gagne sans perdre de set,0.3456,2026-12-05T06:29:05.196817+00:00,1
-Tennis|2026-12-05|Laura Pigossi|Ipek Oz,Tennis,2026-12-05T15:30:00+00:00,Match qui va au bout,0.3986,2026-12-05T06:29:05.196817+00:00,0
-Tennis|2026-12-05|Laura Pigossi|Ipek Oz,Tennis,2026-12-05T15:30:00+00:00,A gagne le 1er set,0.4584,2026-12-05T06:29:05.196817+00:00,0
-Tennis|2026-12-05|Darja Semenistaja|Anastasia Zolotareva,Tennis,2026-12-05T17:00:00+00:00,A gagne au moins un set,0.7254,2026-12-05T06:29:05.196817+00:00,1
-Tennis|2026-12-05|Darja Semenistaja|Anastasia Zolotareva,Tennis,2026-12-05T17:00:00+00:00,B gagne au moins un set,0.6751,2026-12-05T06:29:05.196817+00:00,0
-Tennis|2026-12-05|Darja Semenistaja|Anastasia Zolotareva,Tennis,2026-12-05T17:00:00+00:00,A gagne sans perdre de set,0.3249,2026-12-05T06:29:05.196817+00:00,1
-Tennis|2026-12-05|Darja Semenistaja|Anastasia Zolotareva,Tennis,2026-12-05T17:00:00+00:00,B gagne sans perdre de set,0.2746,2026-12-05T06:29:05.196817+00:00,0
-Tennis|2026-12-05|Darja Semenistaja|Anastasia Zolotareva,Tennis,2026-12-05T17:00:00+00:00,Match qui va au bout,0.4005,2026-12-05T06:29:05.196817+00:00,0
-Tennis|2026-12-05|Darja Semenistaja|Anastasia Zolotareva,Tennis,2026-12-05T17:00:00+00:00,A gagne le 1er set,0.5233,2026-12-05T06:29:05.196817+00:00,1
+Tennis|2026-12-05|Clara Burel|Teodora Kostovic,Tennis,2026-12-05T15:30:00+00:00,A gagne au moins un set,0.8434,2026-12-05T06:29:05.196817+00:00,1.0
+Tennis|2026-12-05|Clara Burel|Teodora Kostovic,Tennis,2026-12-05T15:30:00+00:00,B gagne au moins un set,0.5234,2026-12-05T06:29:05.196817+00:00,1.0
+Tennis|2026-12-05|Clara Burel|Teodora Kostovic,Tennis,2026-12-05T15:30:00+00:00,A gagne sans perdre de set,0.4766,2026-12-05T06:29:05.196817+00:00,0.0
+Tennis|2026-12-05|Clara Burel|Teodora Kostovic,Tennis,2026-12-05T15:30:00+00:00,B gagne sans perdre de set,0.1566,2026-12-05T06:29:05.196817+00:00,0.0
+Tennis|2026-12-05|Clara Burel|Teodora Kostovic,Tennis,2026-12-05T15:30:00+00:00,Match qui va au bout,0.3668,2026-12-05T06:29:05.196817+00:00,1.0
+Tennis|2026-12-05|Clara Burel|Teodora Kostovic,Tennis,2026-12-05T15:30:00+00:00,A gagne le 1er set,0.6492,2026-12-05T06:29:05.196817+00:00,0.0
+Tennis|2026-12-05|Laura Pigossi|Ipek Oz,Tennis,2026-12-05T15:30:00+00:00,A gagne au moins un set,0.6544,2026-12-05T06:29:05.196817+00:00,0.0
+Tennis|2026-12-05|Laura Pigossi|Ipek Oz,Tennis,2026-12-05T15:30:00+00:00,B gagne au moins un set,0.7442,2026-12-05T06:29:05.196817+00:00,1.0
+Tennis|2026-12-05|Laura Pigossi|Ipek Oz,Tennis,2026-12-05T15:30:00+00:00,A gagne sans perdre de set,0.2558,2026-12-05T06:29:05.196817+00:00,0.0
+Tennis|2026-12-05|Laura Pigossi|Ipek Oz,Tennis,2026-12-05T15:30:00+00:00,B gagne sans perdre de set,0.3456,2026-12-05T06:29:05.196817+00:00,1.0
+Tennis|2026-12-05|Laura Pigossi|Ipek Oz,Tennis,2026-12-05T15:30:00+00:00,Match qui va au bout,0.3986,2026-12-05T06:29:05.196817+00:00,0.0
+Tennis|2026-12-05|Laura Pigossi|Ipek Oz,Tennis,2026-12-05T15:30:00+00:00,A gagne le 1er set,0.4584,2026-12-05T06:29:05.196817+00:00,0.0
+Tennis|2026-12-05|Darja Semenistaja|Anastasia Zolotareva,Tennis,2026-12-05T17:00:00+00:00,A gagne au moins un set,0.7254,2026-12-05T06:29:05.196817+00:00,1.0
+Tennis|2026-12-05|Darja Semenistaja|Anastasia Zolotareva,Tennis,2026-12-05T17:00:00+00:00,B gagne au moins un set,0.6751,2026-12-05T06:29:05.196817+00:00,0.0
+Tennis|2026-12-05|Darja Semenistaja|Anastasia Zolotareva,Tennis,2026-12-05T17:00:00+00:00,A gagne sans perdre de set,0.3249,2026-12-05T06:29:05.196817+00:00,1.0
+Tennis|2026-12-05|Darja Semenistaja|Anastasia Zolotareva,Tennis,2026-12-05T17:00:00+00:00,B gagne sans perdre de set,0.2746,2026-12-05T06:29:05.196817+00:00,0.0
+Tennis|2026-12-05|Darja Semenistaja|Anastasia Zolotareva,Tennis,2026-12-05T17:00:00+00:00,Match qui va au bout,0.4005,2026-12-05T06:29:05.196817+00:00,0.0
+Tennis|2026-12-05|Darja Semenistaja|Anastasia Zolotareva,Tennis,2026-12-05T17:00:00+00:00,A gagne le 1er set,0.5233,2026-12-05T06:29:05.196817+00:00,1.0
 Foot|SP1|2026-12-06|Ath Madrid|Betis,Foot,2026-12-06T20:00:00+00:00,"Plus de 1,5 but",0.7902,2026-12-05T16:31:36.746628+00:00,
 Foot|SP1|2026-12-06|Ath Madrid|Betis,Foot,2026-12-06T20:00:00+00:00,"Plus de 2,5 buts",0.5559,2026-12-05T16:31:36.746628+00:00,
 Foot|SP1|2026-12-06|Ath Madrid|Betis,Foot,2026-12-06T20:00:00+00:00,"Moins de 2,5 buts",0.4441,2026-12-05T16:31:36.746628+00:00,
@@ -7309,13 +7309,13 @@ Foot|I2|2026-12-06|Virtus Entella|Empoli,Foot,2026-12-06T18:30:00+00:00,"Moins d
 Foot|I2|2026-12-06|Virtus Entella|Empoli,Foot,2026-12-06T18:30:00+00:00,Domicile marque,0.7375,2026-12-05T16:31:36.746628+00:00,
 Foot|I2|2026-12-06|Virtus Entella|Empoli,Foot,2026-12-06T18:30:00+00:00,Extérieur marque,0.64,2026-12-05T16:31:36.746628+00:00,
 Foot|I2|2026-12-06|Virtus Entella|Empoli,Foot,2026-12-06T18:30:00+00:00,Les deux équipes marquent,0.4821,2026-12-05T16:31:36.746628+00:00,
-NBA|2026-12-06|Detroit Pistons|Boston Celtics,NBA,2026-12-06T00:30:00+00:00,Total plus de 192.5 pts,0.779,2026-12-05T16:31:36.746628+00:00,
-NBA|2026-12-06|Detroit Pistons|Boston Celtics,NBA,2026-12-06T00:30:00+00:00,Total moins de 222.5 pts,0.7623,2026-12-05T16:31:36.746628+00:00,
-NBA|2026-12-06|Detroit Pistons|Boston Celtics,NBA,2026-12-06T00:30:00+00:00,Domicile plus de 93.5 pts,0.8063,2026-12-05T16:31:36.746628+00:00,
-NBA|2026-12-06|Detroit Pistons|Boston Celtics,NBA,2026-12-06T00:30:00+00:00,Extérieur plus de 93.5 pts,0.7991,2026-12-05T16:31:36.746628+00:00,
-NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Total plus de 210.5 pts,0.7726,2026-12-05T16:31:36.746628+00:00,
-NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Total moins de 240.5 pts,0.7688,2026-12-05T16:31:36.746628+00:00,
-NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Domicile plus de 103.5 pts,0.7986,2026-12-05T16:31:36.746628+00:00,
+NBA|2026-12-06|Detroit Pistons|Boston Celtics,NBA,2026-12-06T00:30:00+00:00,Total plus de 192.5 pts,0.779,2026-12-05T16:31:36.746628+00:00,1
+NBA|2026-12-06|Detroit Pistons|Boston Celtics,NBA,2026-12-06T00:30:00+00:00,Total moins de 222.5 pts,0.7623,2026-12-05T16:31:36.746628+00:00,1
+NBA|2026-12-06|Detroit Pistons|Boston Celtics,NBA,2026-12-06T00:30:00+00:00,Domicile plus de 93.5 pts,0.8063,2026-12-05T16:31:36.746628+00:00,1
+NBA|2026-12-06|Detroit Pistons|Boston Celtics,NBA,2026-12-06T00:30:00+00:00,Extérieur plus de 93.5 pts,0.7991,2026-12-05T16:31:36.746628+00:00,1
+NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Total plus de 210.5 pts,0.7726,2026-12-05T16:31:36.746628+00:00,0
+NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Total moins de 240.5 pts,0.7688,2026-12-05T16:31:36.746628+00:00,1
+NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,2026-12-06T03:00:00+00:00,Domicile plus de 103.5 pts,0.7986,2026-12-05T16:31:36.746628+00:00,0
 NBA|2026-12-06|Houston Rockets|Phoenix Suns,NBA,2026-12-06T20:30:00+00:00,Total plus de 207.5 pts,0.7847,2026-12-05T16:31:36.746628+00:00,
 NBA|2026-12-06|Houston Rockets|Phoenix Suns,NBA,2026-12-06T20:30:00+00:00,Total moins de 237.5 pts,0.7563,2026-12-05T16:31:36.746628+00:00,
 NBA|2026-12-06|Houston Rockets|Phoenix Suns,NBA,2026-12-06T20:30:00+00:00,Domicile plus de 106.5 pts,0.8013,2026-12-05T16:31:36.746628+00:00,
@@ -7407,3 +7407,108 @@ Tennis|2026-12-06|Ipek Oz|Darja Semenistaja,Tennis,2026-12-06T16:00:00+00:00,A g
 Tennis|2026-12-06|Ipek Oz|Darja Semenistaja,Tennis,2026-12-06T16:00:00+00:00,B gagne sans perdre de set,0.2712,2026-12-06T06:30:59.155466+00:00,
 Tennis|2026-12-06|Ipek Oz|Darja Semenistaja,Tennis,2026-12-06T16:00:00+00:00,Match qui va au bout,0.4002,2026-12-06T06:30:59.155466+00:00,
 Tennis|2026-12-06|Ipek Oz|Darja Semenistaja,Tennis,2026-12-06T16:00:00+00:00,A gagne le 1er set,0.5266,2026-12-06T06:30:59.155466+00:00,
+Foot|SP1|2026-12-07|Sevilla|Malaga,Foot,2026-12-07T20:00:00+00:00,"Plus de 1,5 but",0.8053,2026-12-06T16:30:21.681919+00:00,
+Foot|SP1|2026-12-07|Sevilla|Malaga,Foot,2026-12-07T20:00:00+00:00,"Plus de 2,5 buts",0.579,2026-12-06T16:30:21.681919+00:00,
+Foot|SP1|2026-12-07|Sevilla|Malaga,Foot,2026-12-07T20:00:00+00:00,"Moins de 2,5 buts",0.421,2026-12-06T16:30:21.681919+00:00,
+Foot|SP1|2026-12-07|Sevilla|Malaga,Foot,2026-12-07T20:00:00+00:00,"Moins de 3,5 buts",0.6451,2026-12-06T16:30:21.681919+00:00,
+Foot|SP1|2026-12-07|Sevilla|Malaga,Foot,2026-12-07T20:00:00+00:00,"Moins de 4,5 buts",0.8136,2026-12-06T16:30:21.681919+00:00,
+Foot|SP1|2026-12-07|Sevilla|Malaga,Foot,2026-12-07T20:00:00+00:00,Domicile marque,0.8864,2026-12-06T16:30:21.681919+00:00,
+Foot|SP1|2026-12-07|Sevilla|Malaga,Foot,2026-12-07T20:00:00+00:00,Extérieur marque,0.5659,2026-12-06T16:30:21.681919+00:00,
+Foot|SP1|2026-12-07|Sevilla|Malaga,Foot,2026-12-07T20:00:00+00:00,Les deux équipes marquent,0.5046,2026-12-06T16:30:21.681919+00:00,
+Foot|I1|2026-12-07|Fiorentina|Cagliari,Foot,2026-12-07T19:45:00+00:00,"Plus de 1,5 but",0.6995,2026-12-06T16:30:21.681919+00:00,
+Foot|I1|2026-12-07|Fiorentina|Cagliari,Foot,2026-12-07T19:45:00+00:00,"Plus de 2,5 buts",0.442,2026-12-06T16:30:21.681919+00:00,
+Foot|I1|2026-12-07|Fiorentina|Cagliari,Foot,2026-12-07T19:45:00+00:00,"Moins de 2,5 buts",0.558,2026-12-06T16:30:21.681919+00:00,
+Foot|I1|2026-12-07|Fiorentina|Cagliari,Foot,2026-12-07T19:45:00+00:00,"Moins de 3,5 buts",0.7693,2026-12-06T16:30:21.681919+00:00,
+Foot|I1|2026-12-07|Fiorentina|Cagliari,Foot,2026-12-07T19:45:00+00:00,"Moins de 4,5 buts",0.8984,2026-12-06T16:30:21.681919+00:00,
+Foot|I1|2026-12-07|Fiorentina|Cagliari,Foot,2026-12-07T19:45:00+00:00,Domicile marque,0.7414,2026-12-06T16:30:21.681919+00:00,
+Foot|I1|2026-12-07|Fiorentina|Cagliari,Foot,2026-12-07T19:45:00+00:00,Extérieur marque,0.6646,2026-12-06T16:30:21.681919+00:00,
+Foot|I1|2026-12-07|Fiorentina|Cagliari,Foot,2026-12-07T19:45:00+00:00,Les deux équipes marquent,0.491,2026-12-06T16:30:21.681919+00:00,
+Foot|P1|2026-12-07|Alverca|Moreirense,Foot,2026-12-07T20:15:00+00:00,"Plus de 1,5 but",0.7098,2026-12-06T16:30:21.681919+00:00,
+Foot|P1|2026-12-07|Alverca|Moreirense,Foot,2026-12-07T20:15:00+00:00,"Plus de 2,5 buts",0.4588,2026-12-06T16:30:21.681919+00:00,
+Foot|P1|2026-12-07|Alverca|Moreirense,Foot,2026-12-07T20:15:00+00:00,"Moins de 2,5 buts",0.5412,2026-12-06T16:30:21.681919+00:00,
+Foot|P1|2026-12-07|Alverca|Moreirense,Foot,2026-12-07T20:15:00+00:00,"Moins de 3,5 buts",0.7554,2026-12-06T16:30:21.681919+00:00,
+Foot|P1|2026-12-07|Alverca|Moreirense,Foot,2026-12-07T20:15:00+00:00,"Moins de 4,5 buts",0.8898,2026-12-06T16:30:21.681919+00:00,
+Foot|P1|2026-12-07|Alverca|Moreirense,Foot,2026-12-07T20:15:00+00:00,Domicile marque,0.7649,2026-12-06T16:30:21.681919+00:00,
+Foot|P1|2026-12-07|Alverca|Moreirense,Foot,2026-12-07T20:15:00+00:00,Extérieur marque,0.6543,2026-12-06T16:30:21.681919+00:00,
+Foot|P1|2026-12-07|Alverca|Moreirense,Foot,2026-12-07T20:15:00+00:00,Les deux équipes marquent,0.4955,2026-12-06T16:30:21.681919+00:00,
+Foot|F2|2026-12-07|Rodez|Reims,Foot,2026-12-07T19:45:00+00:00,"Plus de 1,5 but",0.7823,2026-12-06T16:30:21.681919+00:00,
+Foot|F2|2026-12-07|Rodez|Reims,Foot,2026-12-07T19:45:00+00:00,"Plus de 2,5 buts",0.5539,2026-12-06T16:30:21.681919+00:00,
+Foot|F2|2026-12-07|Rodez|Reims,Foot,2026-12-07T19:45:00+00:00,"Moins de 2,5 buts",0.4461,2026-12-06T16:30:21.681919+00:00,
+Foot|F2|2026-12-07|Rodez|Reims,Foot,2026-12-07T19:45:00+00:00,"Moins de 3,5 buts",0.6697,2026-12-06T16:30:21.681919+00:00,
+Foot|F2|2026-12-07|Rodez|Reims,Foot,2026-12-07T19:45:00+00:00,"Moins de 4,5 buts",0.8318,2026-12-06T16:30:21.681919+00:00,
+Foot|F2|2026-12-07|Rodez|Reims,Foot,2026-12-07T19:45:00+00:00,Domicile marque,0.72,2026-12-06T16:30:21.681919+00:00,
+Foot|F2|2026-12-07|Rodez|Reims,Foot,2026-12-07T19:45:00+00:00,Extérieur marque,0.8034,2026-12-06T16:30:21.681919+00:00,
+Foot|F2|2026-12-07|Rodez|Reims,Foot,2026-12-07T19:45:00+00:00,Les deux équipes marquent,0.5754,2026-12-06T16:30:21.681919+00:00,
+Foot|SC0|2026-12-07|Hibernian|Rangers,Foot,2026-12-07T20:00:00+00:00,"Plus de 1,5 but",0.7856,2026-12-06T16:30:21.681919+00:00,
+Foot|SC0|2026-12-07|Hibernian|Rangers,Foot,2026-12-07T20:00:00+00:00,"Plus de 2,5 buts",0.5562,2026-12-06T16:30:21.681919+00:00,
+Foot|SC0|2026-12-07|Hibernian|Rangers,Foot,2026-12-07T20:00:00+00:00,"Moins de 2,5 buts",0.4438,2026-12-06T16:30:21.681919+00:00,
+Foot|SC0|2026-12-07|Hibernian|Rangers,Foot,2026-12-07T20:00:00+00:00,"Moins de 3,5 buts",0.6675,2026-12-06T16:30:21.681919+00:00,
+Foot|SC0|2026-12-07|Hibernian|Rangers,Foot,2026-12-07T20:00:00+00:00,"Moins de 4,5 buts",0.8302,2026-12-06T16:30:21.681919+00:00,
+Foot|SC0|2026-12-07|Hibernian|Rangers,Foot,2026-12-07T20:00:00+00:00,Domicile marque,0.7042,2026-12-06T16:30:21.681919+00:00,
+Foot|SC0|2026-12-07|Hibernian|Rangers,Foot,2026-12-07T20:00:00+00:00,Extérieur marque,0.8158,2026-12-06T16:30:21.681919+00:00,
+Foot|SC0|2026-12-07|Hibernian|Rangers,Foot,2026-12-07T20:00:00+00:00,Les deux équipes marquent,0.5731,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|FC Dordrecht|Vitesse,Foot,2026-12-07T19:00:00+00:00,"Plus de 1,5 but",0.7739,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|FC Dordrecht|Vitesse,Foot,2026-12-07T19:00:00+00:00,"Plus de 2,5 buts",0.5473,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|FC Dordrecht|Vitesse,Foot,2026-12-07T19:00:00+00:00,"Moins de 2,5 buts",0.4527,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|FC Dordrecht|Vitesse,Foot,2026-12-07T19:00:00+00:00,"Moins de 3,5 buts",0.6761,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|FC Dordrecht|Vitesse,Foot,2026-12-07T19:00:00+00:00,"Moins de 4,5 buts",0.8365,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|FC Dordrecht|Vitesse,Foot,2026-12-07T19:00:00+00:00,Domicile marque,0.7344,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|FC Dordrecht|Vitesse,Foot,2026-12-07T19:00:00+00:00,Extérieur marque,0.7867,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|FC Dordrecht|Vitesse,Foot,2026-12-07T19:00:00+00:00,Les deux équipes marquent,0.571,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong AZ|TOP Oss,Foot,2026-12-07T19:00:00+00:00,"Plus de 1,5 but",0.8601,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong AZ|TOP Oss,Foot,2026-12-07T19:00:00+00:00,"Plus de 2,5 buts",0.6815,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong AZ|TOP Oss,Foot,2026-12-07T19:00:00+00:00,"Moins de 2,5 buts",0.3185,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong AZ|TOP Oss,Foot,2026-12-07T19:00:00+00:00,"Moins de 3,5 buts",0.5339,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong AZ|TOP Oss,Foot,2026-12-07T19:00:00+00:00,"Moins de 4,5 buts",0.723,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong AZ|TOP Oss,Foot,2026-12-07T19:00:00+00:00,Domicile marque,0.8438,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong AZ|TOP Oss,Foot,2026-12-07T19:00:00+00:00,Extérieur marque,0.8091,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong AZ|TOP Oss,Foot,2026-12-07T19:00:00+00:00,Les deux équipes marquent,0.6774,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong FC Utrecht|Almere City,Foot,2026-12-07T19:00:00+00:00,"Plus de 1,5 but",0.8764,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong FC Utrecht|Almere City,Foot,2026-12-07T19:00:00+00:00,"Plus de 2,5 buts",0.7099,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong FC Utrecht|Almere City,Foot,2026-12-07T19:00:00+00:00,"Moins de 2,5 buts",0.2901,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong FC Utrecht|Almere City,Foot,2026-12-07T19:00:00+00:00,"Moins de 3,5 buts",0.4999,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong FC Utrecht|Almere City,Foot,2026-12-07T19:00:00+00:00,"Moins de 4,5 buts",0.6925,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong FC Utrecht|Almere City,Foot,2026-12-07T19:00:00+00:00,Domicile marque,0.7843,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong FC Utrecht|Almere City,Foot,2026-12-07T19:00:00+00:00,Extérieur marque,0.8822,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong FC Utrecht|Almere City,Foot,2026-12-07T19:00:00+00:00,Les deux équipes marquent,0.687,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong PSV|De Graafschap,Foot,2026-12-07T19:00:00+00:00,"Plus de 1,5 but",0.833,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong PSV|De Graafschap,Foot,2026-12-07T19:00:00+00:00,"Plus de 2,5 buts",0.6365,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong PSV|De Graafschap,Foot,2026-12-07T19:00:00+00:00,"Moins de 2,5 buts",0.3635,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong PSV|De Graafschap,Foot,2026-12-07T19:00:00+00:00,"Moins de 3,5 buts",0.5848,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong PSV|De Graafschap,Foot,2026-12-07T19:00:00+00:00,"Moins de 4,5 buts",0.7662,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong PSV|De Graafschap,Foot,2026-12-07T19:00:00+00:00,Domicile marque,0.8149,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong PSV|De Graafschap,Foot,2026-12-07T19:00:00+00:00,Extérieur marque,0.7967,2026-12-06T16:30:21.681919+00:00,
+Foot|N2|2026-12-07|Jong PSV|De Graafschap,Foot,2026-12-07T19:00:00+00:00,Les deux équipes marquent,0.6433,2026-12-06T16:30:21.681919+00:00,
+Foot|FAC|2026-12-07|Guiseley|Notts County,Foot,2026-12-07T19:30:00+00:00,"Plus de 1,5 but",0.5635,2026-12-06T16:30:21.681919+00:00,
+Foot|FAC|2026-12-07|Guiseley|Notts County,Foot,2026-12-07T19:30:00+00:00,"Plus de 2,5 buts",0.2937,2026-12-06T16:30:21.681919+00:00,
+Foot|FAC|2026-12-07|Guiseley|Notts County,Foot,2026-12-07T19:30:00+00:00,"Moins de 2,5 buts",0.7063,2026-12-06T16:30:21.681919+00:00,
+Foot|FAC|2026-12-07|Guiseley|Notts County,Foot,2026-12-07T19:30:00+00:00,"Moins de 3,5 buts",0.8763,2026-12-06T16:30:21.681919+00:00,
+Foot|FAC|2026-12-07|Guiseley|Notts County,Foot,2026-12-07T19:30:00+00:00,"Moins de 4,5 buts",0.9567,2026-12-06T16:30:21.681919+00:00,
+Foot|FAC|2026-12-07|Guiseley|Notts County,Foot,2026-12-07T19:30:00+00:00,Domicile marque,0.8057,2026-12-06T16:30:21.681919+00:00,
+Foot|FAC|2026-12-07|Guiseley|Notts County,Foot,2026-12-07T19:30:00+00:00,Extérieur marque,0.2228,2026-12-06T16:30:21.681919+00:00,
+Foot|FAC|2026-12-07|Guiseley|Notts County,Foot,2026-12-07T19:30:00+00:00,Les deux équipes marquent,0.1795,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-06|Houston Rockets|Phoenix Suns,NBA,2026-12-06T20:30:00+00:00,Total plus de 206.5 pts,0.7853,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-06|Houston Rockets|Phoenix Suns,NBA,2026-12-06T20:30:00+00:00,Total moins de 236.5 pts,0.7556,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-06|Utah Jazz|Milwaukee Bucks,NBA,2026-12-06T22:00:00+00:00,Total plus de 213.5 pts,0.7823,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-06|Utah Jazz|Milwaukee Bucks,NBA,2026-12-06T22:00:00+00:00,Total moins de 243.5 pts,0.7588,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-06|Utah Jazz|Milwaukee Bucks,NBA,2026-12-06T22:00:00+00:00,Domicile plus de 105.5 pts,0.8115,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-06|Cleveland Cavaliers|Orlando Magic,NBA,2026-12-06T23:00:00+00:00,Total plus de 206.5 pts,0.7851,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-06|Cleveland Cavaliers|Orlando Magic,NBA,2026-12-06T23:00:00+00:00,Total moins de 236.5 pts,0.7559,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-07|Denver Nuggets|Sacramento Kings,NBA,2026-12-07T02:00:00+00:00,Total plus de 215.5 pts,0.7825,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-07|Denver Nuggets|Sacramento Kings,NBA,2026-12-07T02:00:00+00:00,Total moins de 245.5 pts,0.7586,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-08|Indiana Pacers|Miami Heat,NBA,2026-12-08T00:00:00+00:00,Total plus de 221.5 pts,0.7833,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-08|Indiana Pacers|Miami Heat,NBA,2026-12-08T00:00:00+00:00,Total moins de 251.5 pts,0.7578,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-08|Indiana Pacers|Miami Heat,NBA,2026-12-08T00:00:00+00:00,Domicile plus de 107.5 pts,0.7992,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-08|Indiana Pacers|Miami Heat,NBA,2026-12-08T00:00:00+00:00,Extérieur plus de 108.5 pts,0.8125,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-08|Toronto Raptors|Charlotte Hornets,NBA,2026-12-08T00:30:00+00:00,Total plus de 200.5 pts,0.7824,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-08|Toronto Raptors|Charlotte Hornets,NBA,2026-12-08T00:30:00+00:00,Total moins de 230.5 pts,0.7587,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-08|Toronto Raptors|Charlotte Hornets,NBA,2026-12-08T00:30:00+00:00,Domicile plus de 101.5 pts,0.8027,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-08|Toronto Raptors|Charlotte Hornets,NBA,2026-12-08T00:30:00+00:00,Extérieur plus de 93.5 pts,0.8078,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-08|Chicago Bulls|Brooklyn Nets,NBA,2026-12-08T01:00:00+00:00,Total plus de 222.5 pts,0.7824,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-08|Chicago Bulls|Brooklyn Nets,NBA,2026-12-08T01:00:00+00:00,Total moins de 252.5 pts,0.7587,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-08|Chicago Bulls|Brooklyn Nets,NBA,2026-12-08T01:00:00+00:00,Domicile plus de 111.5 pts,0.8096,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-08|Chicago Bulls|Brooklyn Nets,NBA,2026-12-08T01:00:00+00:00,Extérieur plus de 105.5 pts,0.8009,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-08|New Orleans Pelicans|Golden State Warriors,NBA,2026-12-08T01:00:00+00:00,Total plus de 214.5 pts,0.7823,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-08|New Orleans Pelicans|Golden State Warriors,NBA,2026-12-08T01:00:00+00:00,Total moins de 244.5 pts,0.7588,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-08|New Orleans Pelicans|Golden State Warriors,NBA,2026-12-08T01:00:00+00:00,Domicile plus de 104.5 pts,0.8057,2026-12-06T16:30:21.681919+00:00,
+NBA|2026-12-08|New Orleans Pelicans|Golden State Warriors,NBA,2026-12-08T01:00:00+00:00,Extérieur plus de 104.5 pts,0.8047,2026-12-06T16:30:21.681919+00:00,
