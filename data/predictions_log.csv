@@ -1419,13 +1419,13 @@ Foot|F1|2026-12-06|Marseille|Nice,Foot,Ligue 1,2026-12-06T19:45:00+00:00,Marseil
 Foot|P1|2026-12-06|Famalicao|Academico Viseu,Foot,Liga Portugal,2026-12-06T20:30:00+00:00,Famalicao,Academico Viseu,0.403,0.2754,0.3216,2026-12-05T16:31:36.387452+00:00,,
 Foot|SP2|2026-12-06|Girona|Valladolid,Foot,Segunda,2026-12-06T20:00:00+00:00,Girona,Valladolid,0.6546,0.1971,0.1482,2026-12-05T16:31:36.387452+00:00,,
 Foot|I2|2026-12-06|Virtus Entella|Empoli,Foot,Serie B,2026-12-06T18:30:00+00:00,Virtus Entella,Empoli,0.4248,0.3012,0.274,2026-12-05T16:31:36.387452+00:00,,
-NBA|2026-12-06|Houston Rockets|Phoenix Suns,NBA,NBA,2026-12-06T20:30:00+00:00,Houston Rockets,Phoenix Suns,0.7694,,0.2306,2026-12-05T16:31:36.387452+00:00,,
-NBA|2026-12-06|Utah Jazz|Milwaukee Bucks,NBA,NBA,2026-12-06T22:00:00+00:00,Utah Jazz,Milwaukee Bucks,0.6067,,0.3933,2026-12-05T16:31:36.387452+00:00,,
-NBA|2026-12-06|New York Knicks|Washington Wizards,NBA,NBA,2026-12-06T23:00:00+00:00,New York Knicks,Washington Wizards,0.778,,0.222,2026-12-05T16:31:36.387452+00:00,,
-NBA|2026-12-06|Cleveland Cavaliers|Orlando Magic,NBA,NBA,2026-12-06T23:00:00+00:00,Cleveland Cavaliers,Orlando Magic,0.56,,0.44,2026-12-05T16:31:36.387452+00:00,,
-NBA|2026-12-07|Oklahoma City Thunder|Los Angeles Lakers,NBA,NBA,2026-12-07T00:00:00+00:00,Oklahoma City Thunder,Los Angeles Lakers,0.4509,,0.5491,2026-12-05T16:31:36.387452+00:00,,
-NBA|2026-12-07|Minnesota Timberwolves|LA Clippers,NBA,NBA,2026-12-07T00:00:00+00:00,Minnesota Timberwolves,LA Clippers,0.8424,,0.1576,2026-12-05T16:31:36.387452+00:00,,
-NBA|2026-12-07|Denver Nuggets|Sacramento Kings,NBA,NBA,2026-12-07T02:00:00+00:00,Denver Nuggets,Sacramento Kings,0.7747,,0.2253,2026-12-05T16:31:36.387452+00:00,,
+NBA|2026-12-06|Houston Rockets|Phoenix Suns,NBA,NBA,2026-12-06T20:30:00+00:00,Houston Rockets,Phoenix Suns,0.7694,,0.2306,2026-12-05T16:31:36.387452+00:00,A,121-110
+NBA|2026-12-06|Utah Jazz|Milwaukee Bucks,NBA,NBA,2026-12-06T22:00:00+00:00,Utah Jazz,Milwaukee Bucks,0.6067,,0.3933,2026-12-05T16:31:36.387452+00:00,A,136-109
+NBA|2026-12-06|New York Knicks|Washington Wizards,NBA,NBA,2026-12-06T23:00:00+00:00,New York Knicks,Washington Wizards,0.778,,0.222,2026-12-05T16:31:36.387452+00:00,B,112-115
+NBA|2026-12-06|Cleveland Cavaliers|Orlando Magic,NBA,NBA,2026-12-06T23:00:00+00:00,Cleveland Cavaliers,Orlando Magic,0.56,,0.44,2026-12-05T16:31:36.387452+00:00,B,105-118
+NBA|2026-12-07|Oklahoma City Thunder|Los Angeles Lakers,NBA,NBA,2026-12-07T00:00:00+00:00,Oklahoma City Thunder,Los Angeles Lakers,0.4509,,0.5491,2026-12-05T16:31:36.387452+00:00,B,113-117
+NBA|2026-12-07|Minnesota Timberwolves|LA Clippers,NBA,NBA,2026-12-07T00:00:00+00:00,Minnesota Timberwolves,LA Clippers,0.8424,,0.1576,2026-12-05T16:31:36.387452+00:00,A,105-104
+NBA|2026-12-07|Denver Nuggets|Sacramento Kings,NBA,NBA,2026-12-07T02:00:00+00:00,Denver Nuggets,Sacramento Kings,0.7747,,0.2253,2026-12-05T16:31:36.387452+00:00,A,115-102
 Foot|I1|2026-12-07|Venezia|Sassuolo,Foot,Serie A,2026-12-07T17:30:00+00:00,Venezia,Sassuolo,0.2681,0.2699,0.462,2026-12-06T06:30:58.871538+00:00,,
 Foot|SP2|2026-12-07|Burgos|Cadiz,Foot,Segunda,2026-12-07T15:15:00+00:00,Burgos,Cadiz,0.5216,0.2803,0.1982,2026-12-06T06:30:58.871538+00:00,,
 Foot|SP2|2026-12-07|Cordoba|Las Palmas,Foot,Segunda,2026-12-07T17:30:00+00:00,Cordoba,Las Palmas,0.419,0.2365,0.3445,2026-12-06T06:30:58.871538+00:00,,
@@ -1455,3 +1455,20 @@ Foot|I2|2026-12-08|Sampdoria|Modena,Foot,Serie B,2026-12-08T18:30:00+00:00,Sampd
 Foot|N2|2026-12-08|VVV-Venlo|RKC Waalwijk,Foot,Eerste Divisie,2026-12-08T17:45:00+00:00,VVV-Venlo,RKC Waalwijk,0.4183,0.213,0.3686,2026-12-07T06:56:43.542513+00:00,,
 Foot|UCL|2026-12-08|Villarreal|Sabah FK,Foot,Ligue des Champions,2026-12-08T17:45:00+00:00,Villarreal,Sabah FK,0.7775,0.135,0.0875,2026-12-07T06:56:43.542513+00:00,,
 Foot|UCL|2026-12-08|Viking FK|Feyenoord Rotterdam,Foot,Ligue des Champions,2026-12-08T17:45:00+00:00,Viking FK,Feyenoord Rotterdam,0.5729,0.1846,0.2425,2026-12-07T06:56:43.542513+00:00,,
+Foot|E1|2026-12-08|Blackburn|Norwich,Foot,Championship,2026-12-08T19:45:00+00:00,Blackburn,Norwich,0.3498,0.2726,0.3776,2026-12-07T16:44:11.833493+00:00,,
+Foot|E1|2026-12-08|Millwall|Sheffield United,Foot,Championship,2026-12-08T19:45:00+00:00,Millwall,Sheffield United,0.405,0.2679,0.3271,2026-12-07T16:44:11.833493+00:00,,
+Foot|E1|2026-12-08|QPR|Wolves,Foot,Championship,2026-12-08T19:45:00+00:00,QPR,Wolves,0.3032,0.2626,0.4342,2026-12-07T16:44:11.833493+00:00,,
+Foot|E1|2026-12-08|Swansea|Bolton,Foot,Championship,2026-12-08T19:45:00+00:00,Swansea,Bolton,0.5773,0.21,0.2128,2026-12-07T16:44:11.833493+00:00,,
+Foot|E1|2026-12-08|West Brom|Cardiff,Foot,Championship,2026-12-08T19:45:00+00:00,West Brom,Cardiff,0.5909,0.2177,0.1913,2026-12-07T16:44:11.833493+00:00,,
+Foot|E1|2026-12-08|Wrexham|Charlton,Foot,Championship,2026-12-08T19:45:00+00:00,Wrexham,Charlton,0.5362,0.2627,0.2011,2026-12-07T16:44:11.833493+00:00,,
+Foot|E1|2026-12-08|Birmingham|Watford,Foot,Championship,2026-12-08T20:00:00+00:00,Birmingham,Watford,0.6145,0.2368,0.1488,2026-12-07T16:44:11.833493+00:00,,
+Foot|E1|2026-12-08|West Ham|Middlesbrough,Foot,Championship,2026-12-08T20:00:00+00:00,West Ham,Middlesbrough,0.4742,0.2237,0.3021,2026-12-07T16:44:11.833493+00:00,,
+Foot|UCL|2026-12-08|Manchester United|RB Leipzig,Foot,Ligue des Champions,2026-12-08T20:00:00+00:00,Manchester United,RB Leipzig,0.546,0.1937,0.2603,2026-12-07T16:44:11.833493+00:00,,
+Foot|UCL|2026-12-08|Barcelona|Manchester City,Foot,Ligue des Champions,2026-12-08T20:00:00+00:00,Barcelona,Manchester City,0.4696,0.203,0.3274,2026-12-07T16:44:11.833493+00:00,,
+Foot|UCL|2026-12-08|Napoli|Club Brugge,Foot,Ligue des Champions,2026-12-08T20:00:00+00:00,Napoli,Club Brugge,0.4447,0.234,0.3213,2026-12-07T16:44:11.833493+00:00,,
+Foot|UCL|2026-12-08|AS Roma|Sporting CP,Foot,Ligue des Champions,2026-12-08T20:00:00+00:00,AS Roma,Sporting CP,0.5103,0.2335,0.2562,2026-12-07T16:44:11.833493+00:00,,
+Foot|UCL|2026-12-08|AEK Athens|Galatasaray,Foot,Ligue des Champions,2026-12-08T20:00:00+00:00,AEK Athens,Galatasaray,0.3324,0.2466,0.421,2026-12-07T16:44:11.833493+00:00,,
+Foot|UCL|2026-12-08|Aston Villa|Paris Saint-Germain,Foot,Ligue des Champions,2026-12-08T20:00:00+00:00,Aston Villa,Paris Saint-Germain,0.3846,0.2394,0.376,2026-12-07T16:44:11.833493+00:00,,
+Foot|UCL|2026-12-08|Bayern Munich|Slavia Prague,Foot,Ligue des Champions,2026-12-08T20:00:00+00:00,Bayern Munich,Slavia Prague,0.9416,0.0424,0.016,2026-12-07T16:44:11.833493+00:00,,
+NBA|2026-12-09|Atlanta Hawks|Boston Celtics,NBA,NBA,2026-12-09T00:00:00+00:00,Atlanta Hawks,Boston Celtics,0.4063,,0.5937,2026-12-07T16:44:11.833493+00:00,,
+NBA|2026-12-09|Memphis Grizzlies|San Antonio Spurs,NBA,NBA,2026-12-09T02:30:00+00:00,Memphis Grizzlies,San Antonio Spurs,0.4602,,0.5398,2026-12-07T16:44:11.833493+00:00,,
