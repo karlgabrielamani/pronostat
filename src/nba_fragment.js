@@ -101,6 +101,35 @@
     return { ta, tb, ot, qs };
   }
 
+  // ---------- en direct : la suite du match est simulée à partir du score réel (ESPN) ----------
+  // tous les % de la page (vainqueur, événements, combiné, joueurs) suivent donc le score pendant le match
+  const LIVE_PATH = "basketball/" + "nba";            // null dans les copies (WNBA, EuroLeague)
+  let live = null;                                    // { key, id, hs, as, per, rem, ls, post, lab, box, boxAt }
+  function simLive(ea, eb, L) {
+    const qs = L.ls.map(q => q.slice());
+    let ta = L.hs, tb = L.as;
+    if (!L.post) {
+      if (L.rem > 0) {                                // fin de la période en cours
+        const k = L.rem / 48, [na, nb] = pair(sd * Math.sqrt(k));
+        const oa = Math.max(0, Math.round(ea * k + na)), ob = Math.max(0, Math.round(eb * k + nb));
+        ta += oa; tb += ob; qs[qs.length - 1][0] += oa; qs[qs.length - 1][1] += ob;
+      }
+      for (let q = qs.length; q < 4; q++) {           // quarts-temps restants
+        const [na, nb] = pair(sd / 2);
+        const qa = Math.max(10, Math.round(ea / 4 + na)), qb = Math.max(10, Math.round(eb / 4 + nb));
+        ta += qa; tb += qb; qs.push([qa, qb]);
+      }
+      while (ta === tb) {
+        const [na, nb] = pair(sd * Math.sqrt(5 / 48));
+        const oa = Math.max(0, Math.round(ea * 5 / 48 + na)), ob = Math.max(0, Math.round(eb * 5 / 48 + nb));
+        ta += oa; tb += ob; qs.push([oa, ob]);
+      }
+    }
+    return { ta, tb, ot: Math.max(0, qs.length - 4), qs };
+  }
+  const liveFor = (a, b) => live && curGame && curGame.home === a.name && curGame.away === b.name && live.key === a.name + "|" + b.name + "|" + curGame.dt ? live : null;
+  const remGame = L => L.post ? 0 : L.per <= 4 ? (4 - L.per) * 12 + L.rem : L.rem;     // minutes encore à jouer
+
   let cur = null, timer = null;
   function render() {
     const a = T[g("nbA").value], b = T[g("nbB").value];
@@ -113,8 +142,9 @@
     s = 20261107;
     const M = 10000; let wa = 0, ot = 0, a10 = 0, b10 = 0, close = 0; const tot = [], sims = [];
     const exp = ea + eb, base = Math.round(exp) + 0.5, lines = [base - 10, base, base + 10];
+    const L = liveFor(a, b);
     for (let i = 0; i < M; i++) {
-      const r = simGame(ea, eb, true);
+      const r = L ? simLive(ea, eb, L) : simGame(ea, eb, true);
       if (r.ta > r.tb) wa++; if (r.ot) ot++;
       if (r.ta - r.tb >= 10) a10++; if (r.tb - r.ta >= 10) b10++;
       if (Math.abs(r.ta - r.tb) <= 5) close++;
@@ -142,7 +172,8 @@
       ...lines.map(l => ["N", `Plus de ${f(l, 1)} points au total`, tot.filter(x => x > l).length / M]),
     ];
     const med = k => { const v = sims.map(r => r[k]).sort((x, y) => x - y); return Math.round(v[v.length >> 1]) - 0.5; };
-    cur = { a, b, ea, eb, sims, lines, half: Math.round(exp / 2) + 0.5, ta: med("ta"), tb: med("tb") };
+    const keepTa = cur && cur.a === a && cur.b === b && L ? [cur.ta, cur.tb] : null;   // en direct : on garde les lignes d'avant-match
+    cur = { a, b, ea, eb, sims, lines, half: Math.round(exp / 2) + 0.5, ta: keepTa ? keepTa[0] : med("ta"), tb: keepTa ? keepTa[1] : med("tb") };
     drawNev();
     if (plKey !== a.name + "|" + b.name) { PSEL.clear(); plTeam = 0; plKey = a.name + "|" + b.name; }   // autre match : on repart de zéro
     drawPl();
@@ -189,10 +220,11 @@
   // de quoi régler le combiné après le match (seulement pour un match du calendrier ; A = domicile ; stats des joueurs : à vérifier soi-même)
   const nMeta = (idx, players) => curGame && curGame.home === cur.a.name && curGame.away === cur.b.name
     ? { dt: curGame.dt, lg: "", h: cur.a.name, a: cur.b.name, rules: players ? idx.map(() => null) : idx.map(k => NEV[k][2]()) } : null;
-  const nSel = () => [...document.querySelectorAll("#nbEv input:checked")].map(x => +x.dataset.i);
+  const nSel = () => [...g("nbEv").querySelectorAll("input:checked")].map(x => +x.dataset.i);
   const nJoint = idx => cur.sims.filter(r => idx.every(k => NEV[k][1](r, cur.lines))).length / cur.sims.length;
   function drawNev() {
-    g("nbEv").innerHTML = NEV.map(([lab], k) => `<label for="ne${k}"><input type="checkbox" id="ne${k}" data-i="${k}"><span>${nLab(lab)}</span><span class="q num">${f(nJoint([k]) * 100)} %</span></label>`).join("");
+    const was = new Set(nSel());
+    g("nbEv").innerHTML = NEV.map(([lab], k) => `<label for="ne${k}"><input type="checkbox" id="ne${k}" data-i="${k}"${was.has(k) ? " checked" : ""}><span>${nLab(lab)}</span><span class="q num">${f(nJoint([k]) * 100)} %</span></label>`).join("");
     const labs = NEV.map(e => nLab(e[0]));
     renderSugg(g("nbSug"), suggestCombos(NEV.length, nJoint), labs, o => Combo.add("NBA", `${cur.a.name} – ${cur.b.name}`, [labs[o.i], labs[o.j]], o.p, nMeta([o.i, o.j])),
       "En NBA, le vainqueur et le total de points sont presque indépendants : aucune paire d'événements ne se renforce vraiment pour ce match. Les combinés du même match y apportent donc peu.");
@@ -255,17 +287,33 @@
     if (!d) { g("nbPl").innerHTML = `<p class="note">Pas de données joueurs pour cette équipe.</p>`; plUpd(); return; }
     const fac = Math.min(1.15, Math.max(0.85, (plTeam === 0 ? ea : eb) / d.ppg));
     const esc = x => String(x).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const L = liveFor(a, b), frac = L ? remGame(L) / 48 : 1;
+    const now = p => L && L.box ? L.box["i" + p.id] || L.box["n" + p.name] || null : null;
+    // en direct : P(stat finale ≥ k) = ce qu'il a déjà + ce qu'il peut encore faire dans le temps restant
+    const prL = (p, m, v, k, x) => {
+      if (!x) return adj(sf(m, v, k));
+      const fr = x.pf >= 6 ? 0 : frac;
+      return k - x.v <= 0 ? 1 : fr > 0 ? adj(sf(m * fr, v * fr, k - x.v)) : 0;
+    };
     const list = st === "dd" ? d.pl.filter(p => p.dd >= 0.05) : d.pl;
     g("nbPl").innerHTML = !list.length ? `<p class="note">Aucun double-double récent.</p>` : list.map(p => {
-      const o = plOut(t, p.name);
+      const x0 = now(p);
+      const o = L && L.post && !x0 ? "absent" : plOut(t, p.name);
       let avg, chips;
       if (st === "dd") {
         avg = `${f(p.dd * 100)} % de ses matchs`;
-        chips = p.dd >= 0.05 ? [{ k: 0, pr: adj(p.dd) }] : [];
+        let pdd = p.dd;
+        if (x0) {                                     // en direct : au moins deux stats à 10+ (points, rebonds, passes)
+          const q = ["pts", "reb", "ast"].map(k => prL(p, p[k] * (k === "pts" ? fac : 1), p[k + "v"] * (k === "pts" ? fac : 1), 10, { v: x0[k], pf: x0.pf }));
+          pdd = q[0] * q[1] + q[0] * q[2] + q[1] * q[2] - 2 * q[0] * q[1] * q[2];
+          avg = `${x0.pts} pts · ${x0.reb} reb · ${x0.ast} pd maintenant`;
+        }
+        chips = p.dd >= 0.05 ? [{ k: 0, pr: x0 ? pdd : adj(p.dd) }] : [];
       } else {
         const m = p[st] * (st === "pts" ? fac : 1), v = p[st + "v"] * (st === "pts" ? fac : 1);
-        avg = `moy. ${f(m, 1)}`;
-        const all = LINES[st].map(k => ({ k, pr: adj(sf(m, v, k)) })).filter(x => x.pr >= 0.12 && x.pr <= 0.93);
+        const x = x0 && { v: x0[st], pf: x0.pf };
+        avg = x ? `${x.v} ${SLAB[st]} maintenant · moy. ${f(m, 1)}` : `moy. ${f(m, 1)}`;
+        const all = LINES[st].map(k => ({ k, pr: prL(p, m, v, k, x) })).filter(x => x.pr >= 0.12 && x.pr <= 0.93);
         chips = all.sort((x, y) => Math.abs(x.pr - .6) - Math.abs(y.pr - .6)).slice(0, 3).sort((x, y) => x.k - y.k);
       }
       const cells = o === "absent" ? "" : chips.map(c => {
@@ -295,6 +343,68 @@
     Combo.add("NBA", `${cur.a.name} – ${cur.b.name}`, v.map(s => s.lab), v.reduce((x, s) => x * s.p, 1), nMeta(v, true));
     PSEL.clear(); drawPl();
   });
+
+  // ---------- en direct : relevé du score (toutes les 30 s) et des stats des joueurs (toutes les minutes) ----------
+  const etDay = (d, off) => new Date(d.getTime() + off * 864e5).toLocaleDateString("en-CA", { timeZone: "America/New_York" }).replace(/-/g, "");
+  const espn = (q) => fetch(`https://site.api.espn.com/apis/site/v2/sports/${LIVE_PATH}/${q}`).then(r => r.ok ? r.json() : null).catch(() => null);
+  const sameTeam = (name, tm) => tm && (tm.displayName === name || (T[name] && T[name].abbr && tm.abbreviation === T[name].abbr));
+  function readBox(js) {
+    const box = {};
+    for (const tm of (js && js.boxscore && js.boxscore.players) || []) for (const st of tm.statistics || []) {
+      const K = st.keys || [], ix = k => K.indexOf(k), i3 = K.findIndex(k => k.startsWith("threePointFieldGoalsMade"));
+      for (const x of st.athletes || []) {
+        if (!x.stats || !x.stats.length) continue;
+        const v = i => i >= 0 ? parseInt(x.stats[i], 10) || 0 : 0;
+        const r = { pts: v(ix("points")), reb: v(ix("rebounds")), ast: v(ix("assists")), tpm: v(i3), pf: v(ix("fouls")) };
+        box["i" + x.athlete.id] = r; box["n" + x.athlete.displayName] = r;
+      }
+    }
+    return box;
+  }
+  let liveBusy = false;
+  async function liveTick() {
+    if (!LIVE_PATH || liveBusy || !cur || !curGame || curGame.home !== cur.a.name || curGame.away !== cur.b.name) return;
+    const t0 = new Date(curGame.dt).getTime(), nw = Date.now();
+    if (nw < t0 - 15 * 60e3 || nw > t0 + 5 * 3600e3 || g("nbResult").offsetParent === null) return;
+    const key = cur.a.name + "|" + cur.b.name + "|" + curGame.dt, old = live && live.key === key ? live : null;
+    if (old && old.post && old.box) return;                       // match fini : rien ne bouge plus
+    liveBusy = true;
+    try {
+      let ev = null;
+      for (const off of [0, -1, 1]) {
+        const js = await espn(`scoreboard?dates=${etDay(new Date(t0), off)}`);
+        ev = ((js && js.events) || []).find(e => { const c = e.competitions && e.competitions[0]; if (!c) return false;
+          const H = c.competitors.find(x => x.homeAway === "home"), A = c.competitors.find(x => x.homeAway === "away");
+          return H && A && sameTeam(cur.a.name, H.team) && sameTeam(cur.b.name, A.team) && Math.abs(new Date(e.date) - t0) < 6 * 3600e3; });
+        if (ev) break;
+      }
+      if (!ev) return;
+      const c = ev.competitions[0], st = ev.status || c.status || {}, ty = st.type || {};
+      if (ty.state === "pre" || /POSTPONED|CANCEL|SUSPEND/.test(ty.name || "")) { if (old) { live = null; render(); } return; }
+      const H = c.competitors.find(x => x.homeAway === "home"), A = c.competitors.find(x => x.homeAway === "away");
+      const hs = +H.score || 0, as = +A.score || 0, post = ty.state === "post";
+      const per = Math.max(1, st.period || 1), rem = post ? 0 : Math.max(0, (st.clock || 0) / 60);
+      const lh = (H.linescores || []).map(x => +x.value || 0), la = (A.linescores || []).map(x => +x.value || 0);
+      const n = Math.max(per, post ? lh.length : 0, 1), ls = [];
+      for (let k = 0; k < n; k++) ls.push([lh[k] || 0, la[k] || 0]);
+      // période en cours = score total moins les périodes finies (ESPN n'a pas toujours la valeur partielle)
+      const sum = j => ls.slice(0, -1).reduce((x, q) => x + q[j], 0);
+      ls[n - 1] = [Math.max(0, hs - sum(0)), Math.max(0, as - sum(1))];
+      const lab = post ? "Terminé" : ty.name === "STATUS_HALFTIME" ? "Mi-temps" : `${per <= 4 ? "QT" + per : "Prol." + (per > 5 ? " " + (per - 4) : "")} · ${st.displayClock || ""}`;
+      let box = old && old.box, boxAt = old ? old.boxAt : 0;
+      if (PLY[cur.a.name] || PLY[cur.b.name]) if (!box || nw - boxAt > 55e3 || post) {
+        const js = await espn(`summary?event=${ev.id}`); if (js) { box = readBox(js); boxAt = nw; }
+      }
+      const changed = !old || old.hs !== hs || old.as !== as || old.per !== per || Math.abs(old.rem - rem) > .05 || old.post !== post || old.boxAt !== boxAt;
+      live = { key, id: ev.id, hs, as, per, rem, ls, post, lab, box, boxAt };
+      if (changed) render();
+    } finally { liveBusy = false; }
+  }
+  if (LIVE_PATH) {
+    setInterval(liveTick, 30e3);
+    addEventListener("hashchange", () => setTimeout(liveTick, 300));
+    g("nbGames").addEventListener("click", () => setTimeout(liveTick, 50));
+  }
 
   // ---------- accès pour l'onglet « Aujourd'hui » ----------
   const erf = x => { const s = Math.sign(x); x = Math.abs(x); const u = 1 / (1 + 0.3275911 * x);

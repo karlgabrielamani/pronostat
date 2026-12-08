@@ -308,7 +308,7 @@ def basket_clones():
         j = (j.replace('g("nb', f'g("{pfx}').replace("window.NbaAPI", f"window.{api}").replace('"#basket"', f'"#{view}"')
               .replace('comp: "NBA"', f'comp: "{title}"').replace('sub: "NBA"', f'sub: "{title}"').replace('Combo.add("NBA"', f'Combo.add("{title}"')
               .replace("5 / 48", "5 / 40").replace('sport: "nba", h:', 'sport: "nba", qsec: 600, h:').replace("En NBA,", f"En {title},")
-              .replace("__NBA__", json.dumps(d, ensure_ascii=False)))
+              .replace('"basketball/" + "nba"', "null").replace("__NBA__", json.dumps(d, ensure_ascii=False)))
         html += "\n" + h; js += "\n<script>\n" + j + "\n</script>"
     return html, js
 
@@ -452,6 +452,11 @@ if __name__ == "__main__":
                      pd.concat(RESULTS["foot"], ignore_index=True), RESULTS["nba"], pd.concat(ths, ignore_index=True))
     except Exception as e:
         import traceback; print("  ATTENTION journal des événements :", repr(e)); traceback.print_exc(limit=3)
+    try:                                         # évolution des % avant le match (une photo à chaque changement)
+        import snaps
+        snaps.update(f"{ROOT}/data/prob_history.csv", OUT, pd.Timestamp.now(tz="UTC"), f, n, [("ATP", tennis), ("WTA", wta)])
+    except Exception as e:
+        import traceback; print("  ATTENTION évolution des % :", repr(e)); traceback.print_exc(limit=3)
     paper_data = None
     try:
         import paper

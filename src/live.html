@@ -117,7 +117,8 @@
         const P = sport === "NBA" ? nbaNow(C.p, s) : footNow(C.lh, C.la, s);
         box.className = "live" + (s.post ? " post" : "");
         box.innerHTML = `<span class="ld"></span><b class="st">${s.post ? "Terminé" : "En direct · " + s.lab}</b><b class="sc">${C.h} ${s.hs} – ${s.as} ${C.a}</b>` +
-          (s.post ? "" : `<span class="now">Chances maintenant : <b>${C.h} ${pc(P[0])}</b>${sport === "NBA" ? "" : ` · Nul <b>${pc(P[1])}</b>`} · <b>${C.a} ${pc(P[2])}</b></span>`);
+          (s.post ? "" : sport === "NBA" ? `<span class="now">Tous les % de la page suivent le score.</span>`      // NBA : la page entière est recalculée (nba_fragment.js)
+            : `<span class="now">Chances maintenant : <b>${C.h} ${pc(P[0])}</b> · Nul <b>${pc(P[1])}</b> · <b>${C.a} ${pc(P[2])}</b></span>`);
         box.hidden = false;
       } finally { busy = false; }
     };
