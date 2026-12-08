@@ -85,10 +85,13 @@
       if (i - j === 1) { const e = m[i][j] * x.en; m[i][j] -= e; m[i + 1][j] += e; }
       else if (j - i === 1) { const e = m[i][j] * x.en; m[i][j] -= e; m[i][j + 1] += e; }
     }
+    return x._m = mStats(m);
+  }
+  function mStats(m) {
     const sum = fn => { let s = 0; for (let i = 0; i <= MG; i++) for (let j = 0; j <= MG; j++) if (fn(i, j)) s += m[i][j]; return s; };
     const sc = []; for (let i = 0; i <= 6; i++) for (let j = 0; j <= 6; j++) sc.push([i, j, m[i][j]]);
     sc.sort((p, q) => q[2] - p[2]);
-    return x._m = { btts: sum((i, j) => i > 0 && j > 0), o: k => sum((i, j) => i + j >= k), ha: 1 - sum(i => i === 0), aa: 1 - sum((i, j) => j === 0), sc };
+    return { pa: sum((i, j) => i > j), pd: sum((i, j) => i === j), pb: sum((i, j) => i < j), btts: sum((i, j) => i > 0 && j > 0), o: k => sum((i, j) => i + j >= k), ha: 1 - sum(i => i === 0), aa: 1 - sum((i, j) => j === 0), sc };
   }
   function tennisS(x) {          // chance de gagner une manche, retrouvée à partir de la chance de gagner le match
     if (x._s) return x._s;
@@ -102,7 +105,17 @@
   }
   const erf = z => { const t = 1 / (1 + 0.3275911 * Math.abs(z)); const y = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-z * z); return z >= 0 ? y : -y; };
   const Phi = z => 0.5 * (1 + erf(z / Math.SQRT2));
-  const nbaBy = (x, k) => [1 - Phi((k - x.mg) / x.sg), Phi((-k - x.mg) / x.sg)];
+  const nbaBy = (x, k) => x._by ? x._by(k) : [1 - Phi((k - x.mg) / x.sg), Phi((-k - x.mg) / x.sg)];
+  // en direct : les % de la fiche viennent de l'outil détaillé, qui les recalcule à partir du score réel
+  function liveOf(x) {
+    const api = x.sport === "Foot" ? window.FootAPI : x.comp === "NBA" ? window.NbaAPI : null;
+    const c = api && api.current && api.current();
+    if (!c || !c.live || c.h !== x.a || c.a !== x.b || !c.dt || Math.abs(new Date(c.dt) - new Date(x.dt)) > 3600e3) return null;
+    const L = c.live, y = Object.assign({}, x, { _live: L });
+    if (x.sport === "Foot") { const st = mStats(L.m); Object.assign(y, { pa: st.pa, pd: st.pd, pb: st.pb, _m: st }); }
+    else Object.assign(y, { pa: c.p, pb: 1 - c.p, mg: L.mg, _by: L.by });
+    return y;
+  }
 
   // ---- données
   // Autres championnats de basket (window.BASKET : WNBA, EuroLeague…) : même calcul que la NBA, sans les absents
@@ -483,6 +496,20 @@
     load();
     const x = findKey(k), box = $("mBody");
     if (!x) { box.innerHTML = `<div class="dcard"><p class="empty">Ce match n'est plus au programme.</p><a class="more-link" href="#jour">Voir les matchs</a></div>`; return; }
+    box.innerHTML = `${cardHtml(x)}
+      <div class="dsec dmore">Analyse détaillée</div>
+      <div class="mfull" id="mFull"></div>
+      <button type="button" class="dbtn" id="mOpen">Comparer avec d'autres ${x.sport === "Tennis" ? "joueurs" : "équipes"} et voir le classement <span aria-hidden="true">→</span></button>`;
+    if (x.open) { embed(x); $("mOpen").onclick = () => { restore(); x.open(); }; liveCard(); }
+    else { $("mOpen").remove(); const dm = box.querySelector(".dmore"); if (dm) dm.remove(); }
+  }
+  function liveCard() {                               // fiche ouverte + match en direct : on remplace la carte du haut
+    if (!embKey || $("view-match").hidden) return;
+    const x0 = findKey(embKey), x = x0 && liveOf(x0), el = $("mBody").querySelector(".dcard");
+    if (x && el) el.outerHTML = cardHtml(x);
+  }
+  addEventListener("pl-live", () => setTimeout(liveCard, 0));
+  function cardHtml(x) {
     const cr = x.sport !== "Tennis", rows = (l, v) => `<div class="prow"><span>${esc(l)}</span><b>${esc(v)}</b></div>`;
     const favI = x.pd != null && x.pd > Math.max(x.pa, x.pb) ? 1 : (x.pa >= x.pb ? 0 : (x.pd == null ? 1 : 2));
     const cells = x.pd == null ? [[short(x, x.a), x.pa], [short(x, x.b), x.pb]] : [[x.a, x.pa], ["Match nul", x.pd], [x.b, x.pb]];
@@ -508,17 +535,13 @@
         <div class="dgrp">Par équipe</div>${rows(`${bn(x, x.a)} : victoire par plus de 5 pts`, pct(a5))}${rows(`${bn(x, x.a)} : victoire par plus de 10 pts`, pct(a10))}${rows(`${bn(x, x.b)} : victoire par plus de 5 pts`, pct(b5))}${rows(`${bn(x, x.b)} : victoire par plus de 10 pts`, pct(b10))}`;
     }
     const fl = x.sport === "Foot" || x.sport === "Hockey" ? `<span class="fl">${FLAG[x.country] || ""}</span>` : x.sport === "NBA" ? `<span class="fl">${x.comp === "EuroLeague" ? FLAG.Europe : FLAG["États-Unis"]}</span>` : "";
-    box.innerHTML = `<div class="dcard">
-      <div class="dhead"><span class="lg">${fl}${esc(compLabel(x))}</span><span class="dstar"><span class="when">${whenTxt(x)}</span>${Fav.star(x.sport, x.dt, x.a, x.b, x.comp)}</span></div>
+    const LV = x._live, when = LV ? `<b class="lvw">${LV.post ? "Terminé" : "En direct · " + esc(LV.lab)} · ${LV.hs}–${LV.as}</b>` : whenTxt(x);
+    return `<div class="dcard">
+      <div class="dhead"><span class="lg">${fl}${esc(compLabel(x))}</span><span class="dstar"><span class="when">${when}</span>${Fav.star(x.sport, x.dt, x.a, x.b, x.comp)}</span></div>
       <div class="dteams">${cr ? crest(x.a, "lg") : "<span></span>"}<span class="mt"><span>${esc(short(x, x.a))}</span><i style="font-style:normal">—</i><span>${esc(short(x, x.b))}</span></span>${cr ? crest(x.b, "lg") : "<span></span>"}</div>
       <div class="dsec">Résultat du match${x.sport === "Hockey" ? " après 60 min" : ""}</div>
       ${rbar(x, cells)}${body}
-      <div class="dgrp">Cotes justes</div>${cells.map(([n, p]) => rows(n, (1 / Math.max(p, 1e-4)).toFixed(2).replace(".", ","))).join("")}</div>
-      <div class="dsec dmore">Analyse détaillée</div>
-      <div class="mfull" id="mFull"></div>
-      <button type="button" class="dbtn" id="mOpen">Comparer avec d'autres ${x.sport === "Tennis" ? "joueurs" : "équipes"} et voir le classement <span aria-hidden="true">→</span></button>`;
-    if (x.open) { embed(x); $("mOpen").onclick = () => { restore(); x.open(); }; }
-    else { $("mOpen").remove(); const dm = box.querySelector(".dmore"); if (dm) dm.remove(); }
+      <div class="dgrp">Cotes justes</div>${cells.map(([n, p]) => rows(n, p >= .001 ? (1 / p).toFixed(2).replace(".", ",") : "–")).join("")}</div>`;
   }
 
   // ---- favoris

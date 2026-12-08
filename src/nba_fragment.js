@@ -173,11 +173,12 @@
     ];
     const med = k => { const v = sims.map(r => r[k]).sort((x, y) => x - y); return Math.round(v[v.length >> 1]) - 0.5; };
     const keepTa = cur && cur.a === a && cur.b === b && L ? [cur.ta, cur.tb] : null;   // en direct : on garde les lignes d'avant-match
-    cur = { a, b, ea, eb, sims, lines, half: Math.round(exp / 2) + 0.5, ta: keepTa ? keepTa[0] : med("ta"), tb: keepTa ? keepTa[1] : med("tb") };
+    cur = { a, b, ea, eb, sims, lines, half: Math.round(exp / 2) + 0.5, ta: keepTa ? keepTa[0] : med("ta"), tb: keepTa ? keepTa[1] : med("tb"), live: L };
     drawNev();
     if (plKey !== a.name + "|" + b.name) { PSEL.clear(); plTeam = 0; plKey = a.name + "|" + b.name; }   // autre match : on repart de zéro
     drawPl();
     s = 4242; drawBoard(simGame(ea, eb, true), 99);
+    if (L) dispatchEvent(new CustomEvent("pl-live"));   // la fiche du match (accueil) se met à jour aussi
   }
   function drawBoard(m, upto) {
     const { a, b } = cur, n = m.qs.length;
@@ -419,6 +420,9 @@
         if (btn) btn.click(); else { g("nbA").value = t.name; if (g("nbB").value === t.name) g("nbB").value = N.teams.find(x => x.name !== t.name).name; render(); } } }));
     },
     current: () => cur && { sport: "nba", h: cur.a.name, a: cur.b.name, ea: cur.ea, eb: cur.eb, p: cur.sims.filter(r => r.ta > r.tb).length / cur.sims.length,
+      live: cur.live ? { hs: cur.live.hs, as: cur.live.as, lab: cur.live.lab, post: cur.live.post,
+        by: k => [cur.sims.filter(r => r.ta - r.tb > k).length / cur.sims.length, cur.sims.filter(r => r.tb - r.ta > k).length / cur.sims.length],
+        mg: cur.sims.reduce((x, r) => x + r.ta - r.tb, 0) / cur.sims.length } : null,
       dt: curGame && curGame.home === cur.a.name && curGame.away === cur.b.name ? curGame.dt : null },
     list() {
       return N.games.filter(x => T[x.home] && T[x.away]).map(x => {
