@@ -53,6 +53,8 @@
     }
     return null;
   }
+  // pour la page foot (foot_fragment.js), qui recalcule tous ses % à partir du score réel
+  window.LiveFoot = { slug: k => SLUG[k] || null, find: (k, dt, a, b) => SLUG[k] ? find("soccer/" + SLUG[k], dt, a, b) : Promise.resolve(null) };
   // état du match, du point de vue « a » = domicile
   async function status(sport, key, dt, a, b) {
     const path = sport === "NBA" ? "basketball/nba" : SLUG[key] ? "soccer/" + SLUG[key] : null;
@@ -114,11 +116,9 @@
         const C = getCur(); if (!C || !C.dt) { box.hidden = true; return; }
         const s = await status(sport, C.k, C.dt, C.h, C.a);
         if (!s) { box.hidden = true; return; }
-        const P = sport === "NBA" ? nbaNow(C.p, s) : footNow(C.lh, C.la, s);
         box.className = "live" + (s.post ? " post" : "");
         box.innerHTML = `<span class="ld"></span><b class="st">${s.post ? "Terminé" : "En direct · " + s.lab}</b><b class="sc">${C.h} ${s.hs} – ${s.as} ${C.a}</b>` +
-          (s.post ? "" : sport === "NBA" ? `<span class="now">Tous les % de la page suivent le score.</span>`      // NBA : la page entière est recalculée (nba_fragment.js)
-            : `<span class="now">Chances maintenant : <b>${C.h} ${pc(P[0])}</b> · Nul <b>${pc(P[1])}</b> · <b>${C.a} ${pc(P[2])}</b></span>`);
+          (s.post ? "" : `<span class="now">Tous les % de la page suivent le score.</span>`);      // foot et NBA : la page entière est recalculée
         box.hidden = false;
       } finally { busy = false; }
     };
