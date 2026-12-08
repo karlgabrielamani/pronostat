@@ -102,9 +102,10 @@
       ["A", `${h.name} n'encaisse aucun but`, sum(m, (i, j) => j === 0)],
       ["B", `${a.name} n'encaisse aucun but`, sum(m, (i, j) => i === 0)],
     ];
-    cur = { h, a, m, lam, mu };
+    cur = { h, a, m, lam, mu, live: S };
     seed = 777; drawTl(simMatch(), 99);
     drawFev();
+    if (S) dispatchEvent(new CustomEvent("pl-live"));   // la fiche du match (accueil) se met à jour aussi
   }
 
   // ---------- un match simulé : buts avec leur minute ----------
@@ -334,6 +335,7 @@
       return out;
     },
     current: () => cur && { sport: "foot", h: cur.h.name, a: cur.a.name, lh: cur.lam, la: cur.mu, comp: L.name, k: curKey,
+      live: cur.live ? { m: cur.m, hs: cur.live.hs, as: cur.live.as, lab: cur.live.lab, post: cur.live.post } : null,
       dt: curGame && curGame.home === cur.h.name && curGame.away === cur.a.name ? curGame.dt + "Z" : null },
     list() {
       const out = [];
