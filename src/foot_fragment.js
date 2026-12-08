@@ -68,11 +68,17 @@
     const h = T[g("ftA").value], a = T[g("ftB").value];
     if (h === a) { g("ftErr").hidden = false; g("ftErr").textContent = "Choisissez deux équipes différentes."; g("ftResult").style.opacity = .35; return; }
     g("ftErr").hidden = true; g("ftResult").style.opacity = 1;
-    const { m, lam, mu } = matrix(h, a);
+    let { m, lam, mu } = matrix(h, a);
+    const S = liveFor(h, a);
+    if (S) {                                          // en direct : grille des scores finaux à partir du score réel
+      m = Array.from({ length: MAXG + 1 }, () => Array(MAXG + 1).fill(0));
+      for (const c of liveJoint(h, a, lam, mu, S).cells) m[Math.min(MAXG, c[0])][Math.min(MAXG, c[1])] += c[4];
+    }
     const pH = sum(m, (i, j) => i > j), pD = sum(m, (i, j) => i === j), pA = sum(m, (i, j) => i < j);
     g("ftNA").textContent = h.name; g("ftNB").textContent = a.name;
     g("ftPH").textContent = f(pH * 100) + " %"; g("ftPD").textContent = f(pD * 100) + " %"; g("ftPA").textContent = f(pA * 100) + " %";
-    g("ftOH").textContent = "Cote juste " + f(1 / pH, 2); g("ftOD").textContent = "Cote juste " + f(1 / pD, 2); g("ftOA").textContent = "Cote juste " + f(1 / pA, 2);
+    const cj = p => p >= .001 ? "Cote juste " + f(1 / p, 2) : "–";
+    g("ftOH").textContent = cj(pH); g("ftOD").textContent = cj(pD); g("ftOA").textContent = cj(pA);
     g("ftBarH").style.width = `calc(${pH * 100}% - 2px)`; g("ftBarD").style.width = `calc(${pD * 100}% - 2px)`; g("ftBarA").style.width = `calc(${pA * 100}% - 2px)`;
     const best = Math.max(pH, pA), fav = pH >= pA ? h : a;
     g("ftVerdict").innerHTML = best < .42 ? `<b>Match très ouvert</b>`
@@ -179,7 +185,38 @@
     }
     return J;
   }
-  const avail = k => FEV[k][1] && (FEV[k][1] === "g" || (cur.J && cur.J[FEV[k][1]] !== undefined));
+  // ---------- en direct : la suite du match est calculée à partir du score réel (ESPN) ----------
+  // buts restants de chaque mi-temps (Poisson, au prorata du temps restant), corners et cartons déjà vus + ceux à venir
+  let live = null;   // { key, id, hs, as, per, el, ht:[h,a]|null, c:[h,a]|null, k:[h,a]|null, red, post, lab, boxAt }
+  const liveFor = (h, a) => live && curGame && curGame.home === h.name && curGame.away === a.name && live.key === h.name + "|" + a.name + "|" + curGame.dt ? live : null;
+  function liveJoint(h, a, lam, mu, S) {
+    const x = L.x || { f1: .45 }, G = 8, l1 = lam * x.f1, m1 = mu * x.f1, l2 = lam - l1, m2 = mu - m1;
+    const reg = S.post || S.per > 2;                  // temps réglementaire fini
+    const el = Math.min(90, S.el);
+    const r1 = reg || S.per >= 2 ? 0 : Math.max(0, 45 - el) / 45;               // part de la 1re mi-temps encore à jouer
+    const r2 = reg ? 0 : S.per >= 2 ? Math.max(0, 90 - Math.max(45, el)) / 45 : 1;
+    const [h0, a0] = S.rg || [S.hs, S.as];             // score du temps réglementaire (sans la prolongation)
+    const ht = S.per >= 2 || reg ? S.ht : null;        // score à la pause s'il est déjà connu
+    const P = (l, r) => { const v = []; for (let k = 0; k <= G; k++) v.push(r > 0 ? pmf(k, l * r) : k === 0 ? 1 : 0); return v; };
+    const A1 = P(l1, r1), B1 = P(m1, r1), A2 = P(l2, r2), B2 = P(m2, r2);
+    const cells = [];
+    for (let a1 = 0; a1 <= G; a1++) for (let b1 = 0; b1 <= G; b1++) for (let a2 = 0; a2 <= G; a2++) for (let b2 = 0; b2 <= G; b2++) {
+      const w = A1[a1] * B1[b1] * A2[a2] * B2[b2]; if (w < 1e-9) continue;
+      const hh = ht ? ht[0] : h0 + a1, ha = ht ? ht[1] : a0 + b1;
+      cells.push([h0 + a1 + a2, a0 + b1 + b2, hh, ha, w]);
+    }
+    let tot = 0; cells.forEach(c => tot += c[4]); cells.forEach(c => c[4] /= tot);
+    const J = { cells, noHt: !ht && S.per >= 2 };
+    const rr = reg ? 0 : Math.max(0, 90 - el) / 90;    // part du match encore à jouer (corners, cartons)
+    const shift = (n, l) => { const v = []; for (let k = 0; k <= 30; k++) v.push(k < n ? 0 : rr > 0 ? pmf(k - n, l * rr) : k === n ? 1 : 0); return v; };
+    if (L.x && h.c && a.c && S.c) {
+      J.c = [shift(S.c[0], L.x.ch * h.c[0] * a.c[1]), shift(S.c[1], L.x.ca * a.c[0] * h.c[1])];
+      J.k = [shift(S.k[0], L.x.kh * h.k[0] * a.k[1]), shift(S.k[1], L.x.ka * a.k[0] * h.k[1])];
+      J.r = S.red ? 1 : 1 - Math.pow(1 - L.x.red, rr);
+    }
+    return J;
+  }
+  const avail = k => FEV[k][1] && (FEV[k][1] === "g" || (cur.J && cur.J[FEV[k][1]] !== undefined)) && !(cur.J && cur.J.noHt && FEV[k][3] && /^h[12]$/.test(FEV[k][3][0]));
   function fJoint(idx) {
     const J = cur.J, by = { g: [], c: [], k: [], r: [] };
     idx.forEach(k => by[FEV[k][1]].push(FEV[k][2]));
@@ -192,12 +229,13 @@
   const fLab = (lab, h, a) => lab.replace(/^H /, h.name + " ").replace(/^A /, a.name + " ");
   // de quoi régler le combiné après le match (seulement pour un match du calendrier, dans le bon sens domicile / extérieur)
   const fMeta = idx => { const C = FootAPI.current(); return C && C.dt ? { dt: C.dt, lg: C.k, h: C.h, a: C.a, rules: idx.map(k => FEV[k][3] || null) } : null; };
-  const fSel = () => [...document.querySelectorAll("#ftEv input:checked")].map(x => +x.dataset.i);
+  const fSel = () => [...g("ftEv").querySelectorAll("input:checked")].map(x => +x.dataset.i);
   function drawFev() {
-    cur.J = buildJoint(cur.h, cur.a, cur.lam, cur.mu);
+    const S = liveFor(cur.h, cur.a), was = new Set(fSel());
+    cur.J = S ? liveJoint(cur.h, cur.a, cur.lam, cur.mu, S) : buildJoint(cur.h, cur.a, cur.lam, cur.mu);
     const secOk = k => { for (let j = k + 1; j < FEV.length && FEV[j][1]; j++) if (avail(j)) return true; return false; };
     g("ftEv").innerHTML = FEV.map((e, k) => !e[1] ? (secOk(k) ? `<p class="evh">${e[0]}</p>` : "")
-      : !avail(k) ? "" : `<label for="fe${k}"><input type="checkbox" id="fe${k}" data-i="${k}"><span>${fLab(e[0], cur.h, cur.a)}</span><span class="q num">${f(fJoint([k]) * 100)} %</span></label>`).join("");
+      : !avail(k) ? "" : `<label for="fe${k}"><input type="checkbox" id="fe${k}" data-i="${k}"${was.has(k) ? " checked" : ""}><span>${fLab(e[0], cur.h, cur.a)}</span><span class="q num">${f(fJoint([k]) * 100)} %</span></label>`).join("");
     const labs = FEV.map(e => fLab(e[0], cur.h, cur.a));
     const ok = FEV.map((e, k) => avail(k) ? k : -1).filter(k => k >= 0);
     const sug = suggestCombos(ok.length, idx => fJoint(idx.map(t => ok[t]))).map(o => ({ ...o, i: ok[o.i], j: ok[o.j] }));
@@ -235,6 +273,51 @@
     }
     return [pH / tot, pD / tot, pA / tot];
   }
+  // ---------- en direct : score et minute toutes les 30 s, buts par mi-temps / corners / cartons toutes les minutes ----------
+  let liveBusy = false;
+  async function liveTick() {
+    if (liveBusy || !window.LiveFoot || !cur || !curGame || curGame.home !== cur.h.name || curGame.away !== cur.a.name) return;
+    const t0 = new Date(curGame.dt + "Z").getTime(), nw = Date.now(), slug = LiveFoot.slug(curKey);
+    if (!slug || nw < t0 - 15 * 60e3 || nw > t0 + 3.5 * 3600e3 || g("ftResult").offsetParent === null) return;
+    const key = cur.h.name + "|" + cur.a.name + "|" + curGame.dt, old = live && live.key === key ? live : null;
+    if (old && old.post && old.boxAt) return;                      // match fini : plus rien ne bouge
+    liveBusy = true;
+    try {
+      const M = await LiveFoot.find(curKey, curGame.dt + "Z", cur.h.name, cur.a.name); if (!M) return;
+      const st = M.e.status || M.c.status || {}, ty = st.type || {};
+      if (ty.state === "pre" || /POSTPONED|CANCEL|ABANDON|SUSPEND|DELAY/.test(ty.name || "")) { if (old) { live = null; render(); } return; }
+      const hs = +M.H.score || 0, as = +M.A.score || 0, post = ty.state === "post", per = st.period || 1;
+      const el = ty.name === "STATUS_HALFTIME" ? 45 : (st.clock || 0) / 60;
+      let { ht, c, k, red, rg, boxAt } = old || { ht: null, c: null, k: null, red: false, rg: null, boxAt: 0 };
+      if (!boxAt || nw - boxAt > 55e3 || post || (old && (old.hs !== hs || old.as !== as || old.per !== per))) {
+        const js = await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${slug}/summary?event=${M.e.id}`).then(r => r.ok ? r.json() : null).catch(() => null);
+        if (js) {
+          boxAt = nw;
+          const st2 = n => { const T2 = ((js.boxscore && js.boxscore.teams) || []).find(t => t.team && t.team.id === M[n].team.id);
+            const v = nm => { const x = T2 && T2.statistics.find(y => y.name === nm); return x ? +x.displayValue || 0 : null; };
+            return T2 ? { c: v("wonCorners"), k: (v("yellowCards") || 0) + (v("redCards") || 0), r: v("redCards") || 0 } : null; };
+          const sh = st2("H"), sa = st2("A");
+          if (sh && sa && sh.c !== null && sa.c !== null) { c = [sh.c, sa.c]; k = [sh.k, sa.k]; red = sh.r + sa.r > 0; }
+          // buts par période ; un but contre son camp peut être rangé du côté du buteur : on vérifie avec le score
+          const goals = (js.keyEvents || []).filter(e => e.scoringPlay && !e.shootout && e.team);
+          const count = (flip, maxPer) => { const r = [0, 0]; for (const e of goals) { if ((e.period || {}).number > maxPer) continue;
+            let home = e.team.id === M.H.team.id; if (flip && e.ownGoal) home = !home; r[home ? 0 : 1]++; } return r; };
+          let fl = null;
+          for (const f0 of [false, true]) { const t = count(f0, 9); if (t[0] === hs && t[1] === as) { fl = f0; break; } }
+          ht = fl === null ? null : count(fl, 1); rg = fl === null ? null : count(fl, 2);
+        }
+      }
+      if (per <= 2) rg = null;
+      const lab = post ? "Terminé" : ty.name === "STATUS_HALFTIME" ? "Mi-temps" : (st.displayClock || Math.round(el) + "'");
+      const changed = !old || old.hs !== hs || old.as !== as || old.per !== per || Math.abs(old.el - el) >= 1 || old.post !== post || old.boxAt !== boxAt;
+      live = { key, id: M.e.id, hs, as, per, el, ht, c, k, red, rg, post, lab, boxAt };
+      if (changed) render();
+    } finally { liveBusy = false; }
+  }
+  setInterval(liveTick, 30e3);
+  addEventListener("hashchange", () => setTimeout(liveTick, 300));
+  g("ftGames").addEventListener("click", () => setTimeout(liveTick, 50));
+
   window.FootAPI = {
     updated: F.updated,
     leagues: () => F.order.map(k => ({ k, name: F.leagues[k].name, country: F.leagues[k].country, cup: !!F.leagues[k].cup, teams: F.leagues[k].teams })),
