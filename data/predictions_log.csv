@@ -1364,7 +1364,7 @@ NBA|2026-12-06|Portland Trail Blazers|Memphis Grizzlies,NBA,NBA,2026-12-06T03:00
 Foot|N1|2026-12-06|Heerenveen|Cambuur,Foot,Eredivisie,2026-12-06T11:15:00+00:00,Heerenveen,Cambuur,0.5419,0.1991,0.259,2026-12-05T06:29:04.789121+00:00,A,2-1
 Foot|N1|2026-12-06|Ajax|Utrecht,Foot,Eredivisie,2026-12-06T13:30:00+00:00,Ajax,Utrecht,0.6358,0.1999,0.1643,2026-12-05T06:29:04.789121+00:00,A,4-0
 Foot|N1|2026-12-06|Go Ahead Eagles|Twente,Foot,Eredivisie,2026-12-06T13:30:00+00:00,Go Ahead Eagles,Twente,0.2275,0.2345,0.538,2026-12-05T06:29:04.789121+00:00,A,3-2
-Foot|N1|2026-12-06|Den Haag|Excelsior,Foot,Eredivisie,2026-12-06T15:45:00+00:00,Den Haag,Excelsior,0.3816,0.2478,0.3707,2026-12-05T06:29:04.789121+00:00,,
+Foot|N1|2026-12-06|Den Haag|Excelsior,Foot,Eredivisie,2026-12-06T15:45:00+00:00,Den Haag,Excelsior,0.3816,0.2478,0.3707,2026-12-05T06:29:04.789121+00:00,X,
 Foot|E0|2026-12-06|Everton|Fulham,Foot,Premier League,2026-12-06T14:00:00+00:00,Everton,Fulham,0.4049,0.3185,0.2766,2026-12-05T06:29:04.789121+00:00,N,2-2
 Foot|E0|2026-12-06|Newcastle|Sunderland,Foot,Premier League,2026-12-06T14:00:00+00:00,Newcastle,Sunderland,0.5277,0.2697,0.2027,2026-12-05T06:29:04.789121+00:00,B,0-1
 Foot|E0|2026-12-06|Tottenham|Arsenal,Foot,Premier League,2026-12-06T16:30:00+00:00,Tottenham,Arsenal,0.1495,0.2633,0.5872,2026-12-05T06:29:04.789121+00:00,N,1-1
@@ -1496,15 +1496,15 @@ Foot|UCL|2026-12-09|VfB Stuttgart|Lille,Foot,Ligue des Champions,2026-12-09T20:0
 Foot|UCL|2026-12-09|Liverpool|FC Porto,Foot,Ligue des Champions,2026-12-09T20:00:00+00:00,Liverpool,FC Porto,0.5503,0.24,0.2097,2026-12-08T11:42:18.623633+00:00,B,1-2
 Foot|FRI|2026-12-09|Pérou|Panama,Foot,Matchs amicaux,2026-12-09T23:00:00+00:00,Pérou,Panama,0.4447,0.2936,0.2617,2026-12-08T11:42:18.623633+00:00,,
 Foot|E2|2026-12-10|Leicester|Sheffield Weds,Foot,League One,2026-12-10T20:00:00+00:00,Leicester,Sheffield Weds,0.3758,0.2614,0.3629,2026-12-09T19:23:02.906149+00:00,,
-Foot|UEL|2026-12-10|Anderlecht|TSG Hoffenheim,Foot,Europa League,2026-12-10T17:45:00+00:00,Anderlecht,TSG Hoffenheim,0.3669,0.241,0.3921,2026-12-09T19:23:02.906149+00:00,,
-Foot|UEL|2026-12-10|Omonia Nicosia|Celtic,Foot,Europa League,2026-12-10T17:45:00+00:00,Omonia Nicosia,Celtic,0.3855,0.2434,0.3712,2026-12-09T19:23:02.906149+00:00,,
-Foot|UEL|2026-12-10|Stade Rennais|Dinamo Zagreb,Foot,Europa League,2026-12-10T17:45:00+00:00,Stade Rennais,Dinamo Zagreb,0.6621,0.1712,0.1667,2026-12-09T19:23:02.906149+00:00,,
-Foot|UEL|2026-12-10|Marseille|Celta Vigo,Foot,Europa League,2026-12-10T17:45:00+00:00,Marseille,Celta Vigo,0.476,0.245,0.279,2026-12-09T19:23:02.906149+00:00,,
-Foot|UEL|2026-12-10|NK Celje|Olympiacos,Foot,Europa League,2026-12-10T17:45:00+00:00,NK Celje,Olympiacos,0.1961,0.2553,0.5486,2026-12-09T19:23:02.906149+00:00,,
-Foot|UEL|2026-12-10|Hapoel Be'er|Juventus,Foot,Europa League,2026-12-10T17:45:00+00:00,Hapoel Be'er,Juventus,0.0355,0.1357,0.8288,2026-12-09T19:23:02.906149+00:00,,
-Foot|UEL|2026-12-10|AZ Alkmaar|SK Sturm Graz,Foot,Europa League,2026-12-10T17:45:00+00:00,AZ Alkmaar,SK Sturm Graz,0.613,0.2368,0.1501,2026-12-09T19:23:02.906149+00:00,,
-Foot|UEL|2026-12-10|Ararat-Armenia|NEC Nijmegen,Foot,Europa League,2026-12-10T17:45:00+00:00,Ararat-Armenia,NEC Nijmegen,0.037,0.0709,0.8921,2026-12-09T19:23:02.906149+00:00,,
-Foot|UEL|2026-12-10|Jagiellonia Bialystok|Crystal Palace,Foot,Europa League,2026-12-10T17:45:00+00:00,Jagiellonia Bialystok,Crystal Palace,0.137,0.2059,0.6571,2026-12-09T19:23:02.906149+00:00,,
+Foot|UEL|2026-12-10|Anderlecht|TSG Hoffenheim,Foot,Europa League,2026-12-10T17:45:00+00:00,Anderlecht,TSG Hoffenheim,0.3669,0.241,0.3921,2026-12-09T19:23:02.906149+00:00,B,1-4
+Foot|UEL|2026-12-10|Omonia Nicosia|Celtic,Foot,Europa League,2026-12-10T17:45:00+00:00,Omonia Nicosia,Celtic,0.3855,0.2434,0.3712,2026-12-09T19:23:02.906149+00:00,B,2-3
+Foot|UEL|2026-12-10|Stade Rennais|Dinamo Zagreb,Foot,Europa League,2026-12-10T17:45:00+00:00,Stade Rennais,Dinamo Zagreb,0.6621,0.1712,0.1667,2026-12-09T19:23:02.906149+00:00,A,2-1
+Foot|UEL|2026-12-10|Marseille|Celta Vigo,Foot,Europa League,2026-12-10T17:45:00+00:00,Marseille,Celta Vigo,0.476,0.245,0.279,2026-12-09T19:23:02.906149+00:00,N,1-1
+Foot|UEL|2026-12-10|NK Celje|Olympiacos,Foot,Europa League,2026-12-10T17:45:00+00:00,NK Celje,Olympiacos,0.1961,0.2553,0.5486,2026-12-09T19:23:02.906149+00:00,N,1-1
+Foot|UEL|2026-12-10|Hapoel Be'er|Juventus,Foot,Europa League,2026-12-10T17:45:00+00:00,Hapoel Be'er,Juventus,0.0355,0.1357,0.8288,2026-12-09T19:23:02.906149+00:00,B,1-5
+Foot|UEL|2026-12-10|AZ Alkmaar|SK Sturm Graz,Foot,Europa League,2026-12-10T17:45:00+00:00,AZ Alkmaar,SK Sturm Graz,0.613,0.2368,0.1501,2026-12-09T19:23:02.906149+00:00,A,1-0
+Foot|UEL|2026-12-10|Ararat-Armenia|NEC Nijmegen,Foot,Europa League,2026-12-10T17:45:00+00:00,Ararat-Armenia,NEC Nijmegen,0.037,0.0709,0.8921,2026-12-09T19:23:02.906149+00:00,B,2-3
+Foot|UEL|2026-12-10|Jagiellonia Bialystok|Crystal Palace,Foot,Europa League,2026-12-10T17:45:00+00:00,Jagiellonia Bialystok,Crystal Palace,0.137,0.2059,0.6571,2026-12-09T19:23:02.906149+00:00,N,2-2
 Foot|UEL|2026-12-10|Lyon|Union St.-Gilloise,Foot,Europa League,2026-12-10T20:00:00+00:00,Lyon,Union St.-Gilloise,0.3161,0.2814,0.4025,2026-12-09T19:23:02.906149+00:00,,
 Foot|UEL|2026-12-10|AC Milan|Sunderland,Foot,Europa League,2026-12-10T20:00:00+00:00,AC Milan,Sunderland,0.4797,0.2847,0.2356,2026-12-09T19:23:02.906149+00:00,,
 Foot|UEL|2026-12-10|AFC Bournemouth|Viktoria Plzen,Foot,Europa League,2026-12-10T20:00:00+00:00,AFC Bournemouth,Viktoria Plzen,0.623,0.2223,0.1547,2026-12-09T19:23:02.906149+00:00,,
@@ -1514,16 +1514,16 @@ Foot|UEL|2026-12-10|Lech Poznan|Ferencvaros,Foot,Europa League,2026-12-10T20:00:
 Foot|UEL|2026-12-10|Levski Sofia|Lillestrom,Foot,Europa League,2026-12-10T20:00:00+00:00,Levski Sofia,Lillestrom,0.6333,0.3165,0.0503,2026-12-09T19:23:02.906149+00:00,,
 Foot|UEL|2026-12-10|Real Sociedad|Torreense,Foot,Europa League,2026-12-10T20:00:00+00:00,Real Sociedad,Torreense,0.8838,0.0712,0.0449,2026-12-09T19:23:02.906149+00:00,,
 Foot|UEL|2026-12-10|RB Salzburg|Sparta Prague,Foot,Europa League,2026-12-10T20:00:00+00:00,RB Salzburg,Sparta Prague,0.4169,0.2439,0.3392,2026-12-09T19:23:02.906149+00:00,,
-Foot|UECL|2026-12-10|Kairat Almaty|Universitatea Craiova,Foot,Conference League,2026-12-10T15:30:00+00:00,Kairat Almaty,Universitatea Craiova,0.8343,0.1481,0.0176,2026-12-09T19:23:02.906149+00:00,,
-Foot|UECL|2026-12-10|F.C. København|FC Lugano,Foot,Conference League,2026-12-10T17:45:00+00:00,F.C. København,FC Lugano,0.4392,0.1767,0.3841,2026-12-09T19:23:02.906149+00:00,,
-Foot|UECL|2026-12-10|Getafe|Inter D'Escaldes,Foot,Conference League,2026-12-10T17:45:00+00:00,Getafe,Inter D'Escaldes,0.5093,0.277,0.2137,2026-12-09T19:23:02.906149+00:00,,
-Foot|UECL|2026-12-10|Iberia 1999|Red Star Belgrade,Foot,Conference League,2026-12-10T17:45:00+00:00,Iberia 1999,Red Star Belgrade,0.3691,0.2968,0.3341,2026-12-09T19:23:02.906149+00:00,,
-Foot|UECL|2026-12-10|KuPS Kuopio|CSKA Sofia,Foot,Conference League,2026-12-10T17:45:00+00:00,KuPS Kuopio,CSKA Sofia,0.1573,0.2345,0.6082,2026-12-09T19:23:02.906149+00:00,,
-Foot|UECL|2026-12-10|Lincoln Red Imps|FC Midtjylland,Foot,Conference League,2026-12-10T17:45:00+00:00,Lincoln Red Imps,FC Midtjylland,0.0961,0.1173,0.7866,2026-12-09T19:23:02.906149+00:00,,
-Foot|UECL|2026-12-10|Riga FC|Atalanta,Foot,Conference League,2026-12-10T17:45:00+00:00,Riga FC,Atalanta,0.1067,0.193,0.7003,2026-12-09T19:23:02.906149+00:00,,
-Foot|UECL|2026-12-10|SC Freiburg|Panathinaikos,Foot,Conference League,2026-12-10T17:45:00+00:00,SC Freiburg,Panathinaikos,0.5168,0.2418,0.2415,2026-12-09T19:23:02.906149+00:00,,
-Foot|UECL|2026-12-10|SK Brann|Braga,Foot,Conference League,2026-12-10T17:45:00+00:00,SK Brann,Braga,0.2677,0.248,0.4843,2026-12-09T19:23:02.906149+00:00,,
-Foot|UECL|2026-12-10|Trabzonspor|Jablonec,Foot,Conference League,2026-12-10T17:45:00+00:00,Trabzonspor,Jablonec,0.3888,0.3228,0.2884,2026-12-09T19:23:02.906149+00:00,,
+Foot|UECL|2026-12-10|Kairat Almaty|Universitatea Craiova,Foot,Conference League,2026-12-10T15:30:00+00:00,Kairat Almaty,Universitatea Craiova,0.8343,0.1481,0.0176,2026-12-09T19:23:02.906149+00:00,B,0-3
+Foot|UECL|2026-12-10|F.C. København|FC Lugano,Foot,Conference League,2026-12-10T17:45:00+00:00,F.C. København,FC Lugano,0.4392,0.1767,0.3841,2026-12-09T19:23:02.906149+00:00,N,1-1
+Foot|UECL|2026-12-10|Getafe|Inter D'Escaldes,Foot,Conference League,2026-12-10T17:45:00+00:00,Getafe,Inter D'Escaldes,0.5093,0.277,0.2137,2026-12-09T19:23:02.906149+00:00,A,4-1
+Foot|UECL|2026-12-10|Iberia 1999|Red Star Belgrade,Foot,Conference League,2026-12-10T17:45:00+00:00,Iberia 1999,Red Star Belgrade,0.3691,0.2968,0.3341,2026-12-09T19:23:02.906149+00:00,B,0-1
+Foot|UECL|2026-12-10|KuPS Kuopio|CSKA Sofia,Foot,Conference League,2026-12-10T17:45:00+00:00,KuPS Kuopio,CSKA Sofia,0.1573,0.2345,0.6082,2026-12-09T19:23:02.906149+00:00,B,0-1
+Foot|UECL|2026-12-10|Lincoln Red Imps|FC Midtjylland,Foot,Conference League,2026-12-10T17:45:00+00:00,Lincoln Red Imps,FC Midtjylland,0.0961,0.1173,0.7866,2026-12-09T19:23:02.906149+00:00,B,0-4
+Foot|UECL|2026-12-10|Riga FC|Atalanta,Foot,Conference League,2026-12-10T17:45:00+00:00,Riga FC,Atalanta,0.1067,0.193,0.7003,2026-12-09T19:23:02.906149+00:00,B,1-6
+Foot|UECL|2026-12-10|SC Freiburg|Panathinaikos,Foot,Conference League,2026-12-10T17:45:00+00:00,SC Freiburg,Panathinaikos,0.5168,0.2418,0.2415,2026-12-09T19:23:02.906149+00:00,A,2-1
+Foot|UECL|2026-12-10|SK Brann|Braga,Foot,Conference League,2026-12-10T17:45:00+00:00,SK Brann,Braga,0.2677,0.248,0.4843,2026-12-09T19:23:02.906149+00:00,A,1-0
+Foot|UECL|2026-12-10|Trabzonspor|Jablonec,Foot,Conference League,2026-12-10T17:45:00+00:00,Trabzonspor,Jablonec,0.3888,0.3228,0.2884,2026-12-09T19:23:02.906149+00:00,A,2-0
 Foot|UECL|2026-12-10|AGF|FC Twente,Foot,Conference League,2026-12-10T20:00:00+00:00,AGF,FC Twente,0.4741,0.2786,0.2473,2026-12-09T19:23:02.906149+00:00,,
 Foot|UECL|2026-12-10|Mjällby AIF|Pafos,Foot,Conference League,2026-12-10T20:00:00+00:00,Mjällby AIF,Pafos,0.5114,0.3492,0.1394,2026-12-09T19:23:02.906149+00:00,,
 Foot|UECL|2026-12-10|Heart of Midlothian|Borac Banja Luka,Foot,Conference League,2026-12-10T20:00:00+00:00,Heart of Midlothian,Borac Banja Luka,0.5778,0.2095,0.2127,2026-12-09T19:23:02.906149+00:00,,
