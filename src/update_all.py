@@ -446,10 +446,17 @@ if __name__ == "__main__":
                               pd.concat(RESULTS["foot"], ignore_index=True), RESULTS["nba"], pd.concat(ths, ignore_index=True))
     except Exception as e:                       # l'historique ne bloque pas la mise à jour
         import traceback; print("  ATTENTION historique non mis à jour :", repr(e)); traceback.print_exc(limit=3)
+    cal = None
+    try:                                         # recalibrage des % d'événements, réappris chaque jour sur l'historique réglé
+        import calib
+        if os.path.exists(f"{ROOT}/data/events_log.csv"):
+            calib.fit(f"{ROOT}/data/events_log.csv", f"{OUT}/calib.json", pd.Timestamp.now(tz="UTC")); cal = f"{OUT}/calib.json"
+    except Exception as e:
+        import traceback; print("  ATTENTION recalibrage :", repr(e)); traceback.print_exc(limit=3)
     try:                                         # journal des événements (justesse des % d'événements)
         import evlog
         evlog.update(f"{ROOT}/data/events_log.csv", OUT, pd.Timestamp.now(tz="UTC"), f, n, [("ATP", tennis), ("WTA", wta)],
-                     pd.concat(RESULTS["foot"], ignore_index=True), RESULTS["nba"], pd.concat(ths, ignore_index=True))
+                     pd.concat(RESULTS["foot"], ignore_index=True), RESULTS["nba"], pd.concat(ths, ignore_index=True), calib_path=cal)
     except Exception as e:
         import traceback; print("  ATTENTION journal des événements :", repr(e)); traceback.print_exc(limit=3)
     try:                                         # évolution des % avant le match (une photo à chaque changement)
