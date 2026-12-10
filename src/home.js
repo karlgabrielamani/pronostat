@@ -45,6 +45,21 @@
   function hue(n) { let h = 0; for (const c of String(n)) h = (h * 31 + c.charCodeAt(0)) % 360; return h; }
   let LOGOS = window.LOGOS || {};
   if (!window.LOGOS && window.fetch) fetch("data/logos_idx.json").then(r => r.ok ? r.json() : {}).then(j => { LOGOS = j || {}; if (window.Home) Home.show(true); }).catch(() => {});
+  // Recalibrage des % d'événements (data/calib.json, appris chaque jour par src/calib.py) : le modèle brut est trop sûr de lui
+  // au-dessus de ~75 %. cal(sport, libellé du journal, p) renvoie le % corrigé, ou p si la courbe n'existe pas encore.
+  let CALIB = {};
+  if (window.fetch) fetch("data/calib.json").then(r => r.ok ? r.json() : {}).then(j => { CALIB = (j && j.curves) || {}; if (window.Home) Home.show(true); }).catch(() => {});
+  const cal = (sport, ev, p) => {
+    const c = CALIB[sport + "|" + (sport === "NBA" ? String(ev).replace(/\d+(?:\.\d+)?/g, "#") : ev)]; if (!c || p == null) return p;
+    const X = c.x, Y = c.y; if (p <= X[0]) return Y[0]; if (p >= X[X.length - 1]) return Y[Y.length - 1];
+    let k = 1; while (X[k] < p) k++; const t = X[k] === X[k - 1] ? 1 : (p - X[k - 1]) / (X[k] - X[k - 1]); return Y[k - 1] + t * (Y[k] - Y[k - 1]);
+  };
+  // % foot corrigés d'un match. En direct (x._live), les % viennent du score réel : la correction, apprise avant match, ne s'applique pas.
+  const footCal = (x, m) => {
+    const c = (ev, p) => x._live ? p : cal("Foot", ev, p);
+    return { o2: c("Plus de 1,5 but", m.o(2)), o3: c("Plus de 2,5 buts", m.o(3)), o4: 1 - c("Moins de 3,5 buts", 1 - m.o(4)),
+             btts: c("Les deux équipes marquent", m.btts), ha: c("Domicile marque", m.ha), aa: c("Extérieur marque", m.aa) };
+  };
   const hkLogo = n => { const l = (window.HKLOGOS || {})[n]; if (!l) return ""; const dark = document.documentElement.getAttribute("data-theme") === "dark"; return (dark && l[1]) || l[0]; };   // logos NHL (clair / sombre)
   const crest = (n, cls = "") => LOGOS[n] || hkLogo(n)
     ? `<span class="crest logo ${cls}" aria-hidden="true"><img src="${LOGOS[n] || hkLogo(n)}" alt="" loading="lazy" decoding="async"></span>`
@@ -276,7 +291,8 @@
   const setScore = (x, [s, p, w]) => `${short(x, w ? x.b : x.a)} ${w ? s.split("–").reverse().join("–") : s}`;
   function motdRows(x) {
     if (x.sport === "Foot") { const m = footM(x), s = m.sc[0];
-      return [["Les deux équipes marquent", pct(m.btts)], ["Plus de 2,5 buts", pct(m.o(3))], ["Score probable", `${s[0]}–${s[1]}`]]; }
+      const k = footCal(x, m);
+      return [["Les deux équipes marquent", pct(k.btts)], ["Plus de 2,5 buts", pct(k.o3)], ["Score probable", `${s[0]}–${s[1]}`]]; }
     if (x.sport === "Hockey") { const m = footM(x), s = m.sc[0], fa = x.pf >= .5;
       return [[`${fa ? x.a : x.b} gagne (prolongation comprise)`, pct(fa ? x.pf : 1 - x.pf)], ["Plus de 5,5 buts (60 min)", pct(m.o(6))], ["Score probable (60 min)", `${s[0]}–${s[1]}`]]; }
     if (x.sport === "Tennis") { const t = tennisS(x);
@@ -302,9 +318,9 @@
               { v: m.btts, l: "Les deux équipes marquent", kind: "hbtts" }, { v: fa ? m.ha : m.aa, l: `${fa ? x.a : x.b} marque au moins un but`, kind: "hscore" }]; }
     if (x.sport === "NBA") { const fa = x.pa >= x.pb, [a5, b5] = nbaBy(x, 5);
       return [{ v: Math.max(x.pa, x.pb), l: `${bn(x, fa ? x.a : x.b)} gagne`, kind: "bwin" }, { v: fa ? a5 : b5, l: `${bn(x, fa ? x.a : x.b)} gagne de plus de 5 pts`, kind: "b5" }]; }
-    const m = footM(x), fa = x.pa >= x.pb;
-    return [{ v: m.o(2), l: "Plus de 1,5 buts", kind: "o15" }, { v: m.o(3), l: "Plus de 2,5 buts", kind: "o25" }, { v: m.btts, l: "Les deux équipes marquent", kind: "btts" },
-            { v: fa ? m.ha : m.aa, l: `${fa ? x.a : x.b} marque au moins un but`, kind: "score" }, { v: Math.max(x.pa, x.pb), l: `${fa ? x.a : x.b} gagne`, kind: "win" }];
+    const m = footM(x), fa = x.pa >= x.pb, k = footCal(x, m);
+    return [{ v: k.o2, l: "Plus de 1,5 buts", kind: "o15" }, { v: k.o3, l: "Plus de 2,5 buts", kind: "o25" }, { v: k.btts, l: "Les deux équipes marquent", kind: "btts" },
+            { v: fa ? k.ha : k.aa, l: `${fa ? x.a : x.b} marque au moins un but`, kind: "score" }, { v: Math.max(x.pa, x.pb), l: `${fa ? x.a : x.b} gagne`, kind: "win" }];
   }
   function statsOfDay(items, skip, max = 5) {
     const up = items.filter(x => x !== skip && new Date(x.dt) > Date.now() - 2 * 3600e3);
@@ -515,9 +531,9 @@
     const cells = x.pd == null ? [[short(x, x.a), x.pa], [short(x, x.b), x.pb]] : [[x.a, x.pa], ["Match nul", x.pd], [x.b, x.pb]];
     let body = "";
     if (x.sport === "Foot") {
-      const m = footM(x);
-      body = `<div class="dgrp">Buts</div>${rows("Au moins 2 buts", pct(m.o(2)))}${rows("Au moins 3 buts", pct(m.o(3)))}${rows("Au moins 4 buts", pct(m.o(4)))}${rows("Les deux équipes marquent", pct(m.btts))}
-        <div class="dgrp">Par équipe</div>${rows(`${x.a} marque au moins un but`, pct(m.ha))}${rows(`${x.b} marque au moins un but`, pct(m.aa))}
+      const m = footM(x), k = footCal(x, m);
+      body = `<div class="dgrp">Buts</div>${rows("Au moins 2 buts", pct(k.o2))}${rows("Au moins 3 buts", pct(k.o3))}${rows("Au moins 4 buts", pct(k.o4))}${rows("Les deux équipes marquent", pct(k.btts))}
+        <div class="dgrp">Par équipe</div>${rows(`${x.a} marque au moins un but`, pct(k.ha))}${rows(`${x.b} marque au moins un but`, pct(k.aa))}
         <div class="dgrp">Scores possibles</div>${m.sc.slice(0, 3).map(s => rows(`${x.a} ${s[0]}–${s[1]} ${x.b}`, pct(s[2]))).join("")}`;
     } else if (x.sport === "Hockey") {
       const m = footM(x);

@@ -5,7 +5,7 @@ from datetime import timedelta
 import pandas as pd
 import history
 
-COLS = ["key", "sport", "dt", "ev", "p", "logged_at", "y"]
+COLS = ["key", "sport", "dt", "ev", "p", "logged_at", "y", "pc"]   # p = % brut du modèle, pc = % recalibré (calib.py)
 MOM, SHRINK = 0.4, 0.75
 pois = lambda k, l: math.exp(-l) * l ** k / math.factorial(k)
 sig = lambda z: 1 / (1 + math.exp(-z))
@@ -65,15 +65,18 @@ def tennis_events(p, need):
             "B gagne sans perdre de set": B[0], "Match qui va au bout": A[need - 1] + B[need - 1], "A gagne le 1er set": s}
 
 
-def update(log_path, out_dir, now, foot, nba, tennis, foot_res, nba_res, tennis_hist):
+def update(log_path, out_dir, now, foot, nba, tennis, foot_res, nba_res, tennis_hist, calib_path=None):
     now = pd.Timestamp(now)
+    if calib_path: import calib
     log = pd.read_csv(log_path) if os.path.exists(log_path) else pd.DataFrame(columns=COLS)
     have = set(zip(log.key, log.ev)); new = []; horizon = now + timedelta(hours=36)
     def add(key, sport, dt, evs):
         if not (now < dt <= horizon): return
         for ev, p in evs.items():
             if (key, ev) in have: continue
-            have.add((key, ev)); new.append(dict(key=key, sport=sport, dt=dt.isoformat(), ev=ev, p=round(p, 4), logged_at=now.isoformat(), y=None))
+            have.add((key, ev)); pc = calib.apply(sport, ev, p, calib_path) if calib_path else None
+            new.append(dict(key=key, sport=sport, dt=dt.isoformat(), ev=ev, p=round(p, 4), logged_at=now.isoformat(), y=None,
+                            pc=round(pc, 4) if pc is not None else None))
     for div, L in foot["leagues"].items():
         T = {t["name"]: t for t in L["teams"]}
         for gm in L["games"]:

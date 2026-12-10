@@ -8,6 +8,15 @@
   g("ftN").textContent = F.n_test.toLocaleString("fr-FR");
   g("ftL").innerHTML = F.order.map(k => `<option value="${k}">${F.leagues[k].name} · ${F.leagues[k].country}</option>`).join("");
 
+  // Recalibrage des % d'événements (data/calib.json, voir src/calib.py) : appliqué avant match seulement, pas en direct.
+  let CALIB = {};
+  if (window.fetch) fetch("data/calib.json").then(r => r.ok ? r.json() : {}).then(j => { CALIB = (j && j.curves) || {}; if (cur) render(); }).catch(() => {});
+  const cal = (ev, p) => {
+    const c = CALIB["Foot|" + ev]; if (!c || p == null) return p;
+    const X = c.x, Y = c.y; if (p <= X[0]) return Y[0]; if (p >= X[X.length - 1]) return Y[Y.length - 1];
+    let k = 1; while (X[k] < p) k++; const t = X[k] === X[k - 1] ? 1 : (p - X[k - 1]) / (X[k] - X[k - 1]); return Y[k - 1] + t * (Y[k] - Y[k - 1]);
+  };
+
   let L = null, T = {}, games = [], meanD = 0;
   const pois = (k, l) => { let p = Math.exp(-l); for (let i = 1; i <= k; i++) p *= l / i; return p; };
   // buts attendus ramenés un peu vers la moyenne du championnat : testé sur la saison 2025-26 (5 100 matchs),
@@ -90,17 +99,18 @@
       ["Forme récente", `${h.form || "–"} · ${a.form || "–"}`],
       ["Classement", `${L.teams.indexOf(h) + 1}e (${h.pts} pts) · ${L.teams.indexOf(a) + 1}e (${a.pts} pts)`],
     ].map(([l, v]) => `<div class="fact"><span class="l">${l}</span><span class="v num">${v}</span></div>`).join("");
+    const c = (ev, p) => S ? p : cal(ev, p);
     const rows = [
       ["A", `${h.name} ou nul`, pH + pD],
       ["B", `${a.name} ou nul`, pA + pD],
       ["A", `${h.name} gagne de 2 buts ou plus`, sum(m, (i, j) => i - j >= 2)],
       ["B", `${a.name} gagne de 2 buts ou plus`, sum(m, (i, j) => j - i >= 2)],
-      ["N", "Les deux équipes marquent", sum(m, (i, j) => i > 0 && j > 0)],
-      ["N", "Plus de 1,5 but", sum(m, (i, j) => i + j > 1.5)],
-      ["N", "Plus de 2,5 buts", sum(m, (i, j) => i + j > 2.5)],
-      ["N", "Plus de 3,5 buts", sum(m, (i, j) => i + j > 3.5)],
-      ["A", `${h.name} n'encaisse aucun but`, sum(m, (i, j) => j === 0)],
-      ["B", `${a.name} n'encaisse aucun but`, sum(m, (i, j) => i === 0)],
+      ["N", "Les deux équipes marquent", c("Les deux équipes marquent", sum(m, (i, j) => i > 0 && j > 0))],
+      ["N", "Plus de 1,5 but", c("Plus de 1,5 but", sum(m, (i, j) => i + j > 1.5))],
+      ["N", "Plus de 2,5 buts", c("Plus de 2,5 buts", sum(m, (i, j) => i + j > 2.5))],
+      ["N", "Plus de 3,5 buts", 1 - c("Moins de 3,5 buts", sum(m, (i, j) => i + j < 3.5))],
+      ["A", `${h.name} n'encaisse aucun but`, 1 - c("Extérieur marque", sum(m, (i, j) => j > 0))],
+      ["B", `${a.name} n'encaisse aucun but`, 1 - c("Domicile marque", sum(m, (i, j) => i > 0))],
     ];
     cur = { h, a, m, lam, mu, live: S };
     seed = 777; drawTl(simMatch(), 99);

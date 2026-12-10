@@ -84,6 +84,21 @@ def foot_events(L, h, a, neutral=False):
                    (f"{hn} n'encaisse aucun but", P(lambda i, j: j == 0), 1), (f"{an} n'encaisse aucun but", P(lambda i, j: i == 0), 1)]}
 
 
+CAL = f"{OUT}/calib.json" if os.path.exists(f"{OUT}/calib.json") else f"{ROOT}/data/calib.json"
+def calibrate(e, hn, an):
+    """% d'événements recalibrés (src/calib.py) ; les % de victoire ne changent pas."""
+    try:
+        import calib
+        c = lambda ev, p: calib.apply("Foot", ev, p, CAL)
+        fix = {"Les deux équipes marquent": lambda p: c("Les deux équipes marquent", p), "Plus de 2,5 buts": lambda p: c("Plus de 2,5 buts", p),
+               "Moins de 2,5 buts": lambda p: c("Moins de 2,5 buts", p), f"{hn} n'encaisse aucun but": lambda p: 1 - c("Extérieur marque", 1 - p),
+               f"{an} n'encaisse aucun but": lambda p: 1 - c("Domicile marque", 1 - p)}
+        e["ev"] = [(t, fix[t](p) if t in fix else p, nv) for t, p, nv in e["ev"]]
+    except Exception as ex:
+        print("  ATTENTION recalibrage accueil :", repr(ex))
+    return e
+
+
 cands, match_day = [], None
 try:
     if F:
@@ -91,7 +106,7 @@ try:
             L = F["leagues"][k]; TM = {t["name"]: t for t in L["teams"]}
             for g in L.get("games", []):
                 if g["home"] not in TM or g["away"] not in TM or not (now <= when(g["dt"]) <= now + timedelta(days=21)): continue
-                e = foot_events(L, TM[g["home"]], TM[g["away"]], g.get("neutral", False))
+                e = calibrate(foot_events(L, TM[g["home"]], TM[g["away"]], g.get("neutral", False)), g["home"], g["away"])
                 m = {"sport": "Football", "comp": L["name"], "dt": g["dt"], "a": g["home"], "b": g["away"], **e}
                 m["key"] = (0 if soon(g["dt"]) else 1, PRIO.index(k) if k in PRIO else 99, -(TM[g["home"]]["att"] + TM[g["away"]]["att"]))
                 if match_day is None or m["key"] < match_day["key"]: match_day = m
@@ -255,7 +270,7 @@ document.querySelectorAll("time[data-dt]").forEach(t => {{ const d = new Date(t.
 landing = landing.replace("<body>\n", "<body>\n" + I18N, 1).replace(f"</script>\n{I18N}\n</body>", "</script>\n</body>")
 # (l'ancienne page de présentation a été supprimée : la page d'accueil est l'appli)
 
-for name in ["hockey_tool.json", "tennis_history.csv", "tennis_tool.json", "wta_history.csv", "wta_tool.json", "cups_history.csv", "predictions_log.csv", "paper_bets.csv", "events_log.csv", "prob_history.csv", "status.json"]:
+for name in ["hockey_tool.json", "tennis_history.csv", "tennis_tool.json", "wta_history.csv", "wta_tool.json", "cups_history.csv", "predictions_log.csv", "paper_bets.csv", "events_log.csv", "calib.json", "prob_history.csv", "status.json"]:
     src = f"{OUT}/{name}"
     if os.path.exists(src) and os.path.getsize(src) > 0:
         shutil.copy(src, f"{ROOT}/data/{name}")
