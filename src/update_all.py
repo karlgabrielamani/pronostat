@@ -131,6 +131,14 @@ def foot():
 
 # ------------------------------------------------------------------ NBA
 NBA_P = dict(lr=0.06, carry=0.5, hca=2.0, b2b=3.0, beta=0.15)   # beta : points perdus par point de « Game Score » absent
+# Le style de jeu (rythme : o − d) est surestimé : un match annoncé très offensif finit moins haut que prévu.
+# Pente mesurée « total réel ~ total prévu » : 0,84 / 0,84 / 0,88 sur les saisons 2023-24 à 2025-26 ; suivi de l'appli (déc. 2026) :
+# « Total plus de » à ligne haute réussi 53 % pour 78 % annoncé. On ne garde que 85 % de l'écart de rythme ; l'écart de niveau (o + d,
+# qui fait le vainqueur) ne change pas.
+NBA_PACE = 0.85
+def nba_pace(o, d, k=NBA_PACE):
+    s, r = (o + d) / 2, (o - d) / 2
+    return s + k * r, s - k * r
 NBA_TEST = dict(n=1320, acc=0.697, mae_margin=11.18, mae_total=15.434)   # test 2025-26 avec absents, jamais vu au réglage
 INJ_W = {"Out": 1.0, "Doubtful": 0.75, "Questionable": 0.5, "Day-To-Day": 0.5, "Probable": 0.1}
 
@@ -226,9 +234,11 @@ def nba():
         rh = (r.date - last[hn]).days if hn in last else 5
         ra = (r.date - last[an]).days if an in last else 5
         mh, ma = MISS.get(r.game_id, (0.0, 0.0))
+        (ph_, pdh), (pa_, pda) = nba_pace(oh, dh), nba_pace(oa, da)     # prévision publiée (rythme resserré), pour les écarts types
+        res.append((r.season, r.hs, r.as_, mu + ph_ - pda + NBA_P["hca"] / 2 - NBA_P["b2b"] * (rh <= 1) - NBA_P["beta"] * mh,
+                    mu + pa_ - pdh - NBA_P["hca"] / 2 - NBA_P["b2b"] * (ra <= 1) - NBA_P["beta"] * ma))
         eh = mu + oh - da + NBA_P["hca"] / 2 - NBA_P["b2b"] * (rh <= 1) - NBA_P["beta"] * mh
         ea = mu + oa - dh - NBA_P["hca"] / 2 - NBA_P["b2b"] * (ra <= 1) - NBA_P["beta"] * ma
-        res.append((r.season, r.hs, r.as_, eh, ea))
         e1, e2 = r.hs - eh, r.as_ - ea
         O[hn] = oh + NBA_P["lr"] * e1; D[an] = da - NBA_P["lr"] * e1
         O[an] = oa + NBA_P["lr"] * e2; D[hn] = dh - NBA_P["lr"] * e2
@@ -245,7 +255,8 @@ def nba():
     teams = []
     for n in names:
         w, c = (int(rec.loc[n, "sum"]), int(rec.loc[n, "count"])) if n in rec.index else (0, 0)
-        teams.append(dict(name=n, abbr=str(info.loc[n, "team_abbreviation"]), o=round(O.get(n, 0), 2), d=round(D.get(n, 0), 2),
+        po, pd_ = nba_pace(O.get(n, 0), D.get(n, 0))
+        teams.append(dict(name=n, abbr=str(info.loc[n, "team_abbreviation"]), o=round(po, 2), d=round(pd_, 2),
                           w=w, l=c - w, last=str(last[n].date()) if n in last else ""))
     teams.sort(key=lambda x: -(x["o"] + x["d"]))
     try:
@@ -272,7 +283,7 @@ def nba():
     games = [dict(dt=r.dt.isoformat(), home=r.home_display_name, away=r.away_display_name) for r in up.itertuples()
              if r.home_display_name in names and r.away_display_name in names]
     print(f"  NBA {len(teams)} équipes, {len(games)} matchs à venir, dernier résultat {g.date.max().date()}")
-    return dict(teams=teams, mu=round(mu, 2), hca=NBA_P["hca"], b2b=NBA_P["b2b"], beta=NBA_P["beta"], sd_team=round(var ** .5, 2), corr=round(cov / var, 3),
+    return dict(teams=teams, mu=round(mu, 2), hca=NBA_P["hca"], b2b=NBA_P["b2b"], beta=NBA_P["beta"], sd_team=round(var ** .5, 2), corr=round(cov / var, 3), pace=NBA_PACE,
                 test=NBA_TEST, updated=str(g.date.max().date()), games=games, players=PL)
 
 

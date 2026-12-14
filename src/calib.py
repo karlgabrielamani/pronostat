@@ -14,6 +14,7 @@ import numpy as np
 import pandas as pd
 
 MIN_N = 200          # en dessous, pas assez d'historique : on garde le % brut
+MIN_BLOCK = 30       # chaque palier de la courbe repose sur au moins 30 événements (sinon 2-3 matchs donnaient des paliers à 99 %)
 MAX_PTS = 40         # nombre max de points gardés par courbe (fichier léger)
 LO, HI = 0.01, 0.99  # jamais 0 % ni 100 %
 _CACHE = {}
@@ -32,6 +33,13 @@ def _pav(x, y, w):
         blocks.append([yi * wi, wi, xi, xi])
         while len(blocks) > 1 and blocks[-2][0] / blocks[-2][1] >= blocks[-1][0] / blocks[-1][1]:
             s, n, a, _ = blocks.pop(-2); blocks[-1][0] += s; blocks[-1][1] += n; blocks[-1][2] = a
+    while len(blocks) > 1 and min(b[1] for b in blocks) < MIN_BLOCK:     # paliers trop maigres : fusion avec le voisin le plus proche
+        i = min(range(len(blocks)), key=lambda k: blocks[k][1])
+        j = i - 1 if i == len(blocks) - 1 or (i > 0 and blocks[i][0] / blocks[i][1] - blocks[i - 1][0] / blocks[i - 1][1]
+                                                <= blocks[i + 1][0] / blocks[i + 1][1] - blocks[i][0] / blocks[i][1]) else i + 1
+        lo, hi_ = min(i, j), max(i, j)
+        s1, n1, a1, _ = blocks[lo]; s2, n2, _, b2 = blocks[hi_]
+        blocks[lo:hi_ + 1] = [[s1 + s2, n1 + n2, a1, b2]]
     xs, ys = [], []
     for s, n, a, b in blocks:
         v = min(HI, max(LO, s / n))

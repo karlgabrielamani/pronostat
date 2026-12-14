@@ -94,27 +94,37 @@ def map_names(espn_names, fd_names):
     return out
 
 
-def fit(H, A, hg, ag, days, home_flag):
-    """Poisson attaque/défense avec avantage du terrain, pondéré dans le temps — gradient analytique (rapide)."""
+NATIONAL = {"FAC", "EFL", "CDR", "CIT", "DFB", "CDF", "KNVB", "TDP", "SCC", "SLC"}
+UNK_PRIOR, UNK_REG = -0.5, 3.0   # club d'un championnat non suivi (souvent division inférieure / amateur) : supposé plus faible que la moyenne
+
+
+def fit(H, A, hg, ag, days, home_flag, nat=None, known=None):
+    """Poisson attaque/défense avec avantage du terrain, pondéré dans le temps — gradient analytique (rapide).
+    nat : 1 pour un match de coupe nationale. Ces matchs ont nettement plus de buts que ne le dit le niveau des équipes
+    (suivi de l'appli, nov.-déc. 2026 : 3,4 buts réels pour 2,5 annoncés) ; un paramètre `cup` l'apprend.
+    known : clubs des championnats suivis ; les autres sont tirés vers une note faible (UNK_PRIOR) tant qu'ils ont peu de matchs."""
     teams = sorted(set(H) | set(A)); idx = {t: i for i, t in enumerate(teams)}; n = len(teams)
     hi, ai = np.array([idx[t] for t in H]), np.array([idx[t] for t in A])
     hg, ag, w, hf = np.asarray(hg, float), np.asarray(ag, float), np.exp(-XI * np.asarray(days, float)), np.asarray(home_flag, float)
-    lam_reg = 1e-2
+    nc = np.zeros(len(hg)) if nat is None else np.asarray(nat, float)
+    unk = np.array([known is not None and t not in known for t in teams])
+    c = np.where(unk, UNK_PRIOR, 0.0); lr = np.where(unk, UNK_REG, 1e-2)
     def f(p):
-        att, dfn, home, base = p[:n], p[n:2 * n], p[2 * n], p[2 * n + 1]
-        ll_h = base + att[hi] - dfn[ai] + home * hf; ll_a = base + att[ai] - dfn[hi]
+        att, dfn, home, base, cup = p[:n], p[n:2 * n], p[2 * n], p[2 * n + 1], p[2 * n + 2]
+        ll_h = base + att[hi] - dfn[ai] + home * hf + cup * nc; ll_a = base + att[ai] - dfn[hi] + cup * nc
         lh, la = np.exp(ll_h), np.exp(ll_a)
-        nll = -np.sum(w * (hg * ll_h - lh + ag * ll_a - la)) + lam_reg * (att @ att + dfn @ dfn)
+        nll = -np.sum(w * (hg * ll_h - lh + ag * ll_a - la)) + np.sum(lr * ((att - c) ** 2 + (dfn - c) ** 2))
         rh, ra = w * (hg - lh), w * (ag - la)
         g = np.zeros_like(p)
-        g[:n] = -(np.bincount(hi, rh, n) + np.bincount(ai, ra, n)) + 2 * lam_reg * att
-        g[n:2 * n] = (np.bincount(ai, rh, n) + np.bincount(hi, ra, n)) + 2 * lam_reg * dfn
-        g[2 * n] = -np.sum(rh * hf); g[2 * n + 1] = -np.sum(rh + ra)
+        g[:n] = -(np.bincount(hi, rh, n) + np.bincount(ai, ra, n)) + 2 * lr * (att - c)
+        g[n:2 * n] = (np.bincount(ai, rh, n) + np.bincount(hi, ra, n)) + 2 * lr * (dfn - c)
+        g[2 * n] = -np.sum(rh * hf); g[2 * n + 1] = -np.sum(rh + ra); g[2 * n + 2] = -np.sum((rh + ra) * nc)
         return nll, g
-    p0 = np.zeros(2 * n + 2); p0[2 * n] = 0.2; p0[2 * n + 1] = 0.3
+    p0 = np.zeros(2 * n + 3); p0[2 * n] = 0.2; p0[2 * n + 1] = 0.3
     r = minimize(f, p0, jac=True, method="L-BFGS-B", options={"maxiter": 2000})
     att, dfn = r.x[:n], r.x[n:2 * n]
-    return dict(att=dict(zip(teams, att)), dfn=dict(zip(teams, dfn)), home=float(r.x[2 * n]), base=float(r.x[2 * n + 1]))
+    return dict(att=dict(zip(teams, att)), dfn=dict(zip(teams, dfn)), home=float(r.x[2 * n]), base=float(r.x[2 * n + 1]),
+                cup=float(r.x[2 * n + 2]) if nc.any() else 0.0)
 
 
 def probs(m, h, a, neutral=False, maxg=10):
@@ -129,13 +139,13 @@ def probs(m, h, a, neutral=False, maxg=10):
 
 def build_matches(dom, cups, mapping, today):
     """dom : DataFrame (Date, HomeTeam, AwayTeam, FTHG, FTAG) des 19 championnats ; cups : résultats ESPN des coupes."""
-    d1 = dom.assign(H=dom.HomeTeam, A=dom.AwayTeam, hg=dom.FTHG, ag=dom.FTAG, hf=1.0)[["Date", "H", "A", "hg", "ag", "hf"]]
+    d1 = dom.assign(H=dom.HomeTeam, A=dom.AwayTeam, hg=dom.FTHG, ag=dom.FTAG, hf=1.0, nat=0.0)[["Date", "H", "A", "hg", "ag", "hf", "nat"]]
     c = cups[cups.done].copy()
     c["Date"] = pd.to_datetime(c.dt).dt.tz_convert(None)
     c["H"], c["A"] = c.home.map(mapping), c.away.map(mapping)
     c["hg"], c["ag"] = pd.to_numeric(c.hg), pd.to_numeric(c.ag)
-    c["hf"] = np.where(c.neutral, 0.0, 1.0)
-    allm = pd.concat([d1, c[["Date", "H", "A", "hg", "ag", "hf"]]], ignore_index=True).dropna()
+    c["hf"] = np.where(c.neutral, 0.0, 1.0); c["nat"] = c.cup.isin(NATIONAL).astype(float)
+    allm = pd.concat([d1, c[["Date", "H", "A", "hg", "ag", "hf", "nat"]]], ignore_index=True).dropna()
     allm = allm[(allm.Date < today) & (allm.Date >= today - pd.Timedelta(days=730))]
     return allm, c
 
@@ -150,7 +160,9 @@ def update(hist_path, out_dir, today, dom, fd_names):
     names = sorted(set(allc.home) | set(allc.away))
     mapping = map_names(names, set(fd_names))
     allm, cres = build_matches(dom, allc, mapping, today)
-    m = fit(allm.H.values, allm.A.values, allm.hg.values, allm.ag.values, (today - allm.Date).dt.days.values, allm.hf.values)
+    m = fit(allm.H.values, allm.A.values, allm.hg.values, allm.ag.values, (today - allm.Date).dt.days.values, allm.hf.values,
+            nat=allm.nat.values, known=set(fd_names))
+    print(f"  coupes nationales : buts x{np.exp(m['cup']):.2f} par rapport au niveau des équipes")
     # ---- format attendu par l'onglet Foot : log λ = att(h) + dfn(a) + home  (dfn = base − défense)
     leagues, results = {}, []
     season_start = pd.Timestamp(year=today.year if today.month >= 7 else today.year - 1, month=7, day=1)
@@ -168,7 +180,9 @@ def update(hist_path, out_dir, today, dom, fd_names):
         T = []
         for t in teams:
             k = mapping.get(t, t)
-            T.append(dict(name=t, att=round(float(m["att"].get(k, -0.3)), 4), dfn=round(float(m["base"] - m["dfn"].get(k, -0.3)), 4),
+            dk = UNK_PRIOR if k not in fd_names else -0.3       # club jamais vu : note faible par défaut
+            cb = m["cup"] if code in NATIONAL else 0.0           # surplus de buts des coupes nationales, ajouté à λ et μ via dfn
+            T.append(dict(name=t, att=round(float(m["att"].get(k, dk)), 4), dfn=round(float(m["base"] + cb - m["dfn"].get(k, dk)), 4),
                           pts=3 * tab[t]["w"] + tab[t]["d"], **tab[t], form=form[t]))
         T.sort(key=lambda x: (-x["pts"], -(x["gf"] - x["ga"]), -x["gf"]))
         games = [dict(dt=pd.Timestamp(r.dt).tz_convert(None).strftime("%Y-%m-%dT%H:%M"), home=r.home, away=r.away, neutral=bool(r.neutral))
