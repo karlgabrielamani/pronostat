@@ -1766,7 +1766,7 @@ NBA|2026-12-15|Los Angeles Lakers|New Orleans Pelicans,NBA,NBA,2026-12-15T03:00:
 Tennis|2026-12-15|Anna-Lena Friedsam|Tamara Korpatsch,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-15T05:00:00+00:00,Anna-Lena Friedsam,Tamara Korpatsch,0.4005,,0.5995,2026-12-13T20:19:30.818414+00:00,A,
 Tennis|2026-12-15|Mia Ristic|Polina Iatcenko,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-15T05:00:00+00:00,Mia Ristic,Polina Iatcenko,0.4178,,0.5822,2026-12-13T20:19:30.818414+00:00,A,
 Tennis|2026-12-15|Ekaterina Alexandrova|Weronika Falkowska,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-15T05:00:00+00:00,Ekaterina Alexandrova,Weronika Falkowska,0.7261,,0.2739,2026-12-13T20:19:30.818414+00:00,A,
-Tennis|2026-12-15|Sara Sorribes Tormo|Elsa Jacquemot,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-15T05:00:00+00:00,Sara Sorribes Tormo,Elsa Jacquemot,0.516,,0.484,2026-12-13T20:19:30.818414+00:00,,
+Tennis|2026-12-15|Sara Sorribes Tormo|Elsa Jacquemot,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-15T05:00:00+00:00,Sara Sorribes Tormo,Elsa Jacquemot,0.516,,0.484,2026-12-13T20:19:30.818414+00:00,A,
 Tennis|2026-12-15|Alice Tubello|Jil Teichmann,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-15T05:00:00+00:00,Alice Tubello,Jil Teichmann,0.5812,,0.4188,2026-12-13T20:19:30.818414+00:00,A,
 Foot|CDR|2026-12-15|Zamora CF|Real Betis,Foot,Copa del Rey,2026-12-15T18:00:00+00:00,Zamora CF,Real Betis,0.37,0.4364,0.1936,2026-12-14T06:12:34.344813+00:00,B,0-3
 Foot|CDR|2026-12-15|CE Europa|Málaga,Foot,Copa del Rey,2026-12-15T18:00:00+00:00,CE Europa,Málaga,0.6817,0.1093,0.209,2026-12-14T06:12:34.344813+00:00,A,1-0
@@ -1780,9 +1780,9 @@ Foot|CDR|2026-12-15|Real Zaragoza|Barcelona,Foot,Copa del Rey,2026-12-15T20:00:0
 Foot|CDR|2026-12-15|FC Cartagena|Sevilla,Foot,Copa del Rey,2026-12-15T20:00:00+00:00,FC Cartagena,Sevilla,0.1089,0.119,0.7721,2026-12-14T14:32:39.249195+00:00,N,1-1
 Foot|CDR|2026-12-15|Antequera CF|Villarreal,Foot,Copa del Rey,2026-12-15T20:00:00+00:00,Antequera CF,Villarreal,0.1639,0.1757,0.6604,2026-12-14T14:32:39.249195+00:00,N,1-1
 Foot|CIT|2026-12-15|Bologna|Palermo,Foot,Coppa Italia,2026-12-15T20:00:00+00:00,Bologna,Palermo,0.6459,0.1776,0.1765,2026-12-14T14:32:39.249195+00:00,N,1-1
-NBA|2026-12-16|Cleveland Cavaliers|San Antonio Spurs,NBA,NBA,2026-12-16T01:00:00+00:00,Cleveland Cavaliers,San Antonio Spurs,0.3265,,0.6735,2026-12-14T14:32:39.249195+00:00,,
-NBA|2026-12-16|Portland Trail Blazers|Denver Nuggets,NBA,NBA,2026-12-16T04:00:00+00:00,Portland Trail Blazers,Denver Nuggets,0.5867,,0.4133,2026-12-14T23:17:50.379200+00:00,,
-Tennis|2026-12-16|Sara Sorribes Tormo|Elsa Jacquemot,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-16T05:00:00+00:00,Sara Sorribes Tormo,Elsa Jacquemot,0.5225,,0.4775,2026-12-14T23:17:50.379200+00:00,,
+NBA|2026-12-16|Cleveland Cavaliers|San Antonio Spurs,NBA,NBA,2026-12-16T01:00:00+00:00,Cleveland Cavaliers,San Antonio Spurs,0.3265,,0.6735,2026-12-14T14:32:39.249195+00:00,B,113-117
+NBA|2026-12-16|Portland Trail Blazers|Denver Nuggets,NBA,NBA,2026-12-16T04:00:00+00:00,Portland Trail Blazers,Denver Nuggets,0.5867,,0.4133,2026-12-14T23:17:50.379200+00:00,B,111-120
+Tennis|2026-12-16|Sara Sorribes Tormo|Elsa Jacquemot,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-16T05:00:00+00:00,Sara Sorribes Tormo,Elsa Jacquemot,0.5225,,0.4775,2026-12-14T23:17:50.379200+00:00,A,
 Foot|G1|2026-12-16|Atromitos|AEK,Foot,Super League Grèce,2026-12-16T17:00:00+00:00,Atromitos,AEK,0.1146,0.2648,0.6206,2026-12-15T12:15:16.381050+00:00,,
 Foot|EFL|2026-12-16|Crystal Palace|Sunderland,Foot,Carabao Cup,2026-12-16T19:30:00+00:00,Crystal Palace,Sunderland,0.5107,0.232,0.2574,2026-12-15T12:15:16.381050+00:00,,
 Foot|EFL|2026-12-16|Liverpool|AFC Bournemouth,Foot,Carabao Cup,2026-12-16T20:00:00+00:00,Liverpool,AFC Bournemouth,0.5431,0.194,0.263,2026-12-15T12:15:16.381050+00:00,,
@@ -1820,3 +1820,30 @@ Foot|CDR|2026-12-17|FC Andorra|Tenerife,Foot,Copa del Rey,2026-12-17T18:00:00+00
 Foot|CDR|2026-12-17|Cádiz|Sporting Gijón,Foot,Copa del Rey,2026-12-17T18:00:00+00:00,Cádiz,Sporting Gijón,0.3591,0.2241,0.4168,2026-12-16T07:31:02.327933+00:00,,
 Foot|KNVB|2026-12-17|Excelsior '31|NEC Nijmegen,Foot,KNVB Beker,2026-12-17T17:45:00+00:00,Excelsior '31,NEC Nijmegen,0.2261,0.1886,0.5853,2026-12-16T07:31:02.327933+00:00,,
 Foot|TDP|2026-12-17|Uniao Leiria|FC Porto,Foot,Taça de Portugal,2026-12-17T19:00:00+00:00,Uniao Leiria,FC Porto,0.094,0.137,0.769,2026-12-16T07:31:02.327933+00:00,,
+Foot|E3|2026-12-17|Crewe|Salford,Foot,League Two,2026-12-17T20:00:00+00:00,Crewe,Salford,0.3509,0.2688,0.3802,2026-12-16T16:20:47.733433+00:00,,
+Foot|UECL|2026-12-17|CSKA Sofia|FC Thun,Foot,Conference League,2026-12-17T20:00:00+00:00,CSKA Sofia,FC Thun,0.5334,0.2408,0.2258,2026-12-16T16:20:47.733433+00:00,,
+Foot|UECL|2026-12-17|Red Star Belgrade|Trabzonspor,Foot,Conference League,2026-12-17T20:00:00+00:00,Red Star Belgrade,Trabzonspor,0.2273,0.2624,0.5103,2026-12-16T16:20:47.733433+00:00,,
+Foot|UECL|2026-12-17|Universitatea Craiova|F.C. København,Foot,Conference League,2026-12-17T20:00:00+00:00,Universitatea Craiova,F.C. København,0.4046,0.2522,0.3432,2026-12-16T16:20:47.733433+00:00,,
+Foot|UECL|2026-12-17|Braga|Egnatia,Foot,Conference League,2026-12-17T20:00:00+00:00,Braga,Egnatia,0.6981,0.1894,0.1125,2026-12-16T16:20:47.733433+00:00,,
+Foot|UECL|2026-12-17|Borac Banja Luka|Riga FC,Foot,Conference League,2026-12-17T20:00:00+00:00,Borac Banja Luka,Riga FC,0.5667,0.2384,0.1949,2026-12-16T16:20:47.733433+00:00,,
+Foot|UECL|2026-12-17|Atalanta|Mjällby AIF,Foot,Conference League,2026-12-17T20:00:00+00:00,Atalanta,Mjällby AIF,0.7363,0.1732,0.0905,2026-12-16T16:20:47.733433+00:00,,
+Foot|UECL|2026-12-17|AS Monaco|Lincoln Red Imps,Foot,Conference League,2026-12-17T20:00:00+00:00,AS Monaco,Lincoln Red Imps,0.9456,0.0389,0.0154,2026-12-16T16:20:47.733433+00:00,,
+Foot|UECL|2026-12-17|Ajax Amsterdam|Getafe,Foot,Conference League,2026-12-17T20:00:00+00:00,Ajax Amsterdam,Getafe,0.5331,0.2718,0.1951,2026-12-16T16:20:47.733433+00:00,,
+Foot|UECL|2026-12-17|Kauno Zalgiris|SC Freiburg,Foot,Conference League,2026-12-17T20:00:00+00:00,Kauno Zalgiris,SC Freiburg,0.0701,0.1278,0.8021,2026-12-16T16:20:47.733433+00:00,,
+Foot|UECL|2026-12-17|KAA Gent|SK Brann,Foot,Conference League,2026-12-17T20:00:00+00:00,KAA Gent,SK Brann,0.471,0.2653,0.2638,2026-12-16T16:20:47.733433+00:00,,
+Foot|UECL|2026-12-17|Jablonec|Iberia 1999,Foot,Conference League,2026-12-17T20:00:00+00:00,Jablonec,Iberia 1999,0.508,0.2892,0.2028,2026-12-16T16:20:47.733433+00:00,,
+Foot|UECL|2026-12-17|Inter D'Escaldes|AGF,Foot,Conference League,2026-12-17T20:00:00+00:00,Inter D'Escaldes,AGF,0.2134,0.2418,0.5447,2026-12-16T16:20:47.733433+00:00,,
+Foot|UECL|2026-12-17|FC Twente|Kairat Almaty,Foot,Conference League,2026-12-17T20:00:00+00:00,FC Twente,Kairat Almaty,0.7658,0.1502,0.0841,2026-12-16T16:20:47.733433+00:00,,
+Foot|UECL|2026-12-17|Panathinaikos|Brighton & Hove Albion,Foot,Conference League,2026-12-17T20:00:00+00:00,Panathinaikos,Brighton & Hove Albion,0.1315,0.2033,0.6652,2026-12-16T16:20:47.733433+00:00,,
+Foot|UECL|2026-12-17|FC Nordsjælland|KuPS Kuopio,Foot,Conference League,2026-12-17T20:00:00+00:00,FC Nordsjælland,KuPS Kuopio,0.7104,0.183,0.1066,2026-12-16T16:20:47.733433+00:00,,
+Foot|UECL|2026-12-17|FC Midtjylland|Hajduk Split,Foot,Conference League,2026-12-17T20:00:00+00:00,FC Midtjylland,Hajduk Split,0.7244,0.1734,0.1023,2026-12-16T16:20:47.733433+00:00,,
+Foot|UECL|2026-12-17|Pafos|Heart of Midlothian,Foot,Conference League,2026-12-17T20:00:00+00:00,Pafos,Heart of Midlothian,0.2864,0.2593,0.4544,2026-12-16T16:20:47.733433+00:00,,
+Foot|UECL|2026-12-17|FC Lugano|Sint-Truidense,Foot,Conference League,2026-12-17T20:00:00+00:00,FC Lugano,Sint-Truidense,0.3413,0.251,0.4076,2026-12-16T16:20:47.733433+00:00,,
+Foot|EFL|2026-12-17|Fleetwood Town|Everton,Foot,Carabao Cup,2026-12-17T20:00:00+00:00,Fleetwood Town,Everton,0.062,0.1203,0.8177,2026-12-16T16:20:47.733433+00:00,,
+Foot|CDR|2026-12-17|Real Ávila|Real Madrid,Foot,Copa del Rey,2026-12-17T20:00:00+00:00,Real Ávila,Real Madrid,0.0335,0.0694,0.8971,2026-12-16T16:20:47.733433+00:00,,
+Foot|CDR|2026-12-17|Granada|Athletic Club,Foot,Copa del Rey,2026-12-17T20:00:00+00:00,Granada,Athletic Club,0.4052,0.2459,0.3489,2026-12-16T16:20:47.733433+00:00,,
+Foot|TDP|2026-12-17|Benfica|Tondela,Foot,Taça de Portugal,2026-12-17T20:45:00+00:00,Benfica,Tondela,0.9094,0.0609,0.0297,2026-12-16T16:20:47.733433+00:00,,
+NBA|2026-12-18|Indiana Pacers|Portland Trail Blazers,NBA,NBA,2026-12-18T00:00:00+00:00,Indiana Pacers,Portland Trail Blazers,0.5124,,0.4876,2026-12-16T16:20:47.733433+00:00,,
+NBA|2026-12-18|Philadelphia 76ers|Dallas Mavericks,NBA,NBA,2026-12-18T00:00:00+00:00,Philadelphia 76ers,Dallas Mavericks,0.5324,,0.4676,2026-12-16T16:20:47.733433+00:00,,
+NBA|2026-12-18|Denver Nuggets|Atlanta Hawks,NBA,NBA,2026-12-18T02:00:00+00:00,Denver Nuggets,Atlanta Hawks,0.5591,,0.4409,2026-12-16T16:20:47.733433+00:00,,
+Tennis|2026-12-17|Zhang Shuai|Vendula Valdmannova,Tennis,WTA · Open BLS de Limoges · 2e tour,2026-12-17T10:30:00+00:00,Zhang Shuai,Vendula Valdmannova,0.6556,,0.3444,2026-12-16T16:20:47.733433+00:00,,
