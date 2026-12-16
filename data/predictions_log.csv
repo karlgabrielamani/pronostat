@@ -1736,9 +1736,9 @@ NBA|2026-12-13|Indiana Pacers|Detroit Pistons,NBA,NBA,2026-12-13T22:00:00+00:00,
 NBA|2026-12-13|Chicago Bulls|Houston Rockets,NBA,NBA,2026-12-13T23:00:00+00:00,Chicago Bulls,Houston Rockets,0.268,,0.732,2026-12-12T21:01:50.590836+00:00,A,115-107
 NBA|2026-12-14|San Antonio Spurs|LA Clippers,NBA,NBA,2026-12-14T00:00:00+00:00,San Antonio Spurs,LA Clippers,0.8095,,0.1905,2026-12-12T21:01:50.590836+00:00,A,111-106
 NBA|2026-12-14|Sacramento Kings|New Orleans Pelicans,NBA,NBA,2026-12-14T02:00:00+00:00,Sacramento Kings,New Orleans Pelicans,0.4404,,0.5596,2026-12-12T21:01:50.590836+00:00,B,110-122
-Tennis|2026-12-14|Alice Tubello|Jil Teichmann,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-14T05:00:00+00:00,Alice Tubello,Jil Teichmann,0.5812,,0.4188,2026-12-12T21:01:50.590836+00:00,,
-Tennis|2026-12-14|Anna-Lena Friedsam|Tamara Korpatsch,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-14T05:00:00+00:00,Anna-Lena Friedsam,Tamara Korpatsch,0.4005,,0.5995,2026-12-12T21:01:50.590836+00:00,,
-Tennis|2026-12-14|Ekaterina Alexandrova|Weronika Falkowska,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-14T05:00:00+00:00,Ekaterina Alexandrova,Weronika Falkowska,0.7261,,0.2739,2026-12-12T21:01:50.590836+00:00,,
+Tennis|2026-12-14|Alice Tubello|Jil Teichmann,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-14T05:00:00+00:00,Alice Tubello,Jil Teichmann,0.5812,,0.4188,2026-12-12T21:01:50.590836+00:00,A,
+Tennis|2026-12-14|Anna-Lena Friedsam|Tamara Korpatsch,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-14T05:00:00+00:00,Anna-Lena Friedsam,Tamara Korpatsch,0.4005,,0.5995,2026-12-12T21:01:50.590836+00:00,A,
+Tennis|2026-12-14|Ekaterina Alexandrova|Weronika Falkowska,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-14T05:00:00+00:00,Ekaterina Alexandrova,Weronika Falkowska,0.7261,,0.2739,2026-12-12T21:01:50.590836+00:00,A,
 Tennis|2026-12-14|Mia Ristic|Polina Iatcenko,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-14T05:00:00+00:00,Mia Ristic,Polina Iatcenko,0.4178,,0.5822,2026-12-12T21:01:50.590836+00:00,A,
 Tennis|2026-12-14|Sara Sorribes Tormo|Elsa Jacquemot,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-14T05:00:00+00:00,Sara Sorribes Tormo,Elsa Jacquemot,0.516,,0.484,2026-12-12T21:01:50.590836+00:00,,
 Foot|I1|2026-12-14|Atalanta|Genoa,Foot,Serie A,2026-12-14T17:30:00+00:00,Atalanta,Genoa,0.5425,0.2357,0.2218,2026-12-13T06:07:27.267196+00:00,A,3-0
@@ -1752,34 +1752,34 @@ Foot|SP2|2026-12-14|Eldense|Andorra,Foot,Segunda,2026-12-14T19:30:00+00:00,Elden
 Foot|F2|2026-12-14|Sochaux|Montpellier,Foot,Ligue 2,2026-12-14T19:45:00+00:00,Sochaux,Montpellier,0.1579,0.321,0.5211,2026-12-13T20:19:30.818414+00:00,N,0-0
 Foot|N2|2026-12-14|FC Emmen|Helmond Sport,Foot,Eerste Divisie,2026-12-14T19:00:00+00:00,FC Emmen,Helmond Sport,0.5279,0.1929,0.2792,2026-12-13T20:19:30.818414+00:00,B,2-3
 Foot|N2|2026-12-14|FC Volendam|FC Eindhoven,Foot,Eerste Divisie,2026-12-14T19:00:00+00:00,FC Volendam,FC Eindhoven,0.6631,0.1636,0.1733,2026-12-13T20:19:30.818414+00:00,A,4-0
-NBA|2026-12-15|Orlando Magic|Philadelphia 76ers,NBA,NBA,2026-12-15T00:00:00+00:00,Orlando Magic,Philadelphia 76ers,0.5201,,0.4799,2026-12-13T20:19:30.818414+00:00,,
-NBA|2026-12-15|Detroit Pistons|Brooklyn Nets,NBA,NBA,2026-12-15T00:00:00+00:00,Detroit Pistons,Brooklyn Nets,0.7273,,0.2727,2026-12-13T20:19:30.818414+00:00,,
-NBA|2026-12-15|Charlotte Hornets|Toronto Raptors,NBA,NBA,2026-12-15T00:00:00+00:00,Charlotte Hornets,Toronto Raptors,0.4335,,0.5665,2026-12-13T20:19:30.818414+00:00,,
-NBA|2026-12-15|Boston Celtics|Washington Wizards,NBA,NBA,2026-12-15T00:30:00+00:00,Boston Celtics,Washington Wizards,0.799,,0.201,2026-12-13T20:19:30.818414+00:00,,
-NBA|2026-12-15|Memphis Grizzlies|Golden State Warriors,NBA,NBA,2026-12-15T01:00:00+00:00,Memphis Grizzlies,Golden State Warriors,0.6878,,0.3122,2026-12-13T20:19:30.818414+00:00,,
-NBA|2026-12-15|Dallas Mavericks|Milwaukee Bucks,NBA,NBA,2026-12-15T01:00:00+00:00,Dallas Mavericks,Milwaukee Bucks,0.7947,,0.2053,2026-12-13T20:19:30.818414+00:00,,
-NBA|2026-12-15|Chicago Bulls|Miami Heat,NBA,NBA,2026-12-15T01:00:00+00:00,Chicago Bulls,Miami Heat,0.4009,,0.5991,2026-12-13T20:19:30.818414+00:00,,
-NBA|2026-12-15|Houston Rockets|New York Knicks,NBA,NBA,2026-12-15T01:30:00+00:00,Houston Rockets,New York Knicks,0.6767,,0.3233,2026-12-13T20:19:30.818414+00:00,,
-NBA|2026-12-15|Phoenix Suns|Atlanta Hawks,NBA,NBA,2026-12-15T02:00:00+00:00,Phoenix Suns,Atlanta Hawks,0.4708,,0.5292,2026-12-13T20:19:30.818414+00:00,,
-NBA|2026-12-15|Utah Jazz|Minnesota Timberwolves,NBA,NBA,2026-12-15T02:00:00+00:00,Utah Jazz,Minnesota Timberwolves,0.4222,,0.5778,2026-12-13T20:19:30.818414+00:00,,
-NBA|2026-12-15|Los Angeles Lakers|New Orleans Pelicans,NBA,NBA,2026-12-15T03:00:00+00:00,Los Angeles Lakers,New Orleans Pelicans,0.7495,,0.2505,2026-12-13T20:19:30.818414+00:00,,
-Tennis|2026-12-15|Anna-Lena Friedsam|Tamara Korpatsch,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-15T05:00:00+00:00,Anna-Lena Friedsam,Tamara Korpatsch,0.4005,,0.5995,2026-12-13T20:19:30.818414+00:00,,
+NBA|2026-12-15|Orlando Magic|Philadelphia 76ers,NBA,NBA,2026-12-15T00:00:00+00:00,Orlando Magic,Philadelphia 76ers,0.5201,,0.4799,2026-12-13T20:19:30.818414+00:00,A,133-101
+NBA|2026-12-15|Detroit Pistons|Brooklyn Nets,NBA,NBA,2026-12-15T00:00:00+00:00,Detroit Pistons,Brooklyn Nets,0.7273,,0.2727,2026-12-13T20:19:30.818414+00:00,B,106-108
+NBA|2026-12-15|Charlotte Hornets|Toronto Raptors,NBA,NBA,2026-12-15T00:00:00+00:00,Charlotte Hornets,Toronto Raptors,0.4335,,0.5665,2026-12-13T20:19:30.818414+00:00,A,110-99
+NBA|2026-12-15|Boston Celtics|Washington Wizards,NBA,NBA,2026-12-15T00:30:00+00:00,Boston Celtics,Washington Wizards,0.799,,0.201,2026-12-13T20:19:30.818414+00:00,A,134-103
+NBA|2026-12-15|Memphis Grizzlies|Golden State Warriors,NBA,NBA,2026-12-15T01:00:00+00:00,Memphis Grizzlies,Golden State Warriors,0.6878,,0.3122,2026-12-13T20:19:30.818414+00:00,A,135-129
+NBA|2026-12-15|Dallas Mavericks|Milwaukee Bucks,NBA,NBA,2026-12-15T01:00:00+00:00,Dallas Mavericks,Milwaukee Bucks,0.7947,,0.2053,2026-12-13T20:19:30.818414+00:00,A,119-104
+NBA|2026-12-15|Chicago Bulls|Miami Heat,NBA,NBA,2026-12-15T01:00:00+00:00,Chicago Bulls,Miami Heat,0.4009,,0.5991,2026-12-13T20:19:30.818414+00:00,B,120-125
+NBA|2026-12-15|Houston Rockets|New York Knicks,NBA,NBA,2026-12-15T01:30:00+00:00,Houston Rockets,New York Knicks,0.6767,,0.3233,2026-12-13T20:19:30.818414+00:00,B,107-113
+NBA|2026-12-15|Phoenix Suns|Atlanta Hawks,NBA,NBA,2026-12-15T02:00:00+00:00,Phoenix Suns,Atlanta Hawks,0.4708,,0.5292,2026-12-13T20:19:30.818414+00:00,A,124-106
+NBA|2026-12-15|Utah Jazz|Minnesota Timberwolves,NBA,NBA,2026-12-15T02:00:00+00:00,Utah Jazz,Minnesota Timberwolves,0.4222,,0.5778,2026-12-13T20:19:30.818414+00:00,B,115-119
+NBA|2026-12-15|Los Angeles Lakers|New Orleans Pelicans,NBA,NBA,2026-12-15T03:00:00+00:00,Los Angeles Lakers,New Orleans Pelicans,0.7495,,0.2505,2026-12-13T20:19:30.818414+00:00,A,111-103
+Tennis|2026-12-15|Anna-Lena Friedsam|Tamara Korpatsch,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-15T05:00:00+00:00,Anna-Lena Friedsam,Tamara Korpatsch,0.4005,,0.5995,2026-12-13T20:19:30.818414+00:00,A,
 Tennis|2026-12-15|Mia Ristic|Polina Iatcenko,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-15T05:00:00+00:00,Mia Ristic,Polina Iatcenko,0.4178,,0.5822,2026-12-13T20:19:30.818414+00:00,A,
-Tennis|2026-12-15|Ekaterina Alexandrova|Weronika Falkowska,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-15T05:00:00+00:00,Ekaterina Alexandrova,Weronika Falkowska,0.7261,,0.2739,2026-12-13T20:19:30.818414+00:00,,
+Tennis|2026-12-15|Ekaterina Alexandrova|Weronika Falkowska,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-15T05:00:00+00:00,Ekaterina Alexandrova,Weronika Falkowska,0.7261,,0.2739,2026-12-13T20:19:30.818414+00:00,A,
 Tennis|2026-12-15|Sara Sorribes Tormo|Elsa Jacquemot,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-15T05:00:00+00:00,Sara Sorribes Tormo,Elsa Jacquemot,0.516,,0.484,2026-12-13T20:19:30.818414+00:00,,
-Tennis|2026-12-15|Alice Tubello|Jil Teichmann,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-15T05:00:00+00:00,Alice Tubello,Jil Teichmann,0.5812,,0.4188,2026-12-13T20:19:30.818414+00:00,,
-Foot|CDR|2026-12-15|Zamora CF|Real Betis,Foot,Copa del Rey,2026-12-15T18:00:00+00:00,Zamora CF,Real Betis,0.37,0.4364,0.1936,2026-12-14T06:12:34.344813+00:00,,
-Foot|CDR|2026-12-15|CE Europa|Málaga,Foot,Copa del Rey,2026-12-15T18:00:00+00:00,CE Europa,Málaga,0.6817,0.1093,0.209,2026-12-14T06:12:34.344813+00:00,,
+Tennis|2026-12-15|Alice Tubello|Jil Teichmann,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-15T05:00:00+00:00,Alice Tubello,Jil Teichmann,0.5812,,0.4188,2026-12-13T20:19:30.818414+00:00,A,
+Foot|CDR|2026-12-15|Zamora CF|Real Betis,Foot,Copa del Rey,2026-12-15T18:00:00+00:00,Zamora CF,Real Betis,0.37,0.4364,0.1936,2026-12-14T06:12:34.344813+00:00,B,0-3
+Foot|CDR|2026-12-15|CE Europa|Málaga,Foot,Copa del Rey,2026-12-15T18:00:00+00:00,CE Europa,Málaga,0.6817,0.1093,0.209,2026-12-14T06:12:34.344813+00:00,A,1-0
 Foot|E2|2026-12-15|Barnsley|Milton Keynes Dons,Foot,League One,2026-12-15T19:45:00+00:00,Barnsley,Milton Keynes Dons,0.2889,0.2165,0.4946,2026-12-14T14:32:39.249195+00:00,,
 Foot|E2|2026-12-15|Doncaster|Oxford,Foot,League One,2026-12-15T19:45:00+00:00,Doncaster,Oxford,0.1801,0.2212,0.5987,2026-12-14T14:32:39.249195+00:00,,
 Foot|E2|2026-12-15|Peterboro|Notts County,Foot,League One,2026-12-15T19:45:00+00:00,Peterboro,Notts County,0.3391,0.3195,0.3414,2026-12-14T14:32:39.249195+00:00,,
 Foot|E3|2026-12-15|Colchester|Port Vale,Foot,League Two,2026-12-15T19:45:00+00:00,Colchester,Port Vale,0.369,0.2959,0.3351,2026-12-14T14:32:39.249195+00:00,,
 Foot|SC1|2026-12-15|Dunfermline|Morton,Foot,Scottish Championship,2026-12-15T19:45:00+00:00,Dunfermline,Morton,0.5724,0.2798,0.1478,2026-12-14T14:32:39.249195+00:00,,
-Foot|EFL|2026-12-15|Manchester City|Bradford City,Foot,Carabao Cup,2026-12-15T20:00:00+00:00,Manchester City,Bradford City,0.9027,0.0628,0.0346,2026-12-14T14:32:39.249195+00:00,,
-Foot|CDR|2026-12-15|Real Zaragoza|Barcelona,Foot,Copa del Rey,2026-12-15T20:00:00+00:00,Real Zaragoza,Barcelona,0.0531,0.0697,0.8773,2026-12-14T14:32:39.249195+00:00,,
-Foot|CDR|2026-12-15|FC Cartagena|Sevilla,Foot,Copa del Rey,2026-12-15T20:00:00+00:00,FC Cartagena,Sevilla,0.1089,0.119,0.7721,2026-12-14T14:32:39.249195+00:00,,
-Foot|CDR|2026-12-15|Antequera CF|Villarreal,Foot,Copa del Rey,2026-12-15T20:00:00+00:00,Antequera CF,Villarreal,0.1639,0.1757,0.6604,2026-12-14T14:32:39.249195+00:00,,
-Foot|CIT|2026-12-15|Bologna|Palermo,Foot,Coppa Italia,2026-12-15T20:00:00+00:00,Bologna,Palermo,0.6459,0.1776,0.1765,2026-12-14T14:32:39.249195+00:00,,
+Foot|EFL|2026-12-15|Manchester City|Bradford City,Foot,Carabao Cup,2026-12-15T20:00:00+00:00,Manchester City,Bradford City,0.9027,0.0628,0.0346,2026-12-14T14:32:39.249195+00:00,A,5-0
+Foot|CDR|2026-12-15|Real Zaragoza|Barcelona,Foot,Copa del Rey,2026-12-15T20:00:00+00:00,Real Zaragoza,Barcelona,0.0531,0.0697,0.8773,2026-12-14T14:32:39.249195+00:00,B,0-3
+Foot|CDR|2026-12-15|FC Cartagena|Sevilla,Foot,Copa del Rey,2026-12-15T20:00:00+00:00,FC Cartagena,Sevilla,0.1089,0.119,0.7721,2026-12-14T14:32:39.249195+00:00,N,1-1
+Foot|CDR|2026-12-15|Antequera CF|Villarreal,Foot,Copa del Rey,2026-12-15T20:00:00+00:00,Antequera CF,Villarreal,0.1639,0.1757,0.6604,2026-12-14T14:32:39.249195+00:00,N,1-1
+Foot|CIT|2026-12-15|Bologna|Palermo,Foot,Coppa Italia,2026-12-15T20:00:00+00:00,Bologna,Palermo,0.6459,0.1776,0.1765,2026-12-14T14:32:39.249195+00:00,N,1-1
 NBA|2026-12-16|Cleveland Cavaliers|San Antonio Spurs,NBA,NBA,2026-12-16T01:00:00+00:00,Cleveland Cavaliers,San Antonio Spurs,0.3265,,0.6735,2026-12-14T14:32:39.249195+00:00,,
 NBA|2026-12-16|Portland Trail Blazers|Denver Nuggets,NBA,NBA,2026-12-16T04:00:00+00:00,Portland Trail Blazers,Denver Nuggets,0.5867,,0.4133,2026-12-14T23:17:50.379200+00:00,,
 Tennis|2026-12-16|Sara Sorribes Tormo|Elsa Jacquemot,Tennis,WTA · Open BLS de Limoges · 1er tour,2026-12-16T05:00:00+00:00,Sara Sorribes Tormo,Elsa Jacquemot,0.5225,,0.4775,2026-12-14T23:17:50.379200+00:00,,
@@ -1805,3 +1805,14 @@ NBA|2026-12-17|Boston Celtics|Washington Wizards,NBA,NBA,2026-12-17T00:00:00+00:
 NBA|2026-12-17|Charlotte Hornets|LA Clippers,NBA,NBA,2026-12-17T00:00:00+00:00,Charlotte Hornets,LA Clippers,0.531,,0.469,2026-12-15T12:15:16.381050+00:00,,
 NBA|2026-12-17|Orlando Magic|Cleveland Cavaliers,NBA,NBA,2026-12-17T00:00:00+00:00,Orlando Magic,Cleveland Cavaliers,0.6234,,0.3766,2026-12-15T12:15:16.381050+00:00,,
 NBA|2026-12-17|Indiana Pacers|Golden State Warriors,NBA,NBA,2026-12-17T00:00:00+00:00,Indiana Pacers,Golden State Warriors,0.5501,,0.4499,2026-12-15T12:15:16.381050+00:00,,
+NBA|2026-12-17|Toronto Raptors|San Antonio Spurs,NBA,NBA,2026-12-17T00:30:00+00:00,Toronto Raptors,San Antonio Spurs,0.4549,,0.5451,2026-12-16T01:32:02.052852+00:00,,
+NBA|2026-12-17|Brooklyn Nets|Dallas Mavericks,NBA,NBA,2026-12-17T00:30:00+00:00,Brooklyn Nets,Dallas Mavericks,0.4329,,0.5671,2026-12-16T01:32:02.052852+00:00,,
+NBA|2026-12-17|Oklahoma City Thunder|Sacramento Kings,NBA,NBA,2026-12-17T01:00:00+00:00,Oklahoma City Thunder,Sacramento Kings,0.8375,,0.1625,2026-12-16T01:32:02.052852+00:00,,
+NBA|2026-12-17|New Orleans Pelicans|New York Knicks,NBA,NBA,2026-12-17T01:00:00+00:00,New Orleans Pelicans,New York Knicks,0.363,,0.637,2026-12-16T01:32:02.052852+00:00,,
+NBA|2026-12-17|Memphis Grizzlies|Miami Heat,NBA,NBA,2026-12-17T01:00:00+00:00,Memphis Grizzlies,Miami Heat,0.5546,,0.4454,2026-12-16T01:32:02.052852+00:00,,
+NBA|2026-12-17|Chicago Bulls|Utah Jazz,NBA,NBA,2026-12-17T01:00:00+00:00,Chicago Bulls,Utah Jazz,0.5945,,0.4055,2026-12-16T01:32:02.052852+00:00,,
+NBA|2026-12-17|Houston Rockets|Milwaukee Bucks,NBA,NBA,2026-12-17T01:30:00+00:00,Houston Rockets,Milwaukee Bucks,0.8891,,0.1109,2026-12-16T01:32:02.052852+00:00,,
+NBA|2026-12-17|Minnesota Timberwolves|Los Angeles Lakers,NBA,NBA,2026-12-17T02:30:00+00:00,Minnesota Timberwolves,Los Angeles Lakers,0.6062,,0.3938,2026-12-16T01:32:02.052852+00:00,,
+Tennis|2026-12-16|Greet Minnen|Maria Timofeeva,Tennis,WTA · Open BLS de Limoges · 2e tour,2026-12-16T18:00:00+00:00,Greet Minnen,Maria Timofeeva,0.3351,,0.6649,2026-12-16T01:32:02.052852+00:00,,
+Tennis|2026-12-17|Joanna Garland|Ekaterine Gorgodze,Tennis,WTA · Open BLS de Limoges · 2e tour,2026-12-17T05:00:00+00:00,Joanna Garland,Ekaterine Gorgodze,0.6891,,0.3109,2026-12-16T01:32:02.052852+00:00,,
+Tennis|2026-12-17|Ekaterina Alexandrova|Mia Ristic,Tennis,WTA · Open BLS de Limoges · 2e tour,2026-12-17T05:00:00+00:00,Ekaterina Alexandrova,Mia Ristic,0.8068,,0.1932,2026-12-16T01:32:02.052852+00:00,,
