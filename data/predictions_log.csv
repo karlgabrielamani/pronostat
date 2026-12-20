@@ -1981,7 +1981,7 @@ Foot|G1|2026-12-19|Volos NFC|Levadeiakos,Foot,Super League Grèce,2026-12-19T15:
 Foot|G1|2026-12-19|Asteras Tripolis|PAOK,Foot,Super League Grèce,2026-12-19T17:30:00+00:00,Asteras Tripolis,PAOK,0.1122,0.2388,0.6489,2026-12-18T11:37:24.078597+00:00,,
 Foot|G1|2026-12-19|Kifisia|Atromitos,Foot,Super League Grèce,2026-12-19T18:00:00+00:00,Kifisia,Atromitos,0.4237,0.3016,0.2748,2026-12-18T11:37:24.078597+00:00,,
 Foot|N2|2026-12-19|VVV-Venlo|Jong FC Utrecht,Foot,Eerste Divisie,2026-12-19T15:30:00+00:00,VVV-Venlo,Jong FC Utrecht,0.5666,0.1877,0.2457,2026-12-18T11:37:24.078597+00:00,B,2-3
-Foot|N2|2026-12-19|Almere City|Vitesse,Foot,Eerste Divisie,2026-12-19T19:00:00+00:00,Almere City,Vitesse,0.5886,0.1896,0.2218,2026-12-18T11:37:24.078597+00:00,,
+Foot|N2|2026-12-19|Almere City|Vitesse,Foot,Eerste Divisie,2026-12-19T19:00:00+00:00,Almere City,Vitesse,0.5886,0.1896,0.2218,2026-12-18T11:37:24.078597+00:00,B,0-1
 Foot|CDF|2026-12-19|Les Ulis|St-Ouen L'Aumone,Foot,Coupe de France,2026-12-19T12:00:00+00:00,Les Ulis,St-Ouen L'Aumone,0.3845,0.2965,0.319,2026-12-18T11:37:24.078597+00:00,A,1-0
 Foot|CDF|2026-12-19|Saint-Pryvé Saint Hilaire|Orléans,Foot,Coupe de France,2026-12-19T14:30:00+00:00,Saint-Pryvé Saint Hilaire,Orléans,0.4482,0.2392,0.3126,2026-12-18T11:37:24.078597+00:00,N,1-1
 Foot|CDF|2026-12-19|FC Limonest|Annecy,Foot,Coupe de France,2026-12-19T14:30:00+00:00,FC Limonest,Annecy,0.4969,0.2116,0.2916,2026-12-18T11:37:24.078597+00:00,N,1-1
@@ -1993,7 +1993,7 @@ Foot|CDF|2026-12-19|Union Cosnoise|AJ Auxerre,Foot,Coupe de France,2026-12-19T17
 Foot|CDF|2026-12-19|Chateaubriant|Brest,Foot,Coupe de France,2026-12-19T17:00:00+00:00,Chateaubriant,Brest,0.2853,0.2298,0.4849,2026-12-18T11:37:24.078597+00:00,B,0-1
 Foot|CDF|2026-12-19|Racing Club de France|Le Havre AC,Foot,Coupe de France,2026-12-19T17:00:00+00:00,Racing Club de France,Le Havre AC,0.3917,0.2275,0.3808,2026-12-18T11:37:24.078597+00:00,B,1-2
 Foot|CDF|2026-12-19|St Paul en Jarez|Troyes,Foot,Coupe de France,2026-12-19T17:00:00+00:00,St Paul en Jarez,Troyes,0.2898,0.2436,0.4666,2026-12-18T11:37:24.078597+00:00,B,0-7
-Foot|CDF|2026-12-19|Saint-Pierre Milizac|Paris Saint-Germain,Foot,Coupe de France,2026-12-19T20:00:00+00:00,Saint-Pierre Milizac,Paris Saint-Germain,0.0178,0.0378,0.9444,2026-12-18T11:37:24.078597+00:00,,
+Foot|CDF|2026-12-19|Saint-Pierre Milizac|Paris Saint-Germain,Foot,Coupe de France,2026-12-19T20:00:00+00:00,Saint-Pierre Milizac,Paris Saint-Germain,0.0178,0.0378,0.9444,2026-12-18T11:37:24.078597+00:00,B,0-6
 NBA|2026-12-19|Charlotte Hornets|Portland Trail Blazers,NBA,NBA,2026-12-19T23:00:00+00:00,Charlotte Hornets,Portland Trail Blazers,0.4088,,0.5912,2026-12-18T11:37:24.078597+00:00,,
 Foot|N1|2026-12-20|Nijmegen|Den Haag,Foot,Eredivisie,2026-12-20T11:15:00+00:00,Nijmegen,Den Haag,0.66,0.1892,0.1508,2026-12-19T10:59:35.993687+00:00,,
 Foot|N1|2026-12-20|Cambuur|Groningen,Foot,Eredivisie,2026-12-20T13:30:00+00:00,Cambuur,Groningen,0.4323,0.1997,0.368,2026-12-19T10:59:35.993687+00:00,,
@@ -2072,3 +2072,10 @@ NBA|2026-12-21|Atlanta Hawks|Oklahoma City Thunder,NBA,NBA,2026-12-21T00:00:00+0
 NBA|2026-12-21|Milwaukee Bucks|Golden State Warriors,NBA,NBA,2026-12-21T01:00:00+00:00,Milwaukee Bucks,Golden State Warriors,0.3519,,0.6481,2026-12-19T19:20:56.254807+00:00,,
 NBA|2026-12-21|Boston Celtics|Detroit Pistons,NBA,NBA,2026-12-21T01:00:00+00:00,Boston Celtics,Detroit Pistons,0.6946,,0.3054,2026-12-19T19:20:56.254807+00:00,,
 NBA|2026-12-21|LA Clippers|Indiana Pacers,NBA,NBA,2026-12-21T03:00:00+00:00,LA Clippers,Indiana Pacers,0.4238,,0.5762,2026-12-19T19:20:56.254807+00:00,,
+Foot|E0|2026-12-21|Chelsea|Aston Villa,Foot,Premier League,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,0.4168,0.246,0.3371,2026-12-20T11:06:19.889760+00:00,,
+Foot|SP1|2026-12-21|Ath Bilbao|Betis,Foot,La Liga,2026-12-21T20:00:00+00:00,Ath Bilbao,Betis,0.4024,0.269,0.3286,2026-12-20T11:06:19.889760+00:00,,
+Foot|P1|2026-12-21|Rio Ave|Benfica,Foot,Liga Portugal,2026-12-21T18:45:00+00:00,Rio Ave,Benfica,0.0636,0.1114,0.825,2026-12-20T11:06:19.889760+00:00,,
+Foot|P1|2026-12-21|Famalicao|Porto,Foot,Liga Portugal,2026-12-21T20:45:00+00:00,Famalicao,Porto,0.187,0.2473,0.5657,2026-12-20T11:06:19.889760+00:00,,
+Foot|SP2|2026-12-21|Celta B|Eldense,Foot,Segunda,2026-12-21T19:30:00+00:00,Celta B,Eldense,0.4613,0.2357,0.303,2026-12-20T11:06:19.889760+00:00,,
+Foot|T1|2026-12-21|Trabzonspor|Kocaelispor,Foot,Süper Lig,2026-12-21T17:00:00+00:00,Trabzonspor,Kocaelispor,0.5666,0.2832,0.1502,2026-12-20T11:06:19.889760+00:00,,
+Tennis|2026-12-20|Ekaterina Alexandrova|Joanna Garland,Tennis,WTA · Open BLS de Limoges · Finale,2026-12-20T14:30:00+00:00,Ekaterina Alexandrova,Joanna Garland,0.6451,,0.3549,2026-12-20T11:06:19.889760+00:00,,
