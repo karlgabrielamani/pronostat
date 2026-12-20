@@ -1994,7 +1994,7 @@ Foot|CDF|2026-12-19|Chateaubriant|Brest,Foot,Coupe de France,2026-12-19T17:00:00
 Foot|CDF|2026-12-19|Racing Club de France|Le Havre AC,Foot,Coupe de France,2026-12-19T17:00:00+00:00,Racing Club de France,Le Havre AC,0.3917,0.2275,0.3808,2026-12-18T11:37:24.078597+00:00,B,1-2
 Foot|CDF|2026-12-19|St Paul en Jarez|Troyes,Foot,Coupe de France,2026-12-19T17:00:00+00:00,St Paul en Jarez,Troyes,0.2898,0.2436,0.4666,2026-12-18T11:37:24.078597+00:00,B,0-7
 Foot|CDF|2026-12-19|Saint-Pierre Milizac|Paris Saint-Germain,Foot,Coupe de France,2026-12-19T20:00:00+00:00,Saint-Pierre Milizac,Paris Saint-Germain,0.0178,0.0378,0.9444,2026-12-18T11:37:24.078597+00:00,B,0-6
-NBA|2026-12-19|Charlotte Hornets|Portland Trail Blazers,NBA,NBA,2026-12-19T23:00:00+00:00,Charlotte Hornets,Portland Trail Blazers,0.4088,,0.5912,2026-12-18T11:37:24.078597+00:00,,
+NBA|2026-12-19|Charlotte Hornets|Portland Trail Blazers,NBA,NBA,2026-12-19T23:00:00+00:00,Charlotte Hornets,Portland Trail Blazers,0.4088,,0.5912,2026-12-18T11:37:24.078597+00:00,B,108-119
 Foot|N1|2026-12-20|Nijmegen|Den Haag,Foot,Eredivisie,2026-12-20T11:15:00+00:00,Nijmegen,Den Haag,0.66,0.1892,0.1508,2026-12-19T10:59:35.993687+00:00,,
 Foot|N1|2026-12-20|Cambuur|Groningen,Foot,Eredivisie,2026-12-20T13:30:00+00:00,Cambuur,Groningen,0.4323,0.1997,0.368,2026-12-19T10:59:35.993687+00:00,,
 Foot|N1|2026-12-20|Feyenoord|Twente,Foot,Eredivisie,2026-12-20T13:30:00+00:00,Feyenoord,Twente,0.4118,0.2394,0.3488,2026-12-19T10:59:35.993687+00:00,,
@@ -2046,20 +2046,20 @@ Foot|G1|2026-12-20|Olympiakos|Panetolikos,Foot,Super League Grèce,2026-12-20T15
 Foot|G1|2026-12-20|Panathinaikos|Iraklis,Foot,Super League Grèce,2026-12-20T15:30:00+00:00,Panathinaikos,Iraklis,0.7768,0.165,0.0581,2026-12-19T10:59:35.993687+00:00,,
 Foot|G1|2026-12-20|OFI Crete|Kalamata,Foot,Super League Grèce,2026-12-20T16:30:00+00:00,OFI Crete,Kalamata,0.4668,0.2619,0.2713,2026-12-19T10:59:35.993687+00:00,,
 Foot|G1|2026-12-20|Aris|AEK,Foot,Super League Grèce,2026-12-20T17:30:00+00:00,Aris,AEK,0.1376,0.2988,0.5636,2026-12-19T10:59:35.993687+00:00,,
-Foot|CDF|2026-12-20|Valenciennes|Lille,Foot,Coupe de France,2026-12-20T13:45:00+00:00,Valenciennes,Lille,0.1397,0.1846,0.6757,2026-12-19T10:59:35.993687+00:00,,
-Foot|CDF|2026-12-20|Paris FC|Sochaux,Foot,Coupe de France,2026-12-20T13:45:00+00:00,Paris FC,Sochaux,0.7761,0.1578,0.0661,2026-12-19T10:59:35.993687+00:00,,
-Foot|CDF|2026-12-20|Sablé FC|Stade Rennais,Foot,Coupe de France,2026-12-20T13:45:00+00:00,Sablé FC,Stade Rennais,0.3143,0.1651,0.5206,2026-12-19T10:59:35.993687+00:00,,
-Foot|CDF|2026-12-20|Lyon|AS Nancy Lorraine,Foot,Coupe de France,2026-12-20T13:45:00+00:00,Lyon,AS Nancy Lorraine,0.8007,0.1201,0.0792,2026-12-19T10:59:35.993687+00:00,,
-Foot|CDF|2026-12-20|Castanet|Marseille,Foot,Coupe de France,2026-12-20T13:45:00+00:00,Castanet,Marseille,0.1017,0.1615,0.7367,2026-12-19T10:59:35.993687+00:00,,
-Foot|CDF|2026-12-20|Pays de Saint-Omer|Racing Besancon,Foot,Coupe de France,2026-12-20T16:30:00+00:00,Pays de Saint-Omer,Racing Besancon,0.3415,0.2579,0.4006,2026-12-19T10:59:35.993687+00:00,,
-Foot|CDF|2026-12-20|FC Fleury 91|Concarneau,Foot,Coupe de France,2026-12-20T16:30:00+00:00,FC Fleury 91,Concarneau,0.383,0.1938,0.4232,2026-12-19T10:59:35.993687+00:00,,
-Foot|CDF|2026-12-20|Bressuire|Anglet Genets,Foot,Coupe de France,2026-12-20T16:30:00+00:00,Bressuire,Anglet Genets,0.4323,0.2291,0.3386,2026-12-19T10:59:35.993687+00:00,,
-Foot|CDF|2026-12-20|Riviera|AS Monaco,Foot,Coupe de France,2026-12-20T16:30:00+00:00,Riviera,AS Monaco,0.1686,0.1522,0.6792,2026-12-19T10:59:35.993687+00:00,,
-Foot|CDF|2026-12-20|US Marseille Endoume|Bourg-Peronnas,Foot,Coupe de France,2026-12-20T16:30:00+00:00,US Marseille Endoume,Bourg-Peronnas,0.3081,0.2184,0.4735,2026-12-19T10:59:35.993687+00:00,,
+Foot|CDF|2026-12-20|Valenciennes|Lille,Foot,Coupe de France,2026-12-20T13:45:00+00:00,Valenciennes,Lille,0.1397,0.1846,0.6757,2026-12-19T10:59:35.993687+00:00,B,1-3
+Foot|CDF|2026-12-20|Paris FC|Sochaux,Foot,Coupe de France,2026-12-20T13:45:00+00:00,Paris FC,Sochaux,0.7761,0.1578,0.0661,2026-12-19T10:59:35.993687+00:00,B,2-3
+Foot|CDF|2026-12-20|Sablé FC|Stade Rennais,Foot,Coupe de France,2026-12-20T13:45:00+00:00,Sablé FC,Stade Rennais,0.3143,0.1651,0.5206,2026-12-19T10:59:35.993687+00:00,B,0-6
+Foot|CDF|2026-12-20|Lyon|AS Nancy Lorraine,Foot,Coupe de France,2026-12-20T13:45:00+00:00,Lyon,AS Nancy Lorraine,0.8007,0.1201,0.0792,2026-12-19T10:59:35.993687+00:00,N,2-2
+Foot|CDF|2026-12-20|Castanet|Marseille,Foot,Coupe de France,2026-12-20T13:45:00+00:00,Castanet,Marseille,0.1017,0.1615,0.7367,2026-12-19T10:59:35.993687+00:00,B,0-5
+Foot|CDF|2026-12-20|Pays de Saint-Omer|Racing Besancon,Foot,Coupe de France,2026-12-20T16:30:00+00:00,Pays de Saint-Omer,Racing Besancon,0.3415,0.2579,0.4006,2026-12-19T10:59:35.993687+00:00,B,1-3
+Foot|CDF|2026-12-20|FC Fleury 91|Concarneau,Foot,Coupe de France,2026-12-20T16:30:00+00:00,FC Fleury 91,Concarneau,0.383,0.1938,0.4232,2026-12-19T10:59:35.993687+00:00,B,1-2
+Foot|CDF|2026-12-20|Bressuire|Anglet Genets,Foot,Coupe de France,2026-12-20T16:30:00+00:00,Bressuire,Anglet Genets,0.4323,0.2291,0.3386,2026-12-19T10:59:35.993687+00:00,B,2-3
+Foot|CDF|2026-12-20|Riviera|AS Monaco,Foot,Coupe de France,2026-12-20T16:30:00+00:00,Riviera,AS Monaco,0.1686,0.1522,0.6792,2026-12-19T10:59:35.993687+00:00,B,0-6
+Foot|CDF|2026-12-20|US Marseille Endoume|Bourg-Peronnas,Foot,Coupe de France,2026-12-20T16:30:00+00:00,US Marseille Endoume,Bourg-Peronnas,0.3081,0.2184,0.4735,2026-12-19T10:59:35.993687+00:00,A,1-0
 Foot|CDF|2026-12-20|Lens|Reipertswiller,Foot,Coupe de France,2026-12-20T20:00:00+00:00,Lens,Reipertswiller,0.7673,0.1275,0.1051,2026-12-19T10:59:35.993687+00:00,,
-NBA|2026-12-20|Atlanta Hawks|Orlando Magic,NBA,NBA,2026-12-20T00:00:00+00:00,Atlanta Hawks,Orlando Magic,0.58,,0.42,2026-12-19T10:59:35.993687+00:00,,
-NBA|2026-12-20|Dallas Mavericks|Chicago Bulls,NBA,NBA,2026-12-20T01:00:00+00:00,Dallas Mavericks,Chicago Bulls,0.5106,,0.4894,2026-12-19T10:59:35.993687+00:00,,
-NBA|2026-12-20|Denver Nuggets|Los Angeles Lakers,NBA,NBA,2026-12-20T02:00:00+00:00,Denver Nuggets,Los Angeles Lakers,0.4215,,0.5785,2026-12-19T10:59:35.993687+00:00,,
+NBA|2026-12-20|Atlanta Hawks|Orlando Magic,NBA,NBA,2026-12-20T00:00:00+00:00,Atlanta Hawks,Orlando Magic,0.58,,0.42,2026-12-19T10:59:35.993687+00:00,A,99-91
+NBA|2026-12-20|Dallas Mavericks|Chicago Bulls,NBA,NBA,2026-12-20T01:00:00+00:00,Dallas Mavericks,Chicago Bulls,0.5106,,0.4894,2026-12-19T10:59:35.993687+00:00,A,128-107
+NBA|2026-12-20|Denver Nuggets|Los Angeles Lakers,NBA,NBA,2026-12-20T02:00:00+00:00,Denver Nuggets,Los Angeles Lakers,0.4215,,0.5785,2026-12-19T10:59:35.993687+00:00,B,106-114
 NBA|2026-12-20|Brooklyn Nets|Washington Wizards,NBA,NBA,2026-12-20T20:00:00+00:00,Brooklyn Nets,Washington Wizards,0.6682,,0.3318,2026-12-19T10:59:35.993687+00:00,,
 NBA|2026-12-20|Toronto Raptors|Houston Rockets,NBA,NBA,2026-12-20T20:30:00+00:00,Toronto Raptors,Houston Rockets,0.3142,,0.6858,2026-12-19T10:59:35.993687+00:00,,
 NBA|2026-12-20|Memphis Grizzlies|Phoenix Suns,NBA,NBA,2026-12-20T21:00:00+00:00,Memphis Grizzlies,Phoenix Suns,0.7556,,0.2444,2026-12-19T10:59:35.993687+00:00,,
@@ -2078,4 +2078,14 @@ Foot|P1|2026-12-21|Rio Ave|Benfica,Foot,Liga Portugal,2026-12-21T18:45:00+00:00,
 Foot|P1|2026-12-21|Famalicao|Porto,Foot,Liga Portugal,2026-12-21T20:45:00+00:00,Famalicao,Porto,0.187,0.2473,0.5657,2026-12-20T11:06:19.889760+00:00,,
 Foot|SP2|2026-12-21|Celta B|Eldense,Foot,Segunda,2026-12-21T19:30:00+00:00,Celta B,Eldense,0.4613,0.2357,0.303,2026-12-20T11:06:19.889760+00:00,,
 Foot|T1|2026-12-21|Trabzonspor|Kocaelispor,Foot,Süper Lig,2026-12-21T17:00:00+00:00,Trabzonspor,Kocaelispor,0.5666,0.2832,0.1502,2026-12-20T11:06:19.889760+00:00,,
-Tennis|2026-12-20|Ekaterina Alexandrova|Joanna Garland,Tennis,WTA · Open BLS de Limoges · Finale,2026-12-20T14:30:00+00:00,Ekaterina Alexandrova,Joanna Garland,0.6451,,0.3549,2026-12-20T11:06:19.889760+00:00,,
+Tennis|2026-12-20|Ekaterina Alexandrova|Joanna Garland,Tennis,WTA · Open BLS de Limoges · Finale,2026-12-20T14:30:00+00:00,Ekaterina Alexandrova,Joanna Garland,0.6451,,0.3549,2026-12-20T11:06:19.889760+00:00,A,
+NBA|2026-12-22|Orlando Magic|Sacramento Kings,NBA,NBA,2026-12-22T00:00:00+00:00,Orlando Magic,Sacramento Kings,0.8122,,0.1878,2026-12-20T19:37:40.949746+00:00,,
+NBA|2026-12-22|Cleveland Cavaliers|New York Knicks,NBA,NBA,2026-12-22T00:00:00+00:00,Cleveland Cavaliers,New York Knicks,0.4424,,0.5576,2026-12-20T19:37:40.949746+00:00,,
+NBA|2026-12-22|Charlotte Hornets|Philadelphia 76ers,NBA,NBA,2026-12-22T00:00:00+00:00,Charlotte Hornets,Philadelphia 76ers,0.6024,,0.3976,2026-12-20T19:37:40.949746+00:00,,
+NBA|2026-12-22|Brooklyn Nets|Portland Trail Blazers,NBA,NBA,2026-12-22T00:30:00+00:00,Brooklyn Nets,Portland Trail Blazers,0.4003,,0.5997,2026-12-20T19:37:40.949746+00:00,,
+NBA|2026-12-22|Miami Heat|Chicago Bulls,NBA,NBA,2026-12-22T00:30:00+00:00,Miami Heat,Chicago Bulls,0.6664,,0.3336,2026-12-20T19:37:40.949746+00:00,,
+NBA|2026-12-22|New Orleans Pelicans|Memphis Grizzlies,NBA,NBA,2026-12-22T01:00:00+00:00,New Orleans Pelicans,Memphis Grizzlies,0.325,,0.675,2026-12-20T19:37:40.949746+00:00,,
+NBA|2026-12-22|Minnesota Timberwolves|Phoenix Suns,NBA,NBA,2026-12-22T01:00:00+00:00,Minnesota Timberwolves,Phoenix Suns,0.7576,,0.2424,2026-12-20T19:37:40.949746+00:00,,
+NBA|2026-12-22|San Antonio Spurs|Milwaukee Bucks,NBA,NBA,2026-12-22T01:00:00+00:00,San Antonio Spurs,Milwaukee Bucks,0.8997,,0.1003,2026-12-20T19:37:40.949746+00:00,,
+NBA|2026-12-22|Los Angeles Lakers|Indiana Pacers,NBA,NBA,2026-12-22T03:00:00+00:00,Los Angeles Lakers,Indiana Pacers,0.6631,,0.3369,2026-12-20T19:37:40.949746+00:00,,
+NBA|2026-12-22|LA Clippers|Denver Nuggets,NBA,NBA,2026-12-22T03:30:00+00:00,LA Clippers,Denver Nuggets,0.4603,,0.5397,2026-12-20T19:37:40.949746+00:00,,
