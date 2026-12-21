@@ -2060,18 +2060,18 @@ Foot|CDF|2026-12-20|Lens|Reipertswiller,Foot,Coupe de France,2026-12-20T20:00:00
 NBA|2026-12-20|Atlanta Hawks|Orlando Magic,NBA,NBA,2026-12-20T00:00:00+00:00,Atlanta Hawks,Orlando Magic,0.58,,0.42,2026-12-19T10:59:35.993687+00:00,A,99-91
 NBA|2026-12-20|Dallas Mavericks|Chicago Bulls,NBA,NBA,2026-12-20T01:00:00+00:00,Dallas Mavericks,Chicago Bulls,0.5106,,0.4894,2026-12-19T10:59:35.993687+00:00,A,128-107
 NBA|2026-12-20|Denver Nuggets|Los Angeles Lakers,NBA,NBA,2026-12-20T02:00:00+00:00,Denver Nuggets,Los Angeles Lakers,0.4215,,0.5785,2026-12-19T10:59:35.993687+00:00,B,106-114
-NBA|2026-12-20|Brooklyn Nets|Washington Wizards,NBA,NBA,2026-12-20T20:00:00+00:00,Brooklyn Nets,Washington Wizards,0.6682,,0.3318,2026-12-19T10:59:35.993687+00:00,,
-NBA|2026-12-20|Toronto Raptors|Houston Rockets,NBA,NBA,2026-12-20T20:30:00+00:00,Toronto Raptors,Houston Rockets,0.3142,,0.6858,2026-12-19T10:59:35.993687+00:00,,
-NBA|2026-12-20|Memphis Grizzlies|Phoenix Suns,NBA,NBA,2026-12-20T21:00:00+00:00,Memphis Grizzlies,Phoenix Suns,0.7556,,0.2444,2026-12-19T10:59:35.993687+00:00,,
+NBA|2026-12-20|Brooklyn Nets|Washington Wizards,NBA,NBA,2026-12-20T20:00:00+00:00,Brooklyn Nets,Washington Wizards,0.6682,,0.3318,2026-12-19T10:59:35.993687+00:00,A,105-102
+NBA|2026-12-20|Toronto Raptors|Houston Rockets,NBA,NBA,2026-12-20T20:30:00+00:00,Toronto Raptors,Houston Rockets,0.3142,,0.6858,2026-12-19T10:59:35.993687+00:00,A,108-106
+NBA|2026-12-20|Memphis Grizzlies|Phoenix Suns,NBA,NBA,2026-12-20T21:00:00+00:00,Memphis Grizzlies,Phoenix Suns,0.7556,,0.2444,2026-12-19T10:59:35.993687+00:00,B,96-105
 Tennis|2026-12-19|Ekaterina Alexandrova|Zhang Shuai,Tennis,WTA · Open BLS de Limoges · Demi-finale,2026-12-19T15:30:00+00:00,Ekaterina Alexandrova,Zhang Shuai,0.6717,,0.3283,2026-12-19T10:59:35.993687+00:00,A,
 Tennis|2026-12-19|Joanna Garland|Greet Minnen,Tennis,WTA · Open BLS de Limoges · Demi-finale,2026-12-19T17:30:00+00:00,Joanna Garland,Greet Minnen,0.5319,,0.4681,2026-12-19T10:59:35.993687+00:00,A,
-NBA|2026-12-20|Miami Heat|Sacramento Kings,NBA,NBA,2026-12-20T23:00:00+00:00,Miami Heat,Sacramento Kings,0.8207,,0.1793,2026-12-19T19:20:56.254807+00:00,,
-NBA|2026-12-20|Cleveland Cavaliers|Utah Jazz,NBA,NBA,2026-12-20T23:00:00+00:00,Cleveland Cavaliers,Utah Jazz,0.626,,0.374,2026-12-19T19:20:56.254807+00:00,,
-NBA|2026-12-21|New Orleans Pelicans|San Antonio Spurs,NBA,NBA,2026-12-21T00:00:00+00:00,New Orleans Pelicans,San Antonio Spurs,0.2252,,0.7748,2026-12-19T19:20:56.254807+00:00,,
-NBA|2026-12-21|Atlanta Hawks|Oklahoma City Thunder,NBA,NBA,2026-12-21T00:00:00+00:00,Atlanta Hawks,Oklahoma City Thunder,0.5516,,0.4484,2026-12-19T19:20:56.254807+00:00,,
-NBA|2026-12-21|Milwaukee Bucks|Golden State Warriors,NBA,NBA,2026-12-21T01:00:00+00:00,Milwaukee Bucks,Golden State Warriors,0.3519,,0.6481,2026-12-19T19:20:56.254807+00:00,,
-NBA|2026-12-21|Boston Celtics|Detroit Pistons,NBA,NBA,2026-12-21T01:00:00+00:00,Boston Celtics,Detroit Pistons,0.6946,,0.3054,2026-12-19T19:20:56.254807+00:00,,
-NBA|2026-12-21|LA Clippers|Indiana Pacers,NBA,NBA,2026-12-21T03:00:00+00:00,LA Clippers,Indiana Pacers,0.4238,,0.5762,2026-12-19T19:20:56.254807+00:00,,
+NBA|2026-12-20|Miami Heat|Sacramento Kings,NBA,NBA,2026-12-20T23:00:00+00:00,Miami Heat,Sacramento Kings,0.8207,,0.1793,2026-12-19T19:20:56.254807+00:00,A,119-107
+NBA|2026-12-20|Cleveland Cavaliers|Utah Jazz,NBA,NBA,2026-12-20T23:00:00+00:00,Cleveland Cavaliers,Utah Jazz,0.626,,0.374,2026-12-19T19:20:56.254807+00:00,A,119-115
+NBA|2026-12-21|New Orleans Pelicans|San Antonio Spurs,NBA,NBA,2026-12-21T00:00:00+00:00,New Orleans Pelicans,San Antonio Spurs,0.2252,,0.7748,2026-12-19T19:20:56.254807+00:00,B,96-109
+NBA|2026-12-21|Atlanta Hawks|Oklahoma City Thunder,NBA,NBA,2026-12-21T00:00:00+00:00,Atlanta Hawks,Oklahoma City Thunder,0.5516,,0.4484,2026-12-19T19:20:56.254807+00:00,B,110-120
+NBA|2026-12-21|Milwaukee Bucks|Golden State Warriors,NBA,NBA,2026-12-21T01:00:00+00:00,Milwaukee Bucks,Golden State Warriors,0.3519,,0.6481,2026-12-19T19:20:56.254807+00:00,B,101-116
+NBA|2026-12-21|Boston Celtics|Detroit Pistons,NBA,NBA,2026-12-21T01:00:00+00:00,Boston Celtics,Detroit Pistons,0.6946,,0.3054,2026-12-19T19:20:56.254807+00:00,A,118-115
+NBA|2026-12-21|LA Clippers|Indiana Pacers,NBA,NBA,2026-12-21T03:00:00+00:00,LA Clippers,Indiana Pacers,0.4238,,0.5762,2026-12-19T19:20:56.254807+00:00,B,124-132
 Foot|E0|2026-12-21|Chelsea|Aston Villa,Foot,Premier League,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,0.4168,0.246,0.3371,2026-12-20T11:06:19.889760+00:00,,
 Foot|SP1|2026-12-21|Ath Bilbao|Betis,Foot,La Liga,2026-12-21T20:00:00+00:00,Ath Bilbao,Betis,0.4024,0.269,0.3286,2026-12-20T11:06:19.889760+00:00,,
 Foot|P1|2026-12-21|Rio Ave|Benfica,Foot,Liga Portugal,2026-12-21T18:45:00+00:00,Rio Ave,Benfica,0.0636,0.1114,0.825,2026-12-20T11:06:19.889760+00:00,,
@@ -2092,3 +2092,5 @@ NBA|2026-12-22|LA Clippers|Denver Nuggets,NBA,NBA,2026-12-22T03:30:00+00:00,LA C
 Foot|P1|2026-12-22|Sp Braga|Academico Viseu,Foot,Liga Portugal,2026-12-22T18:45:00+00:00,Sp Braga,Academico Viseu,0.5509,0.2303,0.2188,2026-12-21T11:57:56.006762+00:00,,
 Foot|P1|2026-12-22|Sp Lisbon|Estoril,Foot,Liga Portugal,2026-12-22T20:45:00+00:00,Sp Lisbon,Estoril,0.8246,0.1069,0.0684,2026-12-21T11:57:56.006762+00:00,,
 Foot|E2|2026-12-22|Mansfield|Leyton Orient,Foot,League One,2026-12-22T19:45:00+00:00,Mansfield,Leyton Orient,0.3946,0.2681,0.3373,2026-12-21T11:57:56.006762+00:00,,
+NBA|2026-12-23|Washington Wizards|Toronto Raptors,NBA,NBA,2026-12-23T00:00:00+00:00,Washington Wizards,Toronto Raptors,0.5092,,0.4908,2026-12-21T13:30:07.461410+00:00,,
+NBA|2026-12-23|Oklahoma City Thunder|Detroit Pistons,NBA,NBA,2026-12-23T01:00:00+00:00,Oklahoma City Thunder,Detroit Pistons,0.4406,,0.5594,2026-12-21T13:30:07.461410+00:00,,
