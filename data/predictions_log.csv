@@ -1850,19 +1850,19 @@ Tennis|2026-12-17|Zhang Shuai|Vendula Valdmannova,Tennis,WTA · Open BLS de Limo
 Tennis|2026-12-17|Jessika Ponchet|Anna-Lena Friedsam,Tennis,WTA · Open BLS de Limoges · 2e tour,2026-12-17T13:00:00+00:00,Jessika Ponchet,Anna-Lena Friedsam,0.5233,,0.4767,2026-12-16T22:49:12.810897+00:00,A,
 Tennis|2026-12-17|Alice Tubello|Sara Sorribes Tormo,Tennis,WTA · Open BLS de Limoges · 2e tour,2026-12-17T16:00:00+00:00,Alice Tubello,Sara Sorribes Tormo,0.6179,,0.3821,2026-12-16T22:49:12.810897+00:00,A,
 Tennis|2026-12-18|Lisa Pigato|Greet Minnen,Tennis,WTA · Open BLS de Limoges · Quart de finale,2026-12-18T05:00:00+00:00,Lisa Pigato,Greet Minnen,0.4236,,0.5764,2026-12-16T22:49:12.810897+00:00,B,
-Foot|N1|2026-12-18|Telstar|Willem II,Foot,Eredivisie,2026-12-18T19:00:00+00:00,Telstar,Willem II,0.6554,0.2053,0.1393,2026-12-17T11:54:39.245759+00:00,,
-Foot|B1|2026-12-18|Antwerp|Oud-Heverlee Leuven,Foot,Jupiler Pro League,2026-12-18T19:45:00+00:00,Antwerp,Oud-Heverlee Leuven,0.4633,0.2674,0.2693,2026-12-17T11:54:39.245759+00:00,,
-Foot|I1|2026-12-18|Frosinone|Lazio,Foot,Serie A,2026-12-18T17:30:00+00:00,Frosinone,Lazio,0.4234,0.2009,0.3757,2026-12-17T11:54:39.245759+00:00,,
-Foot|I1|2026-12-18|Lecce|Inter,Foot,Serie A,2026-12-18T19:45:00+00:00,Lecce,Inter,0.0999,0.1507,0.7494,2026-12-17T11:54:39.245759+00:00,,
-Foot|D1|2026-12-18|Bayern Munich|Werder Bremen,Foot,Bundesliga,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,0.8609,0.0902,0.049,2026-12-17T11:54:39.245759+00:00,,
-Foot|E1|2026-12-18|West Brom|Sheffield United,Foot,Championship,2026-12-18T20:00:00+00:00,West Brom,Sheffield United,0.4162,0.2789,0.3049,2026-12-17T11:54:39.245759+00:00,,
-Foot|D2|2026-12-18|Nurnberg|Osnabruck,Foot,2. Bundesliga,2026-12-18T17:30:00+00:00,Nurnberg,Osnabruck,0.5955,0.2493,0.1552,2026-12-17T11:54:39.245759+00:00,,
-Foot|D2|2026-12-18|Cottbus|Holstein Kiel,Foot,2. Bundesliga,2026-12-18T17:30:00+00:00,Cottbus,Holstein Kiel,0.3407,0.2685,0.3908,2026-12-17T11:54:39.245759+00:00,,
-Foot|I2|2026-12-18|Verona|Cremonese,Foot,Serie B,2026-12-18T19:30:00+00:00,Verona,Cremonese,0.4206,0.2713,0.3082,2026-12-17T11:54:39.245759+00:00,,
-Foot|E2|2026-12-18|Cambridge|Stevenage,Foot,League One,2026-12-18T19:45:00+00:00,Cambridge,Stevenage,0.3353,0.3075,0.3572,2026-12-17T11:54:39.245759+00:00,,
-Foot|SC1|2026-12-18|Queens Park|Raith Rvs,Foot,Scottish Championship,2026-12-18T19:30:00+00:00,Queens Park,Raith Rvs,0.1934,0.2934,0.5131,2026-12-17T11:54:39.245759+00:00,,
-Foot|T1|2026-12-18|Amedspor|Goztep,Foot,Süper Lig,2026-12-18T17:00:00+00:00,Amedspor,Goztep,0.5987,0.2114,0.19,2026-12-17T11:54:39.245759+00:00,,
-Foot|T1|2026-12-18|Kasimpasa|Fenerbahce,Foot,Süper Lig,2026-12-18T17:00:00+00:00,Kasimpasa,Fenerbahce,0.2089,0.2213,0.5698,2026-12-17T11:54:39.245759+00:00,,
+Foot|N1|2026-12-18|Telstar|Willem II,Foot,Eredivisie,2026-12-18T19:00:00+00:00,Telstar,Willem II,0.6554,0.2053,0.1393,2026-12-17T11:54:39.245759+00:00,A,2-0
+Foot|B1|2026-12-18|Antwerp|Oud-Heverlee Leuven,Foot,Jupiler Pro League,2026-12-18T19:45:00+00:00,Antwerp,Oud-Heverlee Leuven,0.4633,0.2674,0.2693,2026-12-17T11:54:39.245759+00:00,A,1-0
+Foot|I1|2026-12-18|Frosinone|Lazio,Foot,Serie A,2026-12-18T17:30:00+00:00,Frosinone,Lazio,0.4234,0.2009,0.3757,2026-12-17T11:54:39.245759+00:00,B,2-6
+Foot|I1|2026-12-18|Lecce|Inter,Foot,Serie A,2026-12-18T19:45:00+00:00,Lecce,Inter,0.0999,0.1507,0.7494,2026-12-17T11:54:39.245759+00:00,B,1-5
+Foot|D1|2026-12-18|Bayern Munich|Werder Bremen,Foot,Bundesliga,2026-12-18T19:30:00+00:00,Bayern Munich,Werder Bremen,0.8609,0.0902,0.049,2026-12-17T11:54:39.245759+00:00,A,2-0
+Foot|E1|2026-12-18|West Brom|Sheffield United,Foot,Championship,2026-12-18T20:00:00+00:00,West Brom,Sheffield United,0.4162,0.2789,0.3049,2026-12-17T11:54:39.245759+00:00,A,2-0
+Foot|D2|2026-12-18|Nurnberg|Osnabruck,Foot,2. Bundesliga,2026-12-18T17:30:00+00:00,Nurnberg,Osnabruck,0.5955,0.2493,0.1552,2026-12-17T11:54:39.245759+00:00,N,2-2
+Foot|D2|2026-12-18|Cottbus|Holstein Kiel,Foot,2. Bundesliga,2026-12-18T17:30:00+00:00,Cottbus,Holstein Kiel,0.3407,0.2685,0.3908,2026-12-17T11:54:39.245759+00:00,A,1-0
+Foot|I2|2026-12-18|Verona|Cremonese,Foot,Serie B,2026-12-18T19:30:00+00:00,Verona,Cremonese,0.4206,0.2713,0.3082,2026-12-17T11:54:39.245759+00:00,N,2-2
+Foot|E2|2026-12-18|Cambridge|Stevenage,Foot,League One,2026-12-18T19:45:00+00:00,Cambridge,Stevenage,0.3353,0.3075,0.3572,2026-12-17T11:54:39.245759+00:00,A,1-0
+Foot|SC1|2026-12-18|Queens Park|Raith Rvs,Foot,Scottish Championship,2026-12-18T19:30:00+00:00,Queens Park,Raith Rvs,0.1934,0.2934,0.5131,2026-12-17T11:54:39.245759+00:00,N,1-1
+Foot|T1|2026-12-18|Amedspor|Goztep,Foot,Süper Lig,2026-12-18T17:00:00+00:00,Amedspor,Goztep,0.5987,0.2114,0.19,2026-12-17T11:54:39.245759+00:00,A,3-0
+Foot|T1|2026-12-18|Kasimpasa|Fenerbahce,Foot,Süper Lig,2026-12-18T17:00:00+00:00,Kasimpasa,Fenerbahce,0.2089,0.2213,0.5698,2026-12-17T11:54:39.245759+00:00,N,0-0
 Foot|N2|2026-12-18|De Graafschap|Heracles Almelo,Foot,Eerste Divisie,2026-12-18T19:00:00+00:00,De Graafschap,Heracles Almelo,0.167,0.1556,0.6774,2026-12-17T11:54:39.245759+00:00,B,0-3
 Foot|N2|2026-12-18|FC Dordrecht|FC Den Bosch,Foot,Eerste Divisie,2026-12-18T19:00:00+00:00,FC Dordrecht,FC Den Bosch,0.397,0.2191,0.3839,2026-12-17T11:54:39.245759+00:00,N,2-2
 Foot|N2|2026-12-18|FC Volendam|FC Emmen,Foot,Eerste Divisie,2026-12-18T19:00:00+00:00,FC Volendam,FC Emmen,0.6756,0.1517,0.1727,2026-12-17T11:54:39.245759+00:00,N,1-1
@@ -1894,92 +1894,92 @@ NBA|2026-12-19|San Antonio Spurs|Chicago Bulls,NBA,NBA,2026-12-19T01:00:00+00:00
 NBA|2026-12-19|Minnesota Timberwolves|Los Angeles Lakers,NBA,NBA,2026-12-19T01:00:00+00:00,Minnesota Timberwolves,Los Angeles Lakers,0.4859,,0.5141,2026-12-17T20:00:49.117608+00:00,B,116-131
 Tennis|2026-12-18|Joanna Garland|Jessika Ponchet,Tennis,WTA · Open BLS de Limoges · Quart de finale,2026-12-18T12:00:00+00:00,Joanna Garland,Jessika Ponchet,0.5998,,0.4002,2026-12-17T20:00:49.117608+00:00,A,
 Tennis|2026-12-18|Ekaterina Alexandrova|Alice Tubello,Tennis,WTA · Open BLS de Limoges · Quart de finale,2026-12-18T14:30:00+00:00,Ekaterina Alexandrova,Alice Tubello,0.6111,,0.3889,2026-12-17T20:00:49.117608+00:00,A,
-Foot|N1|2026-12-19|Excelsior|AZ Alkmaar,Foot,Eredivisie,2026-12-19T15:30:00+00:00,Excelsior,AZ Alkmaar,0.2572,0.2505,0.4923,2026-12-18T11:37:24.078597+00:00,,
-Foot|N1|2026-12-19|For Sittard|Sparta Rotterdam,Foot,Eredivisie,2026-12-19T17:45:00+00:00,For Sittard,Sparta Rotterdam,0.464,0.2553,0.2807,2026-12-18T11:37:24.078597+00:00,,
-Foot|N1|2026-12-19|Utrecht|Heerenveen,Foot,Eredivisie,2026-12-19T20:00:00+00:00,Utrecht,Heerenveen,0.3196,0.2388,0.4416,2026-12-18T11:37:24.078597+00:00,,
-Foot|B1|2026-12-19|Beveren|Mechelen,Foot,Jupiler Pro League,2026-12-19T15:00:00+00:00,Beveren,Mechelen,0.47,0.2373,0.2927,2026-12-18T11:37:24.078597+00:00,,
-Foot|B1|2026-12-19|Cercle Brugge|Waregem,Foot,Jupiler Pro League,2026-12-19T17:15:00+00:00,Cercle Brugge,Waregem,0.4003,0.2299,0.3699,2026-12-18T11:37:24.078597+00:00,,
-Foot|B1|2026-12-19|Lommel SK|RAAL La Louviere,Foot,Jupiler Pro League,2026-12-19T19:45:00+00:00,Lommel SK,RAAL La Louviere,0.5433,0.2544,0.2023,2026-12-18T11:37:24.078597+00:00,,
-Foot|B1|2026-12-19|Charleroi|Genk,Foot,Jupiler Pro League,2026-12-19T19:45:00+00:00,Charleroi,Genk,0.4225,0.2559,0.3216,2026-12-18T11:37:24.078597+00:00,,
-Foot|E0|2026-12-19|Brentford|Newcastle,Foot,Premier League,2026-12-19T12:30:00+00:00,Brentford,Newcastle,0.5237,0.2526,0.2237,2026-12-18T11:37:24.078597+00:00,,
-Foot|E0|2026-12-19|Bournemouth|Coventry,Foot,Premier League,2026-12-19T15:00:00+00:00,Bournemouth,Coventry,0.7294,0.1667,0.1039,2026-12-18T11:37:24.078597+00:00,,
-Foot|E0|2026-12-19|Leeds|Fulham,Foot,Premier League,2026-12-19T15:00:00+00:00,Leeds,Fulham,0.4637,0.3079,0.2284,2026-12-18T11:37:24.078597+00:00,,
-Foot|E0|2026-12-19|Man City|Hull,Foot,Premier League,2026-12-19T15:00:00+00:00,Man City,Hull,0.4674,0.2944,0.2383,2026-12-18T11:37:24.078597+00:00,,
-Foot|E0|2026-12-19|Liverpool|Tottenham,Foot,Premier League,2026-12-19T17:30:00+00:00,Liverpool,Tottenham,0.5893,0.2392,0.1715,2026-12-18T11:37:24.078597+00:00,,
-Foot|SP1|2026-12-19|Sevilla|Santander,Foot,La Liga,2026-12-19T13:00:00+00:00,Sevilla,Santander,0.5914,0.1961,0.2125,2026-12-18T11:37:24.078597+00:00,,
-Foot|SP1|2026-12-19|Valencia|Espanol,Foot,La Liga,2026-12-19T15:15:00+00:00,Valencia,Espanol,0.4141,0.31,0.2759,2026-12-18T11:37:24.078597+00:00,,
-Foot|SP1|2026-12-19|Osasuna|Villarreal,Foot,La Liga,2026-12-19T17:30:00+00:00,Osasuna,Villarreal,0.2347,0.2546,0.5107,2026-12-18T11:37:24.078597+00:00,,
-Foot|SP1|2026-12-19|Barcelona|Sociedad,Foot,La Liga,2026-12-19T20:00:00+00:00,Barcelona,Sociedad,0.8973,0.0664,0.0363,2026-12-18T11:37:24.078597+00:00,,
-Foot|I1|2026-12-19|Sassuolo|Parma,Foot,Serie A,2026-12-19T14:00:00+00:00,Sassuolo,Parma,0.4651,0.2732,0.2617,2026-12-18T11:37:24.078597+00:00,,
-Foot|I1|2026-12-19|Milan|Como,Foot,Serie A,2026-12-19T17:00:00+00:00,Milan,Como,0.3497,0.2745,0.3758,2026-12-18T11:37:24.078597+00:00,,
-Foot|I1|2026-12-19|Roma|Juventus,Foot,Serie A,2026-12-19T19:45:00+00:00,Roma,Juventus,0.5495,0.2347,0.2157,2026-12-18T11:37:24.078597+00:00,,
-Foot|D1|2026-12-19|Leverkusen|Ein Frankfurt,Foot,Bundesliga,2026-12-19T14:30:00+00:00,Leverkusen,Ein Frankfurt,0.6681,0.1718,0.1601,2026-12-18T11:37:24.078597+00:00,,
-Foot|D1|2026-12-19|Augsburg|Paderborn,Foot,Bundesliga,2026-12-19T14:30:00+00:00,Augsburg,Paderborn,0.4845,0.2437,0.2718,2026-12-18T11:37:24.078597+00:00,,
-Foot|D1|2026-12-19|Elversberg|Hamburg,Foot,Bundesliga,2026-12-19T14:30:00+00:00,Elversberg,Hamburg,0.6649,0.174,0.1611,2026-12-18T11:37:24.078597+00:00,,
-Foot|D1|2026-12-19|RB Leipzig|Dortmund,Foot,Bundesliga,2026-12-19T17:30:00+00:00,RB Leipzig,Dortmund,0.345,0.2403,0.4147,2026-12-18T11:37:24.078597+00:00,,
-Foot|P1|2026-12-19|Alverca|Gil Vicente,Foot,Liga Portugal,2026-12-19T18:00:00+00:00,Alverca,Gil Vicente,0.3537,0.2759,0.3704,2026-12-18T11:37:24.078597+00:00,,
-Foot|P1|2026-12-19|Arouca|Casa Pia,Foot,Liga Portugal,2026-12-19T20:30:00+00:00,Arouca,Casa Pia,0.5582,0.2384,0.2033,2026-12-18T11:37:24.078597+00:00,,
-Foot|E1|2026-12-19|Birmingham|West Ham,Foot,Championship,2026-12-19T12:30:00+00:00,Birmingham,West Ham,0.4052,0.2409,0.3539,2026-12-18T11:37:24.078597+00:00,,
-Foot|E1|2026-12-19|Bristol City|Cardiff,Foot,Championship,2026-12-19T12:30:00+00:00,Bristol City,Cardiff,0.43,0.237,0.3331,2026-12-18T11:37:24.078597+00:00,,
-Foot|E1|2026-12-19|Millwall|Charlton,Foot,Championship,2026-12-19T12:30:00+00:00,Millwall,Charlton,0.5275,0.2676,0.2049,2026-12-18T11:37:24.078597+00:00,,
-Foot|E1|2026-12-19|Swansea|Preston,Foot,Championship,2026-12-19T12:30:00+00:00,Swansea,Preston,0.5486,0.244,0.2074,2026-12-18T11:37:24.078597+00:00,,
-Foot|E1|2026-12-19|Watford|Bolton,Foot,Championship,2026-12-19T12:30:00+00:00,Watford,Bolton,0.3511,0.2467,0.4023,2026-12-18T11:37:24.078597+00:00,,
-Foot|E1|2026-12-19|Burnley|Stoke,Foot,Championship,2026-12-19T15:00:00+00:00,Burnley,Stoke,0.4321,0.2721,0.2958,2026-12-18T11:37:24.078597+00:00,,
-Foot|E1|2026-12-19|Derby|Lincoln,Foot,Championship,2026-12-19T15:00:00+00:00,Derby,Lincoln,0.5424,0.2505,0.2072,2026-12-18T11:37:24.078597+00:00,,
-Foot|E1|2026-12-19|Middlesbrough|Portsmouth,Foot,Championship,2026-12-19T15:00:00+00:00,Middlesbrough,Portsmouth,0.579,0.2439,0.1771,2026-12-18T11:37:24.078597+00:00,,
-Foot|E1|2026-12-19|Norwich|Wolves,Foot,Championship,2026-12-19T15:00:00+00:00,Norwich,Wolves,0.3161,0.2546,0.4293,2026-12-18T11:37:24.078597+00:00,,
-Foot|E1|2026-12-19|Southampton|Blackburn,Foot,Championship,2026-12-19T15:00:00+00:00,Southampton,Blackburn,0.6238,0.2176,0.1587,2026-12-18T11:37:24.078597+00:00,,
-Foot|E1|2026-12-19|Wrexham|QPR,Foot,Championship,2026-12-19T15:00:00+00:00,Wrexham,QPR,0.4751,0.2555,0.2693,2026-12-18T11:37:24.078597+00:00,,
-Foot|D2|2026-12-19|Karlsruhe|Dresden,Foot,2. Bundesliga,2026-12-19T12:00:00+00:00,Karlsruhe,Dresden,0.3603,0.2372,0.4025,2026-12-18T11:37:24.078597+00:00,,
-Foot|D2|2026-12-19|St Pauli|Hertha,Foot,2. Bundesliga,2026-12-19T12:00:00+00:00,St Pauli,Hertha,0.3028,0.2985,0.3987,2026-12-18T11:37:24.078597+00:00,,
-Foot|D2|2026-12-19|Wolfsburg|Bielefeld,Foot,2. Bundesliga,2026-12-19T12:00:00+00:00,Wolfsburg,Bielefeld,0.6297,0.1994,0.171,2026-12-18T11:37:24.078597+00:00,,
-Foot|D2|2026-12-19|Bochum|Magdeburg,Foot,2. Bundesliga,2026-12-19T19:30:00+00:00,Bochum,Magdeburg,0.4112,0.2544,0.3343,2026-12-18T11:37:24.078597+00:00,,
-Foot|SP2|2026-12-19|Sabadell|Las Palmas,Foot,Segunda,2026-12-19T13:00:00+00:00,Sabadell,Las Palmas,0.3434,0.3398,0.3168,2026-12-18T11:37:24.078597+00:00,,
-Foot|SP2|2026-12-19|Ceuta|Eibar,Foot,Segunda,2026-12-19T15:15:00+00:00,Ceuta,Eibar,0.2183,0.2577,0.524,2026-12-18T11:37:24.078597+00:00,,
-Foot|SP2|2026-12-19|Burgos|Girona,Foot,Segunda,2026-12-19T17:30:00+00:00,Burgos,Girona,0.3149,0.3037,0.3814,2026-12-18T11:37:24.078597+00:00,,
-Foot|SP2|2026-12-19|Sociedad B|Cordoba,Foot,Segunda,2026-12-19T17:30:00+00:00,Sociedad B,Cordoba,0.3668,0.2289,0.4043,2026-12-18T11:37:24.078597+00:00,,
-Foot|SP2|2026-12-19|Almeria|Valladolid,Foot,Segunda,2026-12-19T20:00:00+00:00,Almeria,Valladolid,0.6304,0.1969,0.1727,2026-12-18T11:37:24.078597+00:00,,
-Foot|I2|2026-12-19|Benevento|Pisa,Foot,Serie B,2026-12-19T14:00:00+00:00,Benevento,Pisa,0.4425,0.265,0.2925,2026-12-18T11:37:24.078597+00:00,,
-Foot|I2|2026-12-19|Carrarese|Avellino,Foot,Serie B,2026-12-19T14:00:00+00:00,Carrarese,Avellino,0.4157,0.2917,0.2926,2026-12-18T11:37:24.078597+00:00,,
-Foot|I2|2026-12-19|Juve Stabia|Mantova,Foot,Serie B,2026-12-19T14:00:00+00:00,Juve Stabia,Mantova,0.4202,0.2791,0.3007,2026-12-18T11:37:24.078597+00:00,,
-Foot|I2|2026-12-19|Padova|Cesena,Foot,Serie B,2026-12-19T14:00:00+00:00,Padova,Cesena,0.387,0.307,0.306,2026-12-18T11:37:24.078597+00:00,,
-Foot|I2|2026-12-19|Vicenza|Sudtirol,Foot,Serie B,2026-12-19T14:00:00+00:00,Vicenza,Sudtirol,0.3063,0.267,0.4267,2026-12-18T11:37:24.078597+00:00,,
-Foot|I2|2026-12-19|Empoli|Sampdoria,Foot,Serie B,2026-12-19T16:15:00+00:00,Empoli,Sampdoria,0.3968,0.2931,0.3101,2026-12-18T11:37:24.078597+00:00,,
-Foot|I2|2026-12-19|Ascoli|Modena,Foot,Serie B,2026-12-19T18:30:00+00:00,Ascoli,Modena,0.3823,0.2848,0.3328,2026-12-18T11:37:24.078597+00:00,,
-Foot|E2|2026-12-19|Barnsley|Huddersfield,Foot,League One,2026-12-19T12:30:00+00:00,Barnsley,Huddersfield,0.2692,0.2385,0.4924,2026-12-18T11:37:24.078597+00:00,,
-Foot|E2|2026-12-19|Sheffield Weds|Luton,Foot,League One,2026-12-19T12:30:00+00:00,Sheffield Weds,Luton,0.423,0.248,0.329,2026-12-18T11:37:24.078597+00:00,,
-Foot|E2|2026-12-19|AFC Wimbledon|Oxford,Foot,League One,2026-12-19T15:00:00+00:00,AFC Wimbledon,Oxford,0.1531,0.2217,0.6252,2026-12-18T11:37:24.078597+00:00,,
-Foot|E2|2026-12-19|Blackpool|Burton,Foot,League One,2026-12-19T15:00:00+00:00,Blackpool,Burton,0.4343,0.2663,0.2994,2026-12-18T11:37:24.078597+00:00,,
-Foot|E2|2026-12-19|Bromley|Bradford,Foot,League One,2026-12-19T15:00:00+00:00,Bromley,Bradford,0.1669,0.25,0.5831,2026-12-18T11:37:24.078597+00:00,,
-Foot|E2|2026-12-19|Leyton Orient|Notts County,Foot,League One,2026-12-19T15:00:00+00:00,Leyton Orient,Notts County,0.3628,0.3083,0.3289,2026-12-18T11:37:24.078597+00:00,,
-Foot|E2|2026-12-19|Plymouth|Mansfield,Foot,League One,2026-12-19T15:00:00+00:00,Plymouth,Mansfield,0.4423,0.2556,0.3021,2026-12-18T11:37:24.078597+00:00,,
-Foot|E2|2026-12-19|Reading|Leicester,Foot,League One,2026-12-19T15:00:00+00:00,Reading,Leicester,0.4407,0.2563,0.303,2026-12-18T11:37:24.078597+00:00,,
-Foot|E2|2026-12-19|Stockport|Milton Keynes Dons,Foot,League One,2026-12-19T15:00:00+00:00,Stockport,Milton Keynes Dons,0.4982,0.2305,0.2714,2026-12-18T11:37:24.078597+00:00,,
-Foot|E2|2026-12-19|Wigan|Peterboro,Foot,League One,2026-12-19T15:00:00+00:00,Wigan,Peterboro,0.4279,0.2885,0.2836,2026-12-18T11:37:24.078597+00:00,,
-Foot|E2|2026-12-19|Wycombe|Doncaster,Foot,League One,2026-12-19T15:00:00+00:00,Wycombe,Doncaster,0.5528,0.2339,0.2133,2026-12-18T11:37:24.078597+00:00,,
-Foot|E3|2026-12-19|Northampton|Exeter,Foot,League Two,2026-12-19T12:30:00+00:00,Northampton,Exeter,0.2118,0.4844,0.3038,2026-12-18T11:37:24.078597+00:00,,
-Foot|E3|2026-12-19|Accrington|Chesterfield,Foot,League Two,2026-12-19T15:00:00+00:00,Accrington,Chesterfield,0.3134,0.2692,0.4174,2026-12-18T11:37:24.078597+00:00,,
-Foot|E3|2026-12-19|Gillingham|Cheltenham,Foot,League Two,2026-12-19T15:00:00+00:00,Gillingham,Cheltenham,0.4596,0.24,0.3004,2026-12-18T11:37:24.078597+00:00,,
-Foot|E3|2026-12-19|Grimsby|Barnet,Foot,League Two,2026-12-19T15:00:00+00:00,Grimsby,Barnet,0.433,0.2486,0.3184,2026-12-18T11:37:24.078597+00:00,,
-Foot|E3|2026-12-19|Newport County|Oldham,Foot,League Two,2026-12-19T15:00:00+00:00,Newport County,Oldham,0.3602,0.2728,0.367,2026-12-18T11:37:24.078597+00:00,,
-Foot|E3|2026-12-19|Port Vale|Rotherham,Foot,League Two,2026-12-19T15:00:00+00:00,Port Vale,Rotherham,0.6079,0.2091,0.1831,2026-12-18T11:37:24.078597+00:00,,
-Foot|E3|2026-12-19|Rochdale|Bristol Rvs,Foot,League Two,2026-12-19T15:00:00+00:00,Rochdale,Bristol Rvs,0.3997,0.2402,0.3601,2026-12-18T11:37:24.078597+00:00,,
-Foot|E3|2026-12-19|Swindon|Tranmere,Foot,League Two,2026-12-19T15:00:00+00:00,Swindon,Tranmere,0.4911,0.2503,0.2586,2026-12-18T11:37:24.078597+00:00,,
-Foot|E3|2026-12-19|Walsall|Shrewsbury,Foot,League Two,2026-12-19T15:00:00+00:00,Walsall,Shrewsbury,0.627,0.2192,0.1538,2026-12-18T11:37:24.078597+00:00,,
-Foot|E3|2026-12-19|York|Crawley Town,Foot,League Two,2026-12-19T15:00:00+00:00,York,Crawley Town,0.6015,0.2207,0.1778,2026-12-18T11:37:24.078597+00:00,,
-Foot|SC0|2026-12-19|Dundee United|Kilmarnock,Foot,Scottish Prem,2026-12-19T15:00:00+00:00,Dundee United,Kilmarnock,0.4606,0.2259,0.3135,2026-12-18T11:37:24.078597+00:00,,
-Foot|SC0|2026-12-19|Hibernian|St Johnstone,Foot,Scottish Prem,2026-12-19T15:00:00+00:00,Hibernian,St Johnstone,0.5751,0.2097,0.2152,2026-12-18T11:37:24.078597+00:00,,
-Foot|SC0|2026-12-19|Motherwell|Dundee,Foot,Scottish Prem,2026-12-19T15:00:00+00:00,Motherwell,Dundee,0.5592,0.2318,0.209,2026-12-18T11:37:24.078597+00:00,,
-Foot|SC0|2026-12-19|St Mirren|Falkirk,Foot,Scottish Prem,2026-12-19T15:00:00+00:00,St Mirren,Falkirk,0.2711,0.2645,0.4643,2026-12-18T11:37:24.078597+00:00,,
-Foot|SC1|2026-12-19|Morton|Arbroath,Foot,Scottish Championship,2026-12-19T15:00:00+00:00,Morton,Arbroath,0.4034,0.2963,0.3003,2026-12-18T11:37:24.078597+00:00,,
-Foot|SC1|2026-12-19|Livingston|Dunfermline,Foot,Scottish Championship,2026-12-19T15:00:00+00:00,Livingston,Dunfermline,0.4183,0.343,0.2387,2026-12-18T11:37:24.078597+00:00,,
-Foot|SC1|2026-12-19|Partick|Ayr,Foot,Scottish Championship,2026-12-19T15:00:00+00:00,Partick,Ayr,0.57,0.2827,0.1473,2026-12-18T11:37:24.078597+00:00,,
-Foot|SC1|2026-12-19|Stenhousemuir|Inverness C,Foot,Scottish Championship,2026-12-19T15:00:00+00:00,Stenhousemuir,Inverness C,0.3084,0.305,0.3866,2026-12-18T11:37:24.078597+00:00,,
-Foot|T1|2026-12-19|Konyaspor|Eyupspor,Foot,Süper Lig,2026-12-19T10:30:00+00:00,Konyaspor,Eyupspor,0.5817,0.2613,0.157,2026-12-18T11:37:24.078597+00:00,,
-Foot|T1|2026-12-19|Galatasaray|Alanyaspor,Foot,Süper Lig,2026-12-19T16:00:00+00:00,Galatasaray,Alanyaspor,0.7761,0.1509,0.073,2026-12-18T11:37:24.078597+00:00,,
-Foot|G1|2026-12-19|Volos NFC|Levadeiakos,Foot,Super League Grèce,2026-12-19T15:00:00+00:00,Volos NFC,Levadeiakos,0.2426,0.3207,0.4367,2026-12-18T11:37:24.078597+00:00,,
-Foot|G1|2026-12-19|Asteras Tripolis|PAOK,Foot,Super League Grèce,2026-12-19T17:30:00+00:00,Asteras Tripolis,PAOK,0.1122,0.2388,0.6489,2026-12-18T11:37:24.078597+00:00,,
-Foot|G1|2026-12-19|Kifisia|Atromitos,Foot,Super League Grèce,2026-12-19T18:00:00+00:00,Kifisia,Atromitos,0.4237,0.3016,0.2748,2026-12-18T11:37:24.078597+00:00,,
+Foot|N1|2026-12-19|Excelsior|AZ Alkmaar,Foot,Eredivisie,2026-12-19T15:30:00+00:00,Excelsior,AZ Alkmaar,0.2572,0.2505,0.4923,2026-12-18T11:37:24.078597+00:00,B,1-3
+Foot|N1|2026-12-19|For Sittard|Sparta Rotterdam,Foot,Eredivisie,2026-12-19T17:45:00+00:00,For Sittard,Sparta Rotterdam,0.464,0.2553,0.2807,2026-12-18T11:37:24.078597+00:00,B,1-2
+Foot|N1|2026-12-19|Utrecht|Heerenveen,Foot,Eredivisie,2026-12-19T20:00:00+00:00,Utrecht,Heerenveen,0.3196,0.2388,0.4416,2026-12-18T11:37:24.078597+00:00,N,0-0
+Foot|B1|2026-12-19|Beveren|Mechelen,Foot,Jupiler Pro League,2026-12-19T15:00:00+00:00,Beveren,Mechelen,0.47,0.2373,0.2927,2026-12-18T11:37:24.078597+00:00,N,1-1
+Foot|B1|2026-12-19|Cercle Brugge|Waregem,Foot,Jupiler Pro League,2026-12-19T17:15:00+00:00,Cercle Brugge,Waregem,0.4003,0.2299,0.3699,2026-12-18T11:37:24.078597+00:00,N,3-3
+Foot|B1|2026-12-19|Lommel SK|RAAL La Louviere,Foot,Jupiler Pro League,2026-12-19T19:45:00+00:00,Lommel SK,RAAL La Louviere,0.5433,0.2544,0.2023,2026-12-18T11:37:24.078597+00:00,N,3-3
+Foot|B1|2026-12-19|Charleroi|Genk,Foot,Jupiler Pro League,2026-12-19T19:45:00+00:00,Charleroi,Genk,0.4225,0.2559,0.3216,2026-12-18T11:37:24.078597+00:00,B,2-3
+Foot|E0|2026-12-19|Brentford|Newcastle,Foot,Premier League,2026-12-19T12:30:00+00:00,Brentford,Newcastle,0.5237,0.2526,0.2237,2026-12-18T11:37:24.078597+00:00,B,1-4
+Foot|E0|2026-12-19|Bournemouth|Coventry,Foot,Premier League,2026-12-19T15:00:00+00:00,Bournemouth,Coventry,0.7294,0.1667,0.1039,2026-12-18T11:37:24.078597+00:00,N,1-1
+Foot|E0|2026-12-19|Leeds|Fulham,Foot,Premier League,2026-12-19T15:00:00+00:00,Leeds,Fulham,0.4637,0.3079,0.2284,2026-12-18T11:37:24.078597+00:00,A,3-0
+Foot|E0|2026-12-19|Man City|Hull,Foot,Premier League,2026-12-19T15:00:00+00:00,Man City,Hull,0.4674,0.2944,0.2383,2026-12-18T11:37:24.078597+00:00,A,2-1
+Foot|E0|2026-12-19|Liverpool|Tottenham,Foot,Premier League,2026-12-19T17:30:00+00:00,Liverpool,Tottenham,0.5893,0.2392,0.1715,2026-12-18T11:37:24.078597+00:00,A,2-1
+Foot|SP1|2026-12-19|Sevilla|Santander,Foot,La Liga,2026-12-19T13:00:00+00:00,Sevilla,Santander,0.5914,0.1961,0.2125,2026-12-18T11:37:24.078597+00:00,A,4-0
+Foot|SP1|2026-12-19|Valencia|Espanol,Foot,La Liga,2026-12-19T15:15:00+00:00,Valencia,Espanol,0.4141,0.31,0.2759,2026-12-18T11:37:24.078597+00:00,B,0-2
+Foot|SP1|2026-12-19|Osasuna|Villarreal,Foot,La Liga,2026-12-19T17:30:00+00:00,Osasuna,Villarreal,0.2347,0.2546,0.5107,2026-12-18T11:37:24.078597+00:00,B,1-3
+Foot|SP1|2026-12-19|Barcelona|Sociedad,Foot,La Liga,2026-12-19T20:00:00+00:00,Barcelona,Sociedad,0.8973,0.0664,0.0363,2026-12-18T11:37:24.078597+00:00,A,3-0
+Foot|I1|2026-12-19|Sassuolo|Parma,Foot,Serie A,2026-12-19T14:00:00+00:00,Sassuolo,Parma,0.4651,0.2732,0.2617,2026-12-18T11:37:24.078597+00:00,A,4-1
+Foot|I1|2026-12-19|Milan|Como,Foot,Serie A,2026-12-19T17:00:00+00:00,Milan,Como,0.3497,0.2745,0.3758,2026-12-18T11:37:24.078597+00:00,N,1-1
+Foot|I1|2026-12-19|Roma|Juventus,Foot,Serie A,2026-12-19T19:45:00+00:00,Roma,Juventus,0.5495,0.2347,0.2157,2026-12-18T11:37:24.078597+00:00,B,0-3
+Foot|D1|2026-12-19|Leverkusen|Ein Frankfurt,Foot,Bundesliga,2026-12-19T14:30:00+00:00,Leverkusen,Ein Frankfurt,0.6681,0.1718,0.1601,2026-12-18T11:37:24.078597+00:00,A,4-1
+Foot|D1|2026-12-19|Augsburg|Paderborn,Foot,Bundesliga,2026-12-19T14:30:00+00:00,Augsburg,Paderborn,0.4845,0.2437,0.2718,2026-12-18T11:37:24.078597+00:00,A,3-2
+Foot|D1|2026-12-19|Elversberg|Hamburg,Foot,Bundesliga,2026-12-19T14:30:00+00:00,Elversberg,Hamburg,0.6649,0.174,0.1611,2026-12-18T11:37:24.078597+00:00,N,1-1
+Foot|D1|2026-12-19|RB Leipzig|Dortmund,Foot,Bundesliga,2026-12-19T17:30:00+00:00,RB Leipzig,Dortmund,0.345,0.2403,0.4147,2026-12-18T11:37:24.078597+00:00,A,2-0
+Foot|P1|2026-12-19|Alverca|Gil Vicente,Foot,Liga Portugal,2026-12-19T18:00:00+00:00,Alverca,Gil Vicente,0.3537,0.2759,0.3704,2026-12-18T11:37:24.078597+00:00,B,0-1
+Foot|P1|2026-12-19|Arouca|Casa Pia,Foot,Liga Portugal,2026-12-19T20:30:00+00:00,Arouca,Casa Pia,0.5582,0.2384,0.2033,2026-12-18T11:37:24.078597+00:00,N,1-1
+Foot|E1|2026-12-19|Birmingham|West Ham,Foot,Championship,2026-12-19T12:30:00+00:00,Birmingham,West Ham,0.4052,0.2409,0.3539,2026-12-18T11:37:24.078597+00:00,B,0-2
+Foot|E1|2026-12-19|Bristol City|Cardiff,Foot,Championship,2026-12-19T12:30:00+00:00,Bristol City,Cardiff,0.43,0.237,0.3331,2026-12-18T11:37:24.078597+00:00,B,1-4
+Foot|E1|2026-12-19|Millwall|Charlton,Foot,Championship,2026-12-19T12:30:00+00:00,Millwall,Charlton,0.5275,0.2676,0.2049,2026-12-18T11:37:24.078597+00:00,N,1-1
+Foot|E1|2026-12-19|Swansea|Preston,Foot,Championship,2026-12-19T12:30:00+00:00,Swansea,Preston,0.5486,0.244,0.2074,2026-12-18T11:37:24.078597+00:00,N,1-1
+Foot|E1|2026-12-19|Watford|Bolton,Foot,Championship,2026-12-19T12:30:00+00:00,Watford,Bolton,0.3511,0.2467,0.4023,2026-12-18T11:37:24.078597+00:00,A,3-2
+Foot|E1|2026-12-19|Burnley|Stoke,Foot,Championship,2026-12-19T15:00:00+00:00,Burnley,Stoke,0.4321,0.2721,0.2958,2026-12-18T11:37:24.078597+00:00,N,3-3
+Foot|E1|2026-12-19|Derby|Lincoln,Foot,Championship,2026-12-19T15:00:00+00:00,Derby,Lincoln,0.5424,0.2505,0.2072,2026-12-18T11:37:24.078597+00:00,N,1-1
+Foot|E1|2026-12-19|Middlesbrough|Portsmouth,Foot,Championship,2026-12-19T15:00:00+00:00,Middlesbrough,Portsmouth,0.579,0.2439,0.1771,2026-12-18T11:37:24.078597+00:00,A,1-0
+Foot|E1|2026-12-19|Norwich|Wolves,Foot,Championship,2026-12-19T15:00:00+00:00,Norwich,Wolves,0.3161,0.2546,0.4293,2026-12-18T11:37:24.078597+00:00,A,3-1
+Foot|E1|2026-12-19|Southampton|Blackburn,Foot,Championship,2026-12-19T15:00:00+00:00,Southampton,Blackburn,0.6238,0.2176,0.1587,2026-12-18T11:37:24.078597+00:00,A,3-2
+Foot|E1|2026-12-19|Wrexham|QPR,Foot,Championship,2026-12-19T15:00:00+00:00,Wrexham,QPR,0.4751,0.2555,0.2693,2026-12-18T11:37:24.078597+00:00,A,2-1
+Foot|D2|2026-12-19|Karlsruhe|Dresden,Foot,2. Bundesliga,2026-12-19T12:00:00+00:00,Karlsruhe,Dresden,0.3603,0.2372,0.4025,2026-12-18T11:37:24.078597+00:00,B,3-4
+Foot|D2|2026-12-19|St Pauli|Hertha,Foot,2. Bundesliga,2026-12-19T12:00:00+00:00,St Pauli,Hertha,0.3028,0.2985,0.3987,2026-12-18T11:37:24.078597+00:00,B,1-4
+Foot|D2|2026-12-19|Wolfsburg|Bielefeld,Foot,2. Bundesliga,2026-12-19T12:00:00+00:00,Wolfsburg,Bielefeld,0.6297,0.1994,0.171,2026-12-18T11:37:24.078597+00:00,N,1-1
+Foot|D2|2026-12-19|Bochum|Magdeburg,Foot,2. Bundesliga,2026-12-19T19:30:00+00:00,Bochum,Magdeburg,0.4112,0.2544,0.3343,2026-12-18T11:37:24.078597+00:00,B,2-3
+Foot|SP2|2026-12-19|Sabadell|Las Palmas,Foot,Segunda,2026-12-19T13:00:00+00:00,Sabadell,Las Palmas,0.3434,0.3398,0.3168,2026-12-18T11:37:24.078597+00:00,A,2-1
+Foot|SP2|2026-12-19|Ceuta|Eibar,Foot,Segunda,2026-12-19T15:15:00+00:00,Ceuta,Eibar,0.2183,0.2577,0.524,2026-12-18T11:37:24.078597+00:00,B,0-2
+Foot|SP2|2026-12-19|Burgos|Girona,Foot,Segunda,2026-12-19T17:30:00+00:00,Burgos,Girona,0.3149,0.3037,0.3814,2026-12-18T11:37:24.078597+00:00,A,3-1
+Foot|SP2|2026-12-19|Sociedad B|Cordoba,Foot,Segunda,2026-12-19T17:30:00+00:00,Sociedad B,Cordoba,0.3668,0.2289,0.4043,2026-12-18T11:37:24.078597+00:00,N,2-2
+Foot|SP2|2026-12-19|Almeria|Valladolid,Foot,Segunda,2026-12-19T20:00:00+00:00,Almeria,Valladolid,0.6304,0.1969,0.1727,2026-12-18T11:37:24.078597+00:00,B,1-3
+Foot|I2|2026-12-19|Benevento|Pisa,Foot,Serie B,2026-12-19T14:00:00+00:00,Benevento,Pisa,0.4425,0.265,0.2925,2026-12-18T11:37:24.078597+00:00,A,4-1
+Foot|I2|2026-12-19|Carrarese|Avellino,Foot,Serie B,2026-12-19T14:00:00+00:00,Carrarese,Avellino,0.4157,0.2917,0.2926,2026-12-18T11:37:24.078597+00:00,N,1-1
+Foot|I2|2026-12-19|Juve Stabia|Mantova,Foot,Serie B,2026-12-19T14:00:00+00:00,Juve Stabia,Mantova,0.4202,0.2791,0.3007,2026-12-18T11:37:24.078597+00:00,B,1-2
+Foot|I2|2026-12-19|Padova|Cesena,Foot,Serie B,2026-12-19T14:00:00+00:00,Padova,Cesena,0.387,0.307,0.306,2026-12-18T11:37:24.078597+00:00,A,2-0
+Foot|I2|2026-12-19|Vicenza|Sudtirol,Foot,Serie B,2026-12-19T14:00:00+00:00,Vicenza,Sudtirol,0.3063,0.267,0.4267,2026-12-18T11:37:24.078597+00:00,B,0-1
+Foot|I2|2026-12-19|Empoli|Sampdoria,Foot,Serie B,2026-12-19T16:15:00+00:00,Empoli,Sampdoria,0.3968,0.2931,0.3101,2026-12-18T11:37:24.078597+00:00,A,2-0
+Foot|I2|2026-12-19|Ascoli|Modena,Foot,Serie B,2026-12-19T18:30:00+00:00,Ascoli,Modena,0.3823,0.2848,0.3328,2026-12-18T11:37:24.078597+00:00,B,0-2
+Foot|E2|2026-12-19|Barnsley|Huddersfield,Foot,League One,2026-12-19T12:30:00+00:00,Barnsley,Huddersfield,0.2692,0.2385,0.4924,2026-12-18T11:37:24.078597+00:00,B,3-4
+Foot|E2|2026-12-19|Sheffield Weds|Luton,Foot,League One,2026-12-19T12:30:00+00:00,Sheffield Weds,Luton,0.423,0.248,0.329,2026-12-18T11:37:24.078597+00:00,N,1-1
+Foot|E2|2026-12-19|AFC Wimbledon|Oxford,Foot,League One,2026-12-19T15:00:00+00:00,AFC Wimbledon,Oxford,0.1531,0.2217,0.6252,2026-12-18T11:37:24.078597+00:00,B,0-1
+Foot|E2|2026-12-19|Blackpool|Burton,Foot,League One,2026-12-19T15:00:00+00:00,Blackpool,Burton,0.4343,0.2663,0.2994,2026-12-18T11:37:24.078597+00:00,B,0-1
+Foot|E2|2026-12-19|Bromley|Bradford,Foot,League One,2026-12-19T15:00:00+00:00,Bromley,Bradford,0.1669,0.25,0.5831,2026-12-18T11:37:24.078597+00:00,B,0-1
+Foot|E2|2026-12-19|Leyton Orient|Notts County,Foot,League One,2026-12-19T15:00:00+00:00,Leyton Orient,Notts County,0.3628,0.3083,0.3289,2026-12-18T11:37:24.078597+00:00,B,0-1
+Foot|E2|2026-12-19|Plymouth|Mansfield,Foot,League One,2026-12-19T15:00:00+00:00,Plymouth,Mansfield,0.4423,0.2556,0.3021,2026-12-18T11:37:24.078597+00:00,N,2-2
+Foot|E2|2026-12-19|Reading|Leicester,Foot,League One,2026-12-19T15:00:00+00:00,Reading,Leicester,0.4407,0.2563,0.303,2026-12-18T11:37:24.078597+00:00,A,2-1
+Foot|E2|2026-12-19|Stockport|Milton Keynes Dons,Foot,League One,2026-12-19T15:00:00+00:00,Stockport,Milton Keynes Dons,0.4982,0.2305,0.2714,2026-12-18T11:37:24.078597+00:00,A,2-0
+Foot|E2|2026-12-19|Wigan|Peterboro,Foot,League One,2026-12-19T15:00:00+00:00,Wigan,Peterboro,0.4279,0.2885,0.2836,2026-12-18T11:37:24.078597+00:00,N,1-1
+Foot|E2|2026-12-19|Wycombe|Doncaster,Foot,League One,2026-12-19T15:00:00+00:00,Wycombe,Doncaster,0.5528,0.2339,0.2133,2026-12-18T11:37:24.078597+00:00,B,0-1
+Foot|E3|2026-12-19|Northampton|Exeter,Foot,League Two,2026-12-19T12:30:00+00:00,Northampton,Exeter,0.2118,0.4844,0.3038,2026-12-18T11:37:24.078597+00:00,N,2-2
+Foot|E3|2026-12-19|Accrington|Chesterfield,Foot,League Two,2026-12-19T15:00:00+00:00,Accrington,Chesterfield,0.3134,0.2692,0.4174,2026-12-18T11:37:24.078597+00:00,A,3-1
+Foot|E3|2026-12-19|Gillingham|Cheltenham,Foot,League Two,2026-12-19T15:00:00+00:00,Gillingham,Cheltenham,0.4596,0.24,0.3004,2026-12-18T11:37:24.078597+00:00,A,1-0
+Foot|E3|2026-12-19|Grimsby|Barnet,Foot,League Two,2026-12-19T15:00:00+00:00,Grimsby,Barnet,0.433,0.2486,0.3184,2026-12-18T11:37:24.078597+00:00,N,1-1
+Foot|E3|2026-12-19|Newport County|Oldham,Foot,League Two,2026-12-19T15:00:00+00:00,Newport County,Oldham,0.3602,0.2728,0.367,2026-12-18T11:37:24.078597+00:00,N,0-0
+Foot|E3|2026-12-19|Port Vale|Rotherham,Foot,League Two,2026-12-19T15:00:00+00:00,Port Vale,Rotherham,0.6079,0.2091,0.1831,2026-12-18T11:37:24.078597+00:00,A,3-1
+Foot|E3|2026-12-19|Rochdale|Bristol Rvs,Foot,League Two,2026-12-19T15:00:00+00:00,Rochdale,Bristol Rvs,0.3997,0.2402,0.3601,2026-12-18T11:37:24.078597+00:00,A,1-0
+Foot|E3|2026-12-19|Swindon|Tranmere,Foot,League Two,2026-12-19T15:00:00+00:00,Swindon,Tranmere,0.4911,0.2503,0.2586,2026-12-18T11:37:24.078597+00:00,N,1-1
+Foot|E3|2026-12-19|Walsall|Shrewsbury,Foot,League Two,2026-12-19T15:00:00+00:00,Walsall,Shrewsbury,0.627,0.2192,0.1538,2026-12-18T11:37:24.078597+00:00,B,1-2
+Foot|E3|2026-12-19|York|Crawley Town,Foot,League Two,2026-12-19T15:00:00+00:00,York,Crawley Town,0.6015,0.2207,0.1778,2026-12-18T11:37:24.078597+00:00,A,4-1
+Foot|SC0|2026-12-19|Dundee United|Kilmarnock,Foot,Scottish Prem,2026-12-19T15:00:00+00:00,Dundee United,Kilmarnock,0.4606,0.2259,0.3135,2026-12-18T11:37:24.078597+00:00,A,1-0
+Foot|SC0|2026-12-19|Hibernian|St Johnstone,Foot,Scottish Prem,2026-12-19T15:00:00+00:00,Hibernian,St Johnstone,0.5751,0.2097,0.2152,2026-12-18T11:37:24.078597+00:00,N,2-2
+Foot|SC0|2026-12-19|Motherwell|Dundee,Foot,Scottish Prem,2026-12-19T15:00:00+00:00,Motherwell,Dundee,0.5592,0.2318,0.209,2026-12-18T11:37:24.078597+00:00,A,2-0
+Foot|SC0|2026-12-19|St Mirren|Falkirk,Foot,Scottish Prem,2026-12-19T15:00:00+00:00,St Mirren,Falkirk,0.2711,0.2645,0.4643,2026-12-18T11:37:24.078597+00:00,N,2-2
+Foot|SC1|2026-12-19|Morton|Arbroath,Foot,Scottish Championship,2026-12-19T15:00:00+00:00,Morton,Arbroath,0.4034,0.2963,0.3003,2026-12-18T11:37:24.078597+00:00,B,0-1
+Foot|SC1|2026-12-19|Livingston|Dunfermline,Foot,Scottish Championship,2026-12-19T15:00:00+00:00,Livingston,Dunfermline,0.4183,0.343,0.2387,2026-12-18T11:37:24.078597+00:00,B,0-2
+Foot|SC1|2026-12-19|Partick|Ayr,Foot,Scottish Championship,2026-12-19T15:00:00+00:00,Partick,Ayr,0.57,0.2827,0.1473,2026-12-18T11:37:24.078597+00:00,A,2-1
+Foot|SC1|2026-12-19|Stenhousemuir|Inverness C,Foot,Scottish Championship,2026-12-19T15:00:00+00:00,Stenhousemuir,Inverness C,0.3084,0.305,0.3866,2026-12-18T11:37:24.078597+00:00,A,2-1
+Foot|T1|2026-12-19|Konyaspor|Eyupspor,Foot,Süper Lig,2026-12-19T10:30:00+00:00,Konyaspor,Eyupspor,0.5817,0.2613,0.157,2026-12-18T11:37:24.078597+00:00,A,1-0
+Foot|T1|2026-12-19|Galatasaray|Alanyaspor,Foot,Süper Lig,2026-12-19T16:00:00+00:00,Galatasaray,Alanyaspor,0.7761,0.1509,0.073,2026-12-18T11:37:24.078597+00:00,N,1-1
+Foot|G1|2026-12-19|Volos NFC|Levadeiakos,Foot,Super League Grèce,2026-12-19T15:00:00+00:00,Volos NFC,Levadeiakos,0.2426,0.3207,0.4367,2026-12-18T11:37:24.078597+00:00,N,2-2
+Foot|G1|2026-12-19|Asteras Tripolis|PAOK,Foot,Super League Grèce,2026-12-19T17:30:00+00:00,Asteras Tripolis,PAOK,0.1122,0.2388,0.6489,2026-12-18T11:37:24.078597+00:00,B,1-2
+Foot|G1|2026-12-19|Kifisia|Atromitos,Foot,Super League Grèce,2026-12-19T18:00:00+00:00,Kifisia,Atromitos,0.4237,0.3016,0.2748,2026-12-18T11:37:24.078597+00:00,A,2-1
 Foot|N2|2026-12-19|VVV-Venlo|Jong FC Utrecht,Foot,Eerste Divisie,2026-12-19T15:30:00+00:00,VVV-Venlo,Jong FC Utrecht,0.5666,0.1877,0.2457,2026-12-18T11:37:24.078597+00:00,B,2-3
 Foot|N2|2026-12-19|Almere City|Vitesse,Foot,Eerste Divisie,2026-12-19T19:00:00+00:00,Almere City,Vitesse,0.5886,0.1896,0.2218,2026-12-18T11:37:24.078597+00:00,B,0-1
 Foot|CDF|2026-12-19|Les Ulis|St-Ouen L'Aumone,Foot,Coupe de France,2026-12-19T12:00:00+00:00,Les Ulis,St-Ouen L'Aumone,0.3845,0.2965,0.319,2026-12-18T11:37:24.078597+00:00,A,1-0
@@ -1995,57 +1995,57 @@ Foot|CDF|2026-12-19|Racing Club de France|Le Havre AC,Foot,Coupe de France,2026-
 Foot|CDF|2026-12-19|St Paul en Jarez|Troyes,Foot,Coupe de France,2026-12-19T17:00:00+00:00,St Paul en Jarez,Troyes,0.2898,0.2436,0.4666,2026-12-18T11:37:24.078597+00:00,B,0-7
 Foot|CDF|2026-12-19|Saint-Pierre Milizac|Paris Saint-Germain,Foot,Coupe de France,2026-12-19T20:00:00+00:00,Saint-Pierre Milizac,Paris Saint-Germain,0.0178,0.0378,0.9444,2026-12-18T11:37:24.078597+00:00,B,0-6
 NBA|2026-12-19|Charlotte Hornets|Portland Trail Blazers,NBA,NBA,2026-12-19T23:00:00+00:00,Charlotte Hornets,Portland Trail Blazers,0.4088,,0.5912,2026-12-18T11:37:24.078597+00:00,B,108-119
-Foot|N1|2026-12-20|Nijmegen|Den Haag,Foot,Eredivisie,2026-12-20T11:15:00+00:00,Nijmegen,Den Haag,0.66,0.1892,0.1508,2026-12-19T10:59:35.993687+00:00,,
-Foot|N1|2026-12-20|Cambuur|Groningen,Foot,Eredivisie,2026-12-20T13:30:00+00:00,Cambuur,Groningen,0.4323,0.1997,0.368,2026-12-19T10:59:35.993687+00:00,,
-Foot|N1|2026-12-20|Feyenoord|Twente,Foot,Eredivisie,2026-12-20T13:30:00+00:00,Feyenoord,Twente,0.4118,0.2394,0.3488,2026-12-19T10:59:35.993687+00:00,,
-Foot|N1|2026-12-20|Go Ahead Eagles|Ajax,Foot,Eredivisie,2026-12-20T15:45:00+00:00,Go Ahead Eagles,Ajax,0.1903,0.2152,0.5944,2026-12-19T10:59:35.993687+00:00,,
-Foot|N1|2026-12-20|PSV Eindhoven|Zwolle,Foot,Eredivisie,2026-12-20T19:00:00+00:00,PSV Eindhoven,Zwolle,0.858,0.0919,0.0502,2026-12-19T10:59:35.993687+00:00,,
-Foot|B1|2026-12-20|Standard|Anderlecht,Foot,Jupiler Pro League,2026-12-20T12:30:00+00:00,Standard,Anderlecht,0.3642,0.279,0.3567,2026-12-19T10:59:35.993687+00:00,,
-Foot|B1|2026-12-20|St Truiden|Kortrijk,Foot,Jupiler Pro League,2026-12-20T15:00:00+00:00,St Truiden,Kortrijk,0.7302,0.166,0.1038,2026-12-19T10:59:35.993687+00:00,,
-Foot|B1|2026-12-20|St. Gilloise|Club Brugge,Foot,Jupiler Pro League,2026-12-20T17:30:00+00:00,St. Gilloise,Club Brugge,0.5491,0.237,0.2139,2026-12-19T10:59:35.993687+00:00,,
-Foot|B1|2026-12-20|Westerlo|Gent,Foot,Jupiler Pro League,2026-12-20T18:15:00+00:00,Westerlo,Gent,0.3855,0.2385,0.376,2026-12-19T10:59:35.993687+00:00,,
-Foot|E0|2026-12-20|Brighton|Ipswich,Foot,Premier League,2026-12-20T14:00:00+00:00,Brighton,Ipswich,0.7827,0.146,0.0713,2026-12-19T10:59:35.993687+00:00,,
-Foot|E0|2026-12-20|Nott'm Forest|Everton,Foot,Premier League,2026-12-20T14:00:00+00:00,Nott'm Forest,Everton,0.4119,0.3085,0.2797,2026-12-19T10:59:35.993687+00:00,,
-Foot|E0|2026-12-20|Sunderland|Crystal Palace,Foot,Premier League,2026-12-20T14:00:00+00:00,Sunderland,Crystal Palace,0.419,0.2941,0.2869,2026-12-19T10:59:35.993687+00:00,,
-Foot|E0|2026-12-20|Arsenal|Man United,Foot,Premier League,2026-12-20T16:30:00+00:00,Arsenal,Man United,0.7076,0.1931,0.0993,2026-12-19T10:59:35.993687+00:00,,
-Foot|SP1|2026-12-20|Vallecano|Malaga,Foot,La Liga,2026-12-20T13:00:00+00:00,Vallecano,Malaga,0.6915,0.2007,0.1078,2026-12-19T10:59:35.993687+00:00,,
-Foot|SP1|2026-12-20|Celta|Ath Madrid,Foot,La Liga,2026-12-20T15:15:00+00:00,Celta,Ath Madrid,0.2952,0.2729,0.4319,2026-12-19T10:59:35.993687+00:00,,
-Foot|SP1|2026-12-20|Alaves|Elche,Foot,La Liga,2026-12-20T17:30:00+00:00,Alaves,Elche,0.4739,0.2683,0.2578,2026-12-19T10:59:35.993687+00:00,,
-Foot|SP1|2026-12-20|Getafe|Levante,Foot,La Liga,2026-12-20T17:30:00+00:00,Getafe,Levante,0.3386,0.3246,0.3368,2026-12-19T10:59:35.993687+00:00,,
-Foot|SP1|2026-12-20|La Coruna|Real Madrid,Foot,La Liga,2026-12-20T20:00:00+00:00,La Coruna,Real Madrid,0.1389,0.215,0.6461,2026-12-19T10:59:35.993687+00:00,,
-Foot|I1|2026-12-20|Fiorentina|Bologna,Foot,Serie A,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,0.3256,0.2521,0.4223,2026-12-19T10:59:35.993687+00:00,,
-Foot|I1|2026-12-20|Torino|Cagliari,Foot,Serie A,2026-12-20T14:00:00+00:00,Torino,Cagliari,0.443,0.2627,0.2943,2026-12-19T10:59:35.993687+00:00,,
-Foot|I1|2026-12-20|Venezia|Monza,Foot,Serie A,2026-12-20T14:00:00+00:00,Venezia,Monza,0.3084,0.2566,0.435,2026-12-19T10:59:35.993687+00:00,,
-Foot|I1|2026-12-20|Genoa|Udinese,Foot,Serie A,2026-12-20T17:00:00+00:00,Genoa,Udinese,0.4359,0.2608,0.3033,2026-12-19T10:59:35.993687+00:00,,
-Foot|I1|2026-12-20|Atalanta|Napoli,Foot,Serie A,2026-12-20T19:45:00+00:00,Atalanta,Napoli,0.3585,0.2628,0.3787,2026-12-19T10:59:35.993687+00:00,,
-Foot|D1|2026-12-19|Mainz|FC Koln,Foot,Bundesliga,2026-12-19T14:30:00+00:00,Mainz,FC Koln,0.4699,0.2403,0.2898,2026-12-19T10:59:35.993687+00:00,,
-Foot|D1|2026-12-20|Freiburg|Stuttgart,Foot,Bundesliga,2026-12-20T14:30:00+00:00,Freiburg,Stuttgart,0.445,0.2339,0.3211,2026-12-19T10:59:35.993687+00:00,,
-Foot|D1|2026-12-20|Union Berlin|Hoffenheim,Foot,Bundesliga,2026-12-20T16:30:00+00:00,Union Berlin,Hoffenheim,0.301,0.2409,0.458,2026-12-19T10:59:35.993687+00:00,,
-Foot|D1|2026-12-20|Schalke 04|M'gladbach,Foot,Bundesliga,2026-12-20T18:30:00+00:00,Schalke 04,M'gladbach,0.295,0.3033,0.4017,2026-12-19T10:59:35.993687+00:00,,
-Foot|P1|2026-12-20|Nacional|Moreirense,Foot,Liga Portugal,2026-12-20T15:30:00+00:00,Nacional,Moreirense,0.4105,0.2598,0.3297,2026-12-19T10:59:35.993687+00:00,,
-Foot|P1|2026-12-20|Estrela|Maritimo,Foot,Liga Portugal,2026-12-20T18:00:00+00:00,Estrela,Maritimo,0.5569,0.2088,0.2342,2026-12-19T10:59:35.993687+00:00,,
-Foot|P1|2026-12-20|Santa Clara|Guimaraes,Foot,Liga Portugal,2026-12-20T20:30:00+00:00,Santa Clara,Guimaraes,0.4259,0.2991,0.275,2026-12-19T10:59:35.993687+00:00,,
-Foot|D2|2026-12-20|Darmstadt|Greuther Furth,Foot,2. Bundesliga,2026-12-20T12:30:00+00:00,Darmstadt,Greuther Furth,0.5367,0.2436,0.2196,2026-12-19T10:59:35.993687+00:00,,
-Foot|D2|2026-12-20|Hannover|Kaiserslautern,Foot,2. Bundesliga,2026-12-20T12:30:00+00:00,Hannover,Kaiserslautern,0.4476,0.2734,0.279,2026-12-19T10:59:35.993687+00:00,,
-Foot|D2|2026-12-20|Heidenheim|Braunschweig,Foot,2. Bundesliga,2026-12-20T12:30:00+00:00,Heidenheim,Braunschweig,0.5145,0.2225,0.263,2026-12-19T10:59:35.993687+00:00,,
-Foot|SP2|2026-12-20|Albacete|Mallorca,Foot,Segunda,2026-12-20T13:00:00+00:00,Albacete,Mallorca,0.2481,0.3414,0.4106,2026-12-19T10:59:35.993687+00:00,,
-Foot|SP2|2026-12-20|Tenerife|Oviedo,Foot,Segunda,2026-12-20T15:15:00+00:00,Tenerife,Oviedo,0.3694,0.2951,0.3355,2026-12-19T10:59:35.993687+00:00,,
-Foot|SP2|2026-12-20|Andorra|Cadiz,Foot,Segunda,2026-12-20T17:30:00+00:00,Andorra,Cadiz,0.5309,0.2281,0.241,2026-12-19T10:59:35.993687+00:00,,
-Foot|SP2|2026-12-20|Sp Gijon|Leganes,Foot,Segunda,2026-12-20T17:30:00+00:00,Sp Gijon,Leganes,0.5214,0.2637,0.2149,2026-12-19T10:59:35.993687+00:00,,
-Foot|SP2|2026-12-20|Castellon|Granada,Foot,Segunda,2026-12-20T20:00:00+00:00,Castellon,Granada,0.6089,0.2261,0.165,2026-12-19T10:59:35.993687+00:00,,
-Foot|I2|2026-12-20|Catanzaro|Arezzo,Foot,Serie B,2026-12-20T14:00:00+00:00,Catanzaro,Arezzo,0.6832,0.1961,0.1207,2026-12-19T10:59:35.993687+00:00,,
-Foot|I2|2026-12-20|Palermo|Virtus Entella,Foot,Serie B,2026-12-20T16:15:00+00:00,Palermo,Virtus Entella,0.7129,0.1928,0.0943,2026-12-19T10:59:35.993687+00:00,,
-Foot|E3|2026-12-20|Colchester|Fleetwood Town,Foot,League Two,2026-12-20T13:00:00+00:00,Colchester,Fleetwood Town,0.4239,0.2973,0.2788,2026-12-19T10:59:35.993687+00:00,,
-Foot|SC0|2026-12-20|Aberdeen|Celtic,Foot,Scottish Prem,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,0.1337,0.1811,0.6853,2026-12-19T10:59:35.993687+00:00,,
-Foot|SC0|2026-12-20|Rangers|Hearts,Foot,Scottish Prem,2026-12-20T14:30:00+00:00,Rangers,Hearts,0.433,0.2244,0.3426,2026-12-19T10:59:35.993687+00:00,,
-Foot|T1|2026-12-19|Buyuksehyr|Erzurumspor,Foot,Süper Lig,2026-12-19T13:00:00+00:00,Buyuksehyr,Erzurumspor,0.7096,0.1944,0.096,2026-12-19T10:59:35.993687+00:00,,
-Foot|T1|2026-12-20|Genclerbirligi|Corum,Foot,Süper Lig,2026-12-20T10:30:00+00:00,Genclerbirligi,Corum,0.4217,0.2508,0.3274,2026-12-19T10:59:35.993687+00:00,,
-Foot|T1|2026-12-20|Samsunspor|Gaziantep,Foot,Süper Lig,2026-12-20T13:00:00+00:00,Samsunspor,Gaziantep,0.5318,0.2481,0.2201,2026-12-19T10:59:35.993687+00:00,,
-Foot|T1|2026-12-20|Besiktas|Rizespor,Foot,Süper Lig,2026-12-20T16:00:00+00:00,Besiktas,Rizespor,0.6396,0.2007,0.1597,2026-12-19T10:59:35.993687+00:00,,
-Foot|G1|2026-12-20|Olympiakos|Panetolikos,Foot,Super League Grèce,2026-12-20T15:00:00+00:00,Olympiakos,Panetolikos,0.8281,0.15,0.022,2026-12-19T10:59:35.993687+00:00,,
-Foot|G1|2026-12-20|Panathinaikos|Iraklis,Foot,Super League Grèce,2026-12-20T15:30:00+00:00,Panathinaikos,Iraklis,0.7768,0.165,0.0581,2026-12-19T10:59:35.993687+00:00,,
-Foot|G1|2026-12-20|OFI Crete|Kalamata,Foot,Super League Grèce,2026-12-20T16:30:00+00:00,OFI Crete,Kalamata,0.4668,0.2619,0.2713,2026-12-19T10:59:35.993687+00:00,,
-Foot|G1|2026-12-20|Aris|AEK,Foot,Super League Grèce,2026-12-20T17:30:00+00:00,Aris,AEK,0.1376,0.2988,0.5636,2026-12-19T10:59:35.993687+00:00,,
+Foot|N1|2026-12-20|Nijmegen|Den Haag,Foot,Eredivisie,2026-12-20T11:15:00+00:00,Nijmegen,Den Haag,0.66,0.1892,0.1508,2026-12-19T10:59:35.993687+00:00,A,3-0
+Foot|N1|2026-12-20|Cambuur|Groningen,Foot,Eredivisie,2026-12-20T13:30:00+00:00,Cambuur,Groningen,0.4323,0.1997,0.368,2026-12-19T10:59:35.993687+00:00,B,1-2
+Foot|N1|2026-12-20|Feyenoord|Twente,Foot,Eredivisie,2026-12-20T13:30:00+00:00,Feyenoord,Twente,0.4118,0.2394,0.3488,2026-12-19T10:59:35.993687+00:00,B,1-4
+Foot|N1|2026-12-20|Go Ahead Eagles|Ajax,Foot,Eredivisie,2026-12-20T15:45:00+00:00,Go Ahead Eagles,Ajax,0.1903,0.2152,0.5944,2026-12-19T10:59:35.993687+00:00,N,0-0
+Foot|N1|2026-12-20|PSV Eindhoven|Zwolle,Foot,Eredivisie,2026-12-20T19:00:00+00:00,PSV Eindhoven,Zwolle,0.858,0.0919,0.0502,2026-12-19T10:59:35.993687+00:00,A,1-0
+Foot|B1|2026-12-20|Standard|Anderlecht,Foot,Jupiler Pro League,2026-12-20T12:30:00+00:00,Standard,Anderlecht,0.3642,0.279,0.3567,2026-12-19T10:59:35.993687+00:00,B,0-2
+Foot|B1|2026-12-20|St Truiden|Kortrijk,Foot,Jupiler Pro League,2026-12-20T15:00:00+00:00,St Truiden,Kortrijk,0.7302,0.166,0.1038,2026-12-19T10:59:35.993687+00:00,A,5-1
+Foot|B1|2026-12-20|St. Gilloise|Club Brugge,Foot,Jupiler Pro League,2026-12-20T17:30:00+00:00,St. Gilloise,Club Brugge,0.5491,0.237,0.2139,2026-12-19T10:59:35.993687+00:00,N,2-2
+Foot|B1|2026-12-20|Westerlo|Gent,Foot,Jupiler Pro League,2026-12-20T18:15:00+00:00,Westerlo,Gent,0.3855,0.2385,0.376,2026-12-19T10:59:35.993687+00:00,A,3-2
+Foot|E0|2026-12-20|Brighton|Ipswich,Foot,Premier League,2026-12-20T14:00:00+00:00,Brighton,Ipswich,0.7827,0.146,0.0713,2026-12-19T10:59:35.993687+00:00,A,4-0
+Foot|E0|2026-12-20|Nott'm Forest|Everton,Foot,Premier League,2026-12-20T14:00:00+00:00,Nott'm Forest,Everton,0.4119,0.3085,0.2797,2026-12-19T10:59:35.993687+00:00,A,2-1
+Foot|E0|2026-12-20|Sunderland|Crystal Palace,Foot,Premier League,2026-12-20T14:00:00+00:00,Sunderland,Crystal Palace,0.419,0.2941,0.2869,2026-12-19T10:59:35.993687+00:00,N,2-2
+Foot|E0|2026-12-20|Arsenal|Man United,Foot,Premier League,2026-12-20T16:30:00+00:00,Arsenal,Man United,0.7076,0.1931,0.0993,2026-12-19T10:59:35.993687+00:00,A,3-2
+Foot|SP1|2026-12-20|Vallecano|Malaga,Foot,La Liga,2026-12-20T13:00:00+00:00,Vallecano,Malaga,0.6915,0.2007,0.1078,2026-12-19T10:59:35.993687+00:00,A,3-2
+Foot|SP1|2026-12-20|Celta|Ath Madrid,Foot,La Liga,2026-12-20T15:15:00+00:00,Celta,Ath Madrid,0.2952,0.2729,0.4319,2026-12-19T10:59:35.993687+00:00,B,0-2
+Foot|SP1|2026-12-20|Alaves|Elche,Foot,La Liga,2026-12-20T17:30:00+00:00,Alaves,Elche,0.4739,0.2683,0.2578,2026-12-19T10:59:35.993687+00:00,A,2-0
+Foot|SP1|2026-12-20|Getafe|Levante,Foot,La Liga,2026-12-20T17:30:00+00:00,Getafe,Levante,0.3386,0.3246,0.3368,2026-12-19T10:59:35.993687+00:00,A,1-0
+Foot|SP1|2026-12-20|La Coruna|Real Madrid,Foot,La Liga,2026-12-20T20:00:00+00:00,La Coruna,Real Madrid,0.1389,0.215,0.6461,2026-12-19T10:59:35.993687+00:00,B,0-3
+Foot|I1|2026-12-20|Fiorentina|Bologna,Foot,Serie A,2026-12-20T11:30:00+00:00,Fiorentina,Bologna,0.3256,0.2521,0.4223,2026-12-19T10:59:35.993687+00:00,B,1-3
+Foot|I1|2026-12-20|Torino|Cagliari,Foot,Serie A,2026-12-20T14:00:00+00:00,Torino,Cagliari,0.443,0.2627,0.2943,2026-12-19T10:59:35.993687+00:00,A,1-0
+Foot|I1|2026-12-20|Venezia|Monza,Foot,Serie A,2026-12-20T14:00:00+00:00,Venezia,Monza,0.3084,0.2566,0.435,2026-12-19T10:59:35.993687+00:00,B,1-2
+Foot|I1|2026-12-20|Genoa|Udinese,Foot,Serie A,2026-12-20T17:00:00+00:00,Genoa,Udinese,0.4359,0.2608,0.3033,2026-12-19T10:59:35.993687+00:00,B,0-2
+Foot|I1|2026-12-20|Atalanta|Napoli,Foot,Serie A,2026-12-20T19:45:00+00:00,Atalanta,Napoli,0.3585,0.2628,0.3787,2026-12-19T10:59:35.993687+00:00,N,2-2
+Foot|D1|2026-12-19|Mainz|FC Koln,Foot,Bundesliga,2026-12-19T14:30:00+00:00,Mainz,FC Koln,0.4699,0.2403,0.2898,2026-12-19T10:59:35.993687+00:00,N,2-2
+Foot|D1|2026-12-20|Freiburg|Stuttgart,Foot,Bundesliga,2026-12-20T14:30:00+00:00,Freiburg,Stuttgart,0.445,0.2339,0.3211,2026-12-19T10:59:35.993687+00:00,A,2-1
+Foot|D1|2026-12-20|Union Berlin|Hoffenheim,Foot,Bundesliga,2026-12-20T16:30:00+00:00,Union Berlin,Hoffenheim,0.301,0.2409,0.458,2026-12-19T10:59:35.993687+00:00,B,1-5
+Foot|D1|2026-12-20|Schalke 04|M'gladbach,Foot,Bundesliga,2026-12-20T18:30:00+00:00,Schalke 04,M'gladbach,0.295,0.3033,0.4017,2026-12-19T10:59:35.993687+00:00,A,2-1
+Foot|P1|2026-12-20|Nacional|Moreirense,Foot,Liga Portugal,2026-12-20T15:30:00+00:00,Nacional,Moreirense,0.4105,0.2598,0.3297,2026-12-19T10:59:35.993687+00:00,N,1-1
+Foot|P1|2026-12-20|Estrela|Maritimo,Foot,Liga Portugal,2026-12-20T18:00:00+00:00,Estrela,Maritimo,0.5569,0.2088,0.2342,2026-12-19T10:59:35.993687+00:00,N,1-1
+Foot|P1|2026-12-20|Santa Clara|Guimaraes,Foot,Liga Portugal,2026-12-20T20:30:00+00:00,Santa Clara,Guimaraes,0.4259,0.2991,0.275,2026-12-19T10:59:35.993687+00:00,N,1-1
+Foot|D2|2026-12-20|Darmstadt|Greuther Furth,Foot,2. Bundesliga,2026-12-20T12:30:00+00:00,Darmstadt,Greuther Furth,0.5367,0.2436,0.2196,2026-12-19T10:59:35.993687+00:00,A,2-0
+Foot|D2|2026-12-20|Hannover|Kaiserslautern,Foot,2. Bundesliga,2026-12-20T12:30:00+00:00,Hannover,Kaiserslautern,0.4476,0.2734,0.279,2026-12-19T10:59:35.993687+00:00,A,3-1
+Foot|D2|2026-12-20|Heidenheim|Braunschweig,Foot,2. Bundesliga,2026-12-20T12:30:00+00:00,Heidenheim,Braunschweig,0.5145,0.2225,0.263,2026-12-19T10:59:35.993687+00:00,A,3-2
+Foot|SP2|2026-12-20|Albacete|Mallorca,Foot,Segunda,2026-12-20T13:00:00+00:00,Albacete,Mallorca,0.2481,0.3414,0.4106,2026-12-19T10:59:35.993687+00:00,N,1-1
+Foot|SP2|2026-12-20|Tenerife|Oviedo,Foot,Segunda,2026-12-20T15:15:00+00:00,Tenerife,Oviedo,0.3694,0.2951,0.3355,2026-12-19T10:59:35.993687+00:00,N,0-0
+Foot|SP2|2026-12-20|Andorra|Cadiz,Foot,Segunda,2026-12-20T17:30:00+00:00,Andorra,Cadiz,0.5309,0.2281,0.241,2026-12-19T10:59:35.993687+00:00,A,1-0
+Foot|SP2|2026-12-20|Sp Gijon|Leganes,Foot,Segunda,2026-12-20T17:30:00+00:00,Sp Gijon,Leganes,0.5214,0.2637,0.2149,2026-12-19T10:59:35.993687+00:00,A,3-0
+Foot|SP2|2026-12-20|Castellon|Granada,Foot,Segunda,2026-12-20T20:00:00+00:00,Castellon,Granada,0.6089,0.2261,0.165,2026-12-19T10:59:35.993687+00:00,A,1-0
+Foot|I2|2026-12-20|Catanzaro|Arezzo,Foot,Serie B,2026-12-20T14:00:00+00:00,Catanzaro,Arezzo,0.6832,0.1961,0.1207,2026-12-19T10:59:35.993687+00:00,N,1-1
+Foot|I2|2026-12-20|Palermo|Virtus Entella,Foot,Serie B,2026-12-20T16:15:00+00:00,Palermo,Virtus Entella,0.7129,0.1928,0.0943,2026-12-19T10:59:35.993687+00:00,A,5-0
+Foot|E3|2026-12-20|Colchester|Fleetwood Town,Foot,League Two,2026-12-20T13:00:00+00:00,Colchester,Fleetwood Town,0.4239,0.2973,0.2788,2026-12-19T10:59:35.993687+00:00,B,0-1
+Foot|SC0|2026-12-20|Aberdeen|Celtic,Foot,Scottish Prem,2026-12-20T12:00:00+00:00,Aberdeen,Celtic,0.1337,0.1811,0.6853,2026-12-19T10:59:35.993687+00:00,B,0-3
+Foot|SC0|2026-12-20|Rangers|Hearts,Foot,Scottish Prem,2026-12-20T14:30:00+00:00,Rangers,Hearts,0.433,0.2244,0.3426,2026-12-19T10:59:35.993687+00:00,A,4-1
+Foot|T1|2026-12-19|Buyuksehyr|Erzurumspor,Foot,Süper Lig,2026-12-19T13:00:00+00:00,Buyuksehyr,Erzurumspor,0.7096,0.1944,0.096,2026-12-19T10:59:35.993687+00:00,N,1-1
+Foot|T1|2026-12-20|Genclerbirligi|Corum,Foot,Süper Lig,2026-12-20T10:30:00+00:00,Genclerbirligi,Corum,0.4217,0.2508,0.3274,2026-12-19T10:59:35.993687+00:00,A,2-1
+Foot|T1|2026-12-20|Samsunspor|Gaziantep,Foot,Süper Lig,2026-12-20T13:00:00+00:00,Samsunspor,Gaziantep,0.5318,0.2481,0.2201,2026-12-19T10:59:35.993687+00:00,N,1-1
+Foot|T1|2026-12-20|Besiktas|Rizespor,Foot,Süper Lig,2026-12-20T16:00:00+00:00,Besiktas,Rizespor,0.6396,0.2007,0.1597,2026-12-19T10:59:35.993687+00:00,A,3-0
+Foot|G1|2026-12-20|Olympiakos|Panetolikos,Foot,Super League Grèce,2026-12-20T15:00:00+00:00,Olympiakos,Panetolikos,0.8281,0.15,0.022,2026-12-19T10:59:35.993687+00:00,A,4-0
+Foot|G1|2026-12-20|Panathinaikos|Iraklis,Foot,Super League Grèce,2026-12-20T15:30:00+00:00,Panathinaikos,Iraklis,0.7768,0.165,0.0581,2026-12-19T10:59:35.993687+00:00,A,3-1
+Foot|G1|2026-12-20|OFI Crete|Kalamata,Foot,Super League Grèce,2026-12-20T16:30:00+00:00,OFI Crete,Kalamata,0.4668,0.2619,0.2713,2026-12-19T10:59:35.993687+00:00,A,1-0
+Foot|G1|2026-12-20|Aris|AEK,Foot,Super League Grèce,2026-12-20T17:30:00+00:00,Aris,AEK,0.1376,0.2988,0.5636,2026-12-19T10:59:35.993687+00:00,N,0-0
 Foot|CDF|2026-12-20|Valenciennes|Lille,Foot,Coupe de France,2026-12-20T13:45:00+00:00,Valenciennes,Lille,0.1397,0.1846,0.6757,2026-12-19T10:59:35.993687+00:00,B,1-3
 Foot|CDF|2026-12-20|Paris FC|Sochaux,Foot,Coupe de France,2026-12-20T13:45:00+00:00,Paris FC,Sochaux,0.7761,0.1578,0.0661,2026-12-19T10:59:35.993687+00:00,B,2-3
 Foot|CDF|2026-12-20|Sablé FC|Stade Rennais,Foot,Coupe de France,2026-12-20T13:45:00+00:00,Sablé FC,Stade Rennais,0.3143,0.1651,0.5206,2026-12-19T10:59:35.993687+00:00,B,0-6
@@ -2072,26 +2072,37 @@ NBA|2026-12-21|Atlanta Hawks|Oklahoma City Thunder,NBA,NBA,2026-12-21T00:00:00+0
 NBA|2026-12-21|Milwaukee Bucks|Golden State Warriors,NBA,NBA,2026-12-21T01:00:00+00:00,Milwaukee Bucks,Golden State Warriors,0.3519,,0.6481,2026-12-19T19:20:56.254807+00:00,B,101-116
 NBA|2026-12-21|Boston Celtics|Detroit Pistons,NBA,NBA,2026-12-21T01:00:00+00:00,Boston Celtics,Detroit Pistons,0.6946,,0.3054,2026-12-19T19:20:56.254807+00:00,A,118-115
 NBA|2026-12-21|LA Clippers|Indiana Pacers,NBA,NBA,2026-12-21T03:00:00+00:00,LA Clippers,Indiana Pacers,0.4238,,0.5762,2026-12-19T19:20:56.254807+00:00,B,124-132
-Foot|E0|2026-12-21|Chelsea|Aston Villa,Foot,Premier League,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,0.4168,0.246,0.3371,2026-12-20T11:06:19.889760+00:00,,
-Foot|SP1|2026-12-21|Ath Bilbao|Betis,Foot,La Liga,2026-12-21T20:00:00+00:00,Ath Bilbao,Betis,0.4024,0.269,0.3286,2026-12-20T11:06:19.889760+00:00,,
-Foot|P1|2026-12-21|Rio Ave|Benfica,Foot,Liga Portugal,2026-12-21T18:45:00+00:00,Rio Ave,Benfica,0.0636,0.1114,0.825,2026-12-20T11:06:19.889760+00:00,,
-Foot|P1|2026-12-21|Famalicao|Porto,Foot,Liga Portugal,2026-12-21T20:45:00+00:00,Famalicao,Porto,0.187,0.2473,0.5657,2026-12-20T11:06:19.889760+00:00,,
-Foot|SP2|2026-12-21|Celta B|Eldense,Foot,Segunda,2026-12-21T19:30:00+00:00,Celta B,Eldense,0.4613,0.2357,0.303,2026-12-20T11:06:19.889760+00:00,,
-Foot|T1|2026-12-21|Trabzonspor|Kocaelispor,Foot,Süper Lig,2026-12-21T17:00:00+00:00,Trabzonspor,Kocaelispor,0.5666,0.2832,0.1502,2026-12-20T11:06:19.889760+00:00,,
+Foot|E0|2026-12-21|Chelsea|Aston Villa,Foot,Premier League,2026-12-21T20:00:00+00:00,Chelsea,Aston Villa,0.4168,0.246,0.3371,2026-12-20T11:06:19.889760+00:00,B,0-2
+Foot|SP1|2026-12-21|Ath Bilbao|Betis,Foot,La Liga,2026-12-21T20:00:00+00:00,Ath Bilbao,Betis,0.4024,0.269,0.3286,2026-12-20T11:06:19.889760+00:00,A,2-1
+Foot|P1|2026-12-21|Rio Ave|Benfica,Foot,Liga Portugal,2026-12-21T18:45:00+00:00,Rio Ave,Benfica,0.0636,0.1114,0.825,2026-12-20T11:06:19.889760+00:00,B,2-5
+Foot|P1|2026-12-21|Famalicao|Porto,Foot,Liga Portugal,2026-12-21T20:45:00+00:00,Famalicao,Porto,0.187,0.2473,0.5657,2026-12-20T11:06:19.889760+00:00,B,3-4
+Foot|SP2|2026-12-21|Celta B|Eldense,Foot,Segunda,2026-12-21T19:30:00+00:00,Celta B,Eldense,0.4613,0.2357,0.303,2026-12-20T11:06:19.889760+00:00,B,1-3
+Foot|T1|2026-12-21|Trabzonspor|Kocaelispor,Foot,Süper Lig,2026-12-21T17:00:00+00:00,Trabzonspor,Kocaelispor,0.5666,0.2832,0.1502,2026-12-20T11:06:19.889760+00:00,B,0-1
 Tennis|2026-12-20|Ekaterina Alexandrova|Joanna Garland,Tennis,WTA · Open BLS de Limoges · Finale,2026-12-20T14:30:00+00:00,Ekaterina Alexandrova,Joanna Garland,0.6451,,0.3549,2026-12-20T11:06:19.889760+00:00,A,
-NBA|2026-12-22|Orlando Magic|Sacramento Kings,NBA,NBA,2026-12-22T00:00:00+00:00,Orlando Magic,Sacramento Kings,0.8122,,0.1878,2026-12-20T19:37:40.949746+00:00,,
-NBA|2026-12-22|Cleveland Cavaliers|New York Knicks,NBA,NBA,2026-12-22T00:00:00+00:00,Cleveland Cavaliers,New York Knicks,0.4424,,0.5576,2026-12-20T19:37:40.949746+00:00,,
-NBA|2026-12-22|Charlotte Hornets|Philadelphia 76ers,NBA,NBA,2026-12-22T00:00:00+00:00,Charlotte Hornets,Philadelphia 76ers,0.6024,,0.3976,2026-12-20T19:37:40.949746+00:00,,
-NBA|2026-12-22|Brooklyn Nets|Portland Trail Blazers,NBA,NBA,2026-12-22T00:30:00+00:00,Brooklyn Nets,Portland Trail Blazers,0.4003,,0.5997,2026-12-20T19:37:40.949746+00:00,,
-NBA|2026-12-22|Miami Heat|Chicago Bulls,NBA,NBA,2026-12-22T00:30:00+00:00,Miami Heat,Chicago Bulls,0.6664,,0.3336,2026-12-20T19:37:40.949746+00:00,,
-NBA|2026-12-22|New Orleans Pelicans|Memphis Grizzlies,NBA,NBA,2026-12-22T01:00:00+00:00,New Orleans Pelicans,Memphis Grizzlies,0.325,,0.675,2026-12-20T19:37:40.949746+00:00,,
-NBA|2026-12-22|Minnesota Timberwolves|Phoenix Suns,NBA,NBA,2026-12-22T01:00:00+00:00,Minnesota Timberwolves,Phoenix Suns,0.7576,,0.2424,2026-12-20T19:37:40.949746+00:00,,
-NBA|2026-12-22|San Antonio Spurs|Milwaukee Bucks,NBA,NBA,2026-12-22T01:00:00+00:00,San Antonio Spurs,Milwaukee Bucks,0.8997,,0.1003,2026-12-20T19:37:40.949746+00:00,,
-NBA|2026-12-22|Los Angeles Lakers|Indiana Pacers,NBA,NBA,2026-12-22T03:00:00+00:00,Los Angeles Lakers,Indiana Pacers,0.6631,,0.3369,2026-12-20T19:37:40.949746+00:00,,
-NBA|2026-12-22|LA Clippers|Denver Nuggets,NBA,NBA,2026-12-22T03:30:00+00:00,LA Clippers,Denver Nuggets,0.4603,,0.5397,2026-12-20T19:37:40.949746+00:00,,
+NBA|2026-12-22|Orlando Magic|Sacramento Kings,NBA,NBA,2026-12-22T00:00:00+00:00,Orlando Magic,Sacramento Kings,0.8122,,0.1878,2026-12-20T19:37:40.949746+00:00,A,136-103
+NBA|2026-12-22|Cleveland Cavaliers|New York Knicks,NBA,NBA,2026-12-22T00:00:00+00:00,Cleveland Cavaliers,New York Knicks,0.4424,,0.5576,2026-12-20T19:37:40.949746+00:00,A,107-100
+NBA|2026-12-22|Charlotte Hornets|Philadelphia 76ers,NBA,NBA,2026-12-22T00:00:00+00:00,Charlotte Hornets,Philadelphia 76ers,0.6024,,0.3976,2026-12-20T19:37:40.949746+00:00,A,107-96
+NBA|2026-12-22|Brooklyn Nets|Portland Trail Blazers,NBA,NBA,2026-12-22T00:30:00+00:00,Brooklyn Nets,Portland Trail Blazers,0.4003,,0.5997,2026-12-20T19:37:40.949746+00:00,A,112-95
+NBA|2026-12-22|Miami Heat|Chicago Bulls,NBA,NBA,2026-12-22T00:30:00+00:00,Miami Heat,Chicago Bulls,0.6664,,0.3336,2026-12-20T19:37:40.949746+00:00,A,128-122
+NBA|2026-12-22|New Orleans Pelicans|Memphis Grizzlies,NBA,NBA,2026-12-22T01:00:00+00:00,New Orleans Pelicans,Memphis Grizzlies,0.325,,0.675,2026-12-20T19:37:40.949746+00:00,B,90-102
+NBA|2026-12-22|Minnesota Timberwolves|Phoenix Suns,NBA,NBA,2026-12-22T01:00:00+00:00,Minnesota Timberwolves,Phoenix Suns,0.7576,,0.2424,2026-12-20T19:37:40.949746+00:00,B,113-119
+NBA|2026-12-22|San Antonio Spurs|Milwaukee Bucks,NBA,NBA,2026-12-22T01:00:00+00:00,San Antonio Spurs,Milwaukee Bucks,0.8997,,0.1003,2026-12-20T19:37:40.949746+00:00,A,118-103
+NBA|2026-12-22|Los Angeles Lakers|Indiana Pacers,NBA,NBA,2026-12-22T03:00:00+00:00,Los Angeles Lakers,Indiana Pacers,0.6631,,0.3369,2026-12-20T19:37:40.949746+00:00,A,109-108
+NBA|2026-12-22|LA Clippers|Denver Nuggets,NBA,NBA,2026-12-22T03:30:00+00:00,LA Clippers,Denver Nuggets,0.4603,,0.5397,2026-12-20T19:37:40.949746+00:00,B,88-126
 Foot|P1|2026-12-22|Sp Braga|Academico Viseu,Foot,Liga Portugal,2026-12-22T18:45:00+00:00,Sp Braga,Academico Viseu,0.5509,0.2303,0.2188,2026-12-21T11:57:56.006762+00:00,,
 Foot|P1|2026-12-22|Sp Lisbon|Estoril,Foot,Liga Portugal,2026-12-22T20:45:00+00:00,Sp Lisbon,Estoril,0.8246,0.1069,0.0684,2026-12-21T11:57:56.006762+00:00,,
 Foot|E2|2026-12-22|Mansfield|Leyton Orient,Foot,League One,2026-12-22T19:45:00+00:00,Mansfield,Leyton Orient,0.3946,0.2681,0.3373,2026-12-21T11:57:56.006762+00:00,,
 NBA|2026-12-23|Washington Wizards|Toronto Raptors,NBA,NBA,2026-12-23T00:00:00+00:00,Washington Wizards,Toronto Raptors,0.5092,,0.4908,2026-12-21T13:30:07.461410+00:00,,
 NBA|2026-12-23|Oklahoma City Thunder|Detroit Pistons,NBA,NBA,2026-12-23T01:00:00+00:00,Oklahoma City Thunder,Detroit Pistons,0.4406,,0.5594,2026-12-21T13:30:07.461410+00:00,,
 NBA|2026-12-23|Golden State Warriors|Dallas Mavericks,NBA,NBA,2026-12-23T03:30:00+00:00,Golden State Warriors,Dallas Mavericks,0.4974,,0.5026,2026-12-21T22:46:32.570510+00:00,,
+Foot|SC1|2026-12-23|Arbroath|Inverness C,Foot,Scottish Championship,2026-12-23T19:30:00+00:00,Arbroath,Inverness C,0.3118,0.303,0.3852,2026-12-22T12:58:34.817418+00:00,,
+Foot|SC1|2026-12-23|Ayr|Morton,Foot,Scottish Championship,2026-12-23T19:45:00+00:00,Ayr,Morton,0.4789,0.2911,0.23,2026-12-22T12:58:34.817418+00:00,,
+Foot|G1|2026-12-23|Olympiakos|AEK,Foot,Super League Grèce,2026-12-23T18:00:00+00:00,Olympiakos,AEK,0.3985,0.3842,0.2173,2026-12-22T12:58:34.817418+00:00,,
+NBA|2026-12-24|Washington Wizards|Cleveland Cavaliers,NBA,NBA,2026-12-24T00:00:00+00:00,Washington Wizards,Cleveland Cavaliers,0.4742,,0.5258,2026-12-22T12:58:34.817418+00:00,,
+NBA|2026-12-24|Orlando Magic|Charlotte Hornets,NBA,NBA,2026-12-24T00:00:00+00:00,Orlando Magic,Charlotte Hornets,0.6261,,0.3739,2026-12-22T12:58:34.817418+00:00,,
+NBA|2026-12-24|Atlanta Hawks|Detroit Pistons,NBA,NBA,2026-12-24T00:00:00+00:00,Atlanta Hawks,Detroit Pistons,0.4955,,0.5045,2026-12-22T12:58:34.817418+00:00,,
+NBA|2026-12-24|Philadelphia 76ers|Houston Rockets,NBA,NBA,2026-12-24T00:30:00+00:00,Philadelphia 76ers,Houston Rockets,0.2743,,0.7257,2026-12-22T12:58:34.817418+00:00,,
+NBA|2026-12-24|New York Knicks|Utah Jazz,NBA,NBA,2026-12-24T00:30:00+00:00,New York Knicks,Utah Jazz,0.6351,,0.3649,2026-12-22T12:58:34.817418+00:00,,
+NBA|2026-12-24|Miami Heat|Chicago Bulls,NBA,NBA,2026-12-24T00:30:00+00:00,Miami Heat,Chicago Bulls,0.687,,0.313,2026-12-22T12:58:34.817418+00:00,,
+NBA|2026-12-24|Brooklyn Nets|San Antonio Spurs,NBA,NBA,2026-12-24T00:30:00+00:00,Brooklyn Nets,San Antonio Spurs,0.2928,,0.7072,2026-12-22T12:58:34.817418+00:00,,
+NBA|2026-12-24|Boston Celtics|Portland Trail Blazers,NBA,NBA,2026-12-24T00:30:00+00:00,Boston Celtics,Portland Trail Blazers,0.8045,,0.1955,2026-12-22T12:58:34.817418+00:00,,
