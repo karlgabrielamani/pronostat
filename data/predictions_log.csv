@@ -2092,9 +2092,9 @@ NBA|2026-12-22|LA Clippers|Denver Nuggets,NBA,NBA,2026-12-22T03:30:00+00:00,LA C
 Foot|P1|2026-12-22|Sp Braga|Academico Viseu,Foot,Liga Portugal,2026-12-22T18:45:00+00:00,Sp Braga,Academico Viseu,0.5509,0.2303,0.2188,2026-12-21T11:57:56.006762+00:00,,
 Foot|P1|2026-12-22|Sp Lisbon|Estoril,Foot,Liga Portugal,2026-12-22T20:45:00+00:00,Sp Lisbon,Estoril,0.8246,0.1069,0.0684,2026-12-21T11:57:56.006762+00:00,,
 Foot|E2|2026-12-22|Mansfield|Leyton Orient,Foot,League One,2026-12-22T19:45:00+00:00,Mansfield,Leyton Orient,0.3946,0.2681,0.3373,2026-12-21T11:57:56.006762+00:00,,
-NBA|2026-12-23|Washington Wizards|Toronto Raptors,NBA,NBA,2026-12-23T00:00:00+00:00,Washington Wizards,Toronto Raptors,0.5092,,0.4908,2026-12-21T13:30:07.461410+00:00,,
-NBA|2026-12-23|Oklahoma City Thunder|Detroit Pistons,NBA,NBA,2026-12-23T01:00:00+00:00,Oklahoma City Thunder,Detroit Pistons,0.4406,,0.5594,2026-12-21T13:30:07.461410+00:00,,
-NBA|2026-12-23|Golden State Warriors|Dallas Mavericks,NBA,NBA,2026-12-23T03:30:00+00:00,Golden State Warriors,Dallas Mavericks,0.4974,,0.5026,2026-12-21T22:46:32.570510+00:00,,
+NBA|2026-12-23|Washington Wizards|Toronto Raptors,NBA,NBA,2026-12-23T00:00:00+00:00,Washington Wizards,Toronto Raptors,0.5092,,0.4908,2026-12-21T13:30:07.461410+00:00,A,109-102
+NBA|2026-12-23|Oklahoma City Thunder|Detroit Pistons,NBA,NBA,2026-12-23T01:00:00+00:00,Oklahoma City Thunder,Detroit Pistons,0.4406,,0.5594,2026-12-21T13:30:07.461410+00:00,B,117-127
+NBA|2026-12-23|Golden State Warriors|Dallas Mavericks,NBA,NBA,2026-12-23T03:30:00+00:00,Golden State Warriors,Dallas Mavericks,0.4974,,0.5026,2026-12-21T22:46:32.570510+00:00,B,118-128
 Foot|SC1|2026-12-23|Arbroath|Inverness C,Foot,Scottish Championship,2026-12-23T19:30:00+00:00,Arbroath,Inverness C,0.3118,0.303,0.3852,2026-12-22T12:58:34.817418+00:00,,
 Foot|SC1|2026-12-23|Ayr|Morton,Foot,Scottish Championship,2026-12-23T19:45:00+00:00,Ayr,Morton,0.4789,0.2911,0.23,2026-12-22T12:58:34.817418+00:00,,
 Foot|G1|2026-12-23|Olympiakos|AEK,Foot,Super League Grèce,2026-12-23T18:00:00+00:00,Olympiakos,AEK,0.3985,0.3842,0.2173,2026-12-22T12:58:34.817418+00:00,,
