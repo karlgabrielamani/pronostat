@@ -2175,14 +2175,14 @@ Foot|SC0|2026-12-26|Kilmarnock|Rangers,Foot,Scottish Prem,2026-12-26T17:45:00+00
 Foot|SC1|2026-12-26|Dunfermline|Raith Rvs,Foot,Scottish Championship,2026-12-26T15:00:00+00:00,Dunfermline,Raith Rvs,0.5009,0.3053,0.1938,2026-12-25T12:35:45.152353+00:00,,
 Foot|SC1|2026-12-26|Livingston|Stenhousemuir,Foot,Scottish Championship,2026-12-26T15:00:00+00:00,Livingston,Stenhousemuir,0.592,0.2582,0.1497,2026-12-25T12:35:45.152353+00:00,,
 Foot|SC1|2026-12-26|Partick|Queens Park,Foot,Scottish Championship,2026-12-26T15:00:00+00:00,Partick,Queens Park,0.7267,0.2007,0.0725,2026-12-25T12:35:45.152353+00:00,,
-NBA|2026-12-26|Washington Wizards|Portland Trail Blazers,NBA,NBA,2026-12-26T18:00:00+00:00,Washington Wizards,Portland Trail Blazers,0.3402,,0.6598,2026-12-25T12:35:45.152353+00:00,,
-NBA|2026-12-26|Atlanta Hawks|Charlotte Hornets,NBA,NBA,2026-12-26T20:30:00+00:00,Atlanta Hawks,Charlotte Hornets,0.7073,,0.2927,2026-12-25T12:35:45.152353+00:00,,
-NBA|2026-12-26|Utah Jazz|Indiana Pacers,NBA,NBA,2026-12-26T22:00:00+00:00,Utah Jazz,Indiana Pacers,0.3681,,0.6319,2026-12-25T12:35:45.152353+00:00,,
-NBA|2026-12-26|Brooklyn Nets|New Orleans Pelicans,NBA,NBA,2026-12-26T23:00:00+00:00,Brooklyn Nets,New Orleans Pelicans,0.7135,,0.2865,2026-12-25T12:35:45.152353+00:00,,
-NBA|2026-12-27|Orlando Magic|Toronto Raptors,NBA,NBA,2026-12-27T00:00:00+00:00,Orlando Magic,Toronto Raptors,0.6477,,0.3523,2026-12-25T12:35:45.152353+00:00,,
-NBA|2026-12-27|Dallas Mavericks|Phoenix Suns,NBA,NBA,2026-12-27T01:00:00+00:00,Dallas Mavericks,Phoenix Suns,0.6879,,0.3121,2026-12-25T20:54:41.466746+00:00,,
-NBA|2026-12-27|Chicago Bulls|Detroit Pistons,NBA,NBA,2026-12-27T01:00:00+00:00,Chicago Bulls,Detroit Pistons,0.5176,,0.4824,2026-12-25T20:54:41.466746+00:00,,
-NBA|2026-12-27|LA Clippers|Memphis Grizzlies,NBA,NBA,2026-12-27T03:30:00+00:00,LA Clippers,Memphis Grizzlies,0.2518,,0.7482,2026-12-25T20:54:41.466746+00:00,,
+NBA|2026-12-26|Washington Wizards|Portland Trail Blazers,NBA,NBA,2026-12-26T18:00:00+00:00,Washington Wizards,Portland Trail Blazers,0.3402,,0.6598,2026-12-25T12:35:45.152353+00:00,A,123-113
+NBA|2026-12-26|Atlanta Hawks|Charlotte Hornets,NBA,NBA,2026-12-26T20:30:00+00:00,Atlanta Hawks,Charlotte Hornets,0.7073,,0.2927,2026-12-25T12:35:45.152353+00:00,B,107-111
+NBA|2026-12-26|Utah Jazz|Indiana Pacers,NBA,NBA,2026-12-26T22:00:00+00:00,Utah Jazz,Indiana Pacers,0.3681,,0.6319,2026-12-25T12:35:45.152353+00:00,B,114-118
+NBA|2026-12-26|Brooklyn Nets|New Orleans Pelicans,NBA,NBA,2026-12-26T23:00:00+00:00,Brooklyn Nets,New Orleans Pelicans,0.7135,,0.2865,2026-12-25T12:35:45.152353+00:00,A,113-110
+NBA|2026-12-27|Orlando Magic|Toronto Raptors,NBA,NBA,2026-12-27T00:00:00+00:00,Orlando Magic,Toronto Raptors,0.6477,,0.3523,2026-12-25T12:35:45.152353+00:00,A,94-84
+NBA|2026-12-27|Dallas Mavericks|Phoenix Suns,NBA,NBA,2026-12-27T01:00:00+00:00,Dallas Mavericks,Phoenix Suns,0.6879,,0.3121,2026-12-25T20:54:41.466746+00:00,A,117-109
+NBA|2026-12-27|Chicago Bulls|Detroit Pistons,NBA,NBA,2026-12-27T01:00:00+00:00,Chicago Bulls,Detroit Pistons,0.5176,,0.4824,2026-12-25T20:54:41.466746+00:00,B,106-115
+NBA|2026-12-27|LA Clippers|Memphis Grizzlies,NBA,NBA,2026-12-27T03:30:00+00:00,LA Clippers,Memphis Grizzlies,0.2518,,0.7482,2026-12-25T20:54:41.466746+00:00,B,100-122
 Foot|B1|2026-12-27|Anderlecht|St Truiden,Foot,Jupiler Pro League,2026-12-27T12:30:00+00:00,Anderlecht,St Truiden,0.4453,0.2371,0.3176,2026-12-26T11:55:48.097147+00:00,,
 Foot|B1|2026-12-27|Genk|Lommel SK,Foot,Jupiler Pro League,2026-12-27T15:00:00+00:00,Genk,Lommel SK,0.5207,0.2423,0.237,2026-12-26T11:55:48.097147+00:00,,
 Foot|B1|2026-12-27|Gent|Antwerp,Foot,Jupiler Pro League,2026-12-27T17:30:00+00:00,Gent,Antwerp,0.4807,0.2583,0.261,2026-12-26T11:55:48.097147+00:00,,
@@ -2217,3 +2217,7 @@ NBA|2026-12-28|LA Clippers|Philadelphia 76ers,NBA,NBA,2026-12-28T02:00:00+00:00,
 Foot|P1|2026-12-28|Maritimo|Sp Braga,Foot,Liga Portugal,2026-12-28T18:00:00+00:00,Maritimo,Sp Braga,0.1338,0.175,0.6912,2026-12-27T12:02:55.574622+00:00,,
 Foot|P1|2026-12-28|Gil Vicente|Arouca,Foot,Liga Portugal,2026-12-28T18:45:00+00:00,Gil Vicente,Arouca,0.4359,0.2791,0.285,2026-12-27T12:02:55.574622+00:00,,
 Foot|P1|2026-12-28|Porto|Nacional,Foot,Liga Portugal,2026-12-28T20:45:00+00:00,Porto,Nacional,0.7713,0.1537,0.0751,2026-12-27T12:02:55.574622+00:00,,
+NBA|2026-12-29|Toronto Raptors|New Orleans Pelicans,NBA,NBA,2026-12-29T00:30:00+00:00,Toronto Raptors,New Orleans Pelicans,0.6569,,0.3431,2026-12-27T20:03:36.506881+00:00,,
+NBA|2026-12-29|Boston Celtics|Cleveland Cavaliers,NBA,NBA,2026-12-29T01:00:00+00:00,Boston Celtics,Cleveland Cavaliers,0.8418,,0.1582,2026-12-27T20:03:36.506881+00:00,,
+NBA|2026-12-29|Phoenix Suns|Golden State Warriors,NBA,NBA,2026-12-29T02:00:00+00:00,Phoenix Suns,Golden State Warriors,0.6576,,0.3424,2026-12-27T20:03:36.506881+00:00,,
+NBA|2026-12-29|Denver Nuggets|Minnesota Timberwolves,NBA,NBA,2026-12-29T03:30:00+00:00,Denver Nuggets,Minnesota Timberwolves,0.5723,,0.4277,2026-12-27T20:03:36.506881+00:00,,
