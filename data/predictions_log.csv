@@ -2262,15 +2262,15 @@ Foot|E3|2026-12-29|Rochdale|Salford,Foot,League Two,2026-12-29T19:45:00+00:00,Ro
 Foot|E3|2026-12-29|Swindon|Exeter,Foot,League Two,2026-12-29T19:45:00+00:00,Swindon,Exeter,0.3351,0.3572,0.3077,2026-12-28T13:17:39.107760+00:00,,
 Foot|E3|2026-12-29|Walsall|Chesterfield,Foot,League Two,2026-12-29T19:45:00+00:00,Walsall,Chesterfield,0.3822,0.2653,0.3525,2026-12-28T13:17:39.107760+00:00,,
 Foot|E3|2026-12-29|York|Fleetwood Town,Foot,League Two,2026-12-29T19:45:00+00:00,York,Fleetwood Town,0.49,0.2439,0.266,2026-12-28T13:17:39.107760+00:00,,
-NBA|2026-12-30|Indiana Pacers|LA Clippers,NBA,NBA,2026-12-30T00:00:00+00:00,Indiana Pacers,LA Clippers,0.7844,,0.2156,2026-12-28T13:17:39.107760+00:00,,
-NBA|2026-12-30|Charlotte Hornets|Orlando Magic,NBA,NBA,2026-12-30T00:00:00+00:00,Charlotte Hornets,Orlando Magic,0.3786,,0.6214,2026-12-28T13:17:39.107760+00:00,,
-NBA|2026-12-30|Atlanta Hawks|Chicago Bulls,NBA,NBA,2026-12-30T00:00:00+00:00,Atlanta Hawks,Chicago Bulls,0.5096,,0.4904,2026-12-28T13:17:39.107760+00:00,,
-NBA|2026-12-30|Oklahoma City Thunder|Milwaukee Bucks,NBA,NBA,2026-12-30T01:00:00+00:00,Oklahoma City Thunder,Milwaukee Bucks,0.8434,,0.1566,2026-12-28T13:17:39.107760+00:00,,
-NBA|2026-12-30|Memphis Grizzlies|San Antonio Spurs,NBA,NBA,2026-12-30T01:00:00+00:00,Memphis Grizzlies,San Antonio Spurs,0.5035,,0.4965,2026-12-28T13:17:39.107760+00:00,,
-NBA|2026-12-30|Dallas Mavericks|Miami Heat,NBA,NBA,2026-12-30T01:00:00+00:00,Dallas Mavericks,Miami Heat,0.7017,,0.2983,2026-12-28T13:17:39.107760+00:00,,
-NBA|2026-12-30|Sacramento Kings|Philadelphia 76ers,NBA,NBA,2026-12-30T03:00:00+00:00,Sacramento Kings,Philadelphia 76ers,0.3584,,0.6416,2026-12-29T00:20:56.839913+00:00,,
-NBA|2026-12-30|Portland Trail Blazers|Brooklyn Nets,NBA,NBA,2026-12-30T03:00:00+00:00,Portland Trail Blazers,Brooklyn Nets,0.5667,,0.4333,2026-12-29T00:20:56.839913+00:00,,
-NBA|2026-12-30|Los Angeles Lakers|Houston Rockets,NBA,NBA,2026-12-30T03:30:00+00:00,Los Angeles Lakers,Houston Rockets,0.4015,,0.5985,2026-12-29T00:20:56.839913+00:00,,
+NBA|2026-12-30|Indiana Pacers|LA Clippers,NBA,NBA,2026-12-30T00:00:00+00:00,Indiana Pacers,LA Clippers,0.7844,,0.2156,2026-12-28T13:17:39.107760+00:00,A,120-118
+NBA|2026-12-30|Charlotte Hornets|Orlando Magic,NBA,NBA,2026-12-30T00:00:00+00:00,Charlotte Hornets,Orlando Magic,0.3786,,0.6214,2026-12-28T13:17:39.107760+00:00,A,102-79
+NBA|2026-12-30|Atlanta Hawks|Chicago Bulls,NBA,NBA,2026-12-30T00:00:00+00:00,Atlanta Hawks,Chicago Bulls,0.5096,,0.4904,2026-12-28T13:17:39.107760+00:00,A,112-111
+NBA|2026-12-30|Oklahoma City Thunder|Milwaukee Bucks,NBA,NBA,2026-12-30T01:00:00+00:00,Oklahoma City Thunder,Milwaukee Bucks,0.8434,,0.1566,2026-12-28T13:17:39.107760+00:00,A,116-104
+NBA|2026-12-30|Memphis Grizzlies|San Antonio Spurs,NBA,NBA,2026-12-30T01:00:00+00:00,Memphis Grizzlies,San Antonio Spurs,0.5035,,0.4965,2026-12-28T13:17:39.107760+00:00,B,104-123
+NBA|2026-12-30|Dallas Mavericks|Miami Heat,NBA,NBA,2026-12-30T01:00:00+00:00,Dallas Mavericks,Miami Heat,0.7017,,0.2983,2026-12-28T13:17:39.107760+00:00,A,115-99
+NBA|2026-12-30|Sacramento Kings|Philadelphia 76ers,NBA,NBA,2026-12-30T03:00:00+00:00,Sacramento Kings,Philadelphia 76ers,0.3584,,0.6416,2026-12-29T00:20:56.839913+00:00,B,85-128
+NBA|2026-12-30|Portland Trail Blazers|Brooklyn Nets,NBA,NBA,2026-12-30T03:00:00+00:00,Portland Trail Blazers,Brooklyn Nets,0.5667,,0.4333,2026-12-29T00:20:56.839913+00:00,A,132-118
+NBA|2026-12-30|Los Angeles Lakers|Houston Rockets,NBA,NBA,2026-12-30T03:30:00+00:00,Los Angeles Lakers,Houston Rockets,0.4015,,0.5985,2026-12-29T00:20:56.839913+00:00,A,131-113
 Foot|E0|2026-12-30|Coventry|Brentford,Foot,Premier League,2026-12-30T19:30:00+00:00,Coventry,Brentford,0.1468,0.2061,0.6472,2026-12-29T13:55:58.830177+00:00,,
 Foot|E0|2026-12-30|Crystal Palace|Bournemouth,Foot,Premier League,2026-12-30T19:30:00+00:00,Crystal Palace,Bournemouth,0.316,0.2658,0.4182,2026-12-29T13:55:58.830177+00:00,,
 Foot|E0|2026-12-30|Fulham|Arsenal,Foot,Premier League,2026-12-30T19:30:00+00:00,Fulham,Arsenal,0.1415,0.2645,0.594,2026-12-29T13:55:58.830177+00:00,,
@@ -2291,3 +2291,12 @@ NBA|2026-12-31|Chicago Bulls|Boston Celtics,NBA,NBA,2026-12-31T01:00:00+00:00,Ch
 NBA|2026-12-31|Utah Jazz|New York Knicks,NBA,NBA,2026-12-31T02:00:00+00:00,Utah Jazz,New York Knicks,0.4648,,0.5352,2026-12-29T21:57:43.555200+00:00,,
 NBA|2026-12-31|Phoenix Suns|Philadelphia 76ers,NBA,NBA,2026-12-31T02:00:00+00:00,Phoenix Suns,Philadelphia 76ers,0.6888,,0.3112,2026-12-29T21:57:43.555200+00:00,,
 NBA|2026-12-31|Golden State Warriors|Houston Rockets,NBA,NBA,2026-12-31T03:00:00+00:00,Golden State Warriors,Houston Rockets,0.322,,0.678,2026-12-29T21:57:43.555200+00:00,,
+Foot|TDP|2026-12-31|Felgueiras 1932|Estrela,Foot,Taça de Portugal,2026-12-31T11:00:00+00:00,Felgueiras 1932,Estrela,0.4835,0.2121,0.3044,2026-12-30T13:08:34.573617+00:00,,
+NBA|2026-12-31|Charlotte Hornets|San Antonio Spurs,NBA,NBA,2026-12-31T18:00:00+00:00,Charlotte Hornets,San Antonio Spurs,0.3045,,0.6955,2026-12-30T13:08:34.573617+00:00,,
+NBA|2026-12-31|Indiana Pacers|Orlando Magic,NBA,NBA,2026-12-31T20:00:00+00:00,Indiana Pacers,Orlando Magic,0.6013,,0.3987,2026-12-30T13:08:34.573617+00:00,,
+NBA|2026-12-31|Cleveland Cavaliers|LA Clippers,NBA,NBA,2026-12-31T20:00:00+00:00,Cleveland Cavaliers,LA Clippers,0.668,,0.332,2026-12-30T13:08:34.573617+00:00,,
+NBA|2026-12-31|Atlanta Hawks|Milwaukee Bucks,NBA,NBA,2026-12-31T20:00:00+00:00,Atlanta Hawks,Milwaukee Bucks,0.801,,0.199,2026-12-30T13:08:34.573617+00:00,,
+NBA|2026-12-31|Minnesota Timberwolves|Denver Nuggets,NBA,NBA,2026-12-31T21:00:00+00:00,Minnesota Timberwolves,Denver Nuggets,0.6015,,0.3985,2026-12-30T13:08:34.573617+00:00,,
+NBA|2026-12-31|Sacramento Kings|Brooklyn Nets,NBA,NBA,2026-12-31T23:00:00+00:00,Sacramento Kings,Brooklyn Nets,0.3065,,0.6935,2026-12-30T13:08:34.573617+00:00,,
+NBA|2027-01-01|Oklahoma City Thunder|Miami Heat,NBA,NBA,2027-01-01T01:00:00+00:00,Oklahoma City Thunder,Miami Heat,0.7288,,0.2712,2026-12-30T13:08:34.573617+00:00,,
+NBA|2027-01-01|New Orleans Pelicans|Los Angeles Lakers,NBA,NBA,2027-01-01T01:00:00+00:00,New Orleans Pelicans,Los Angeles Lakers,0.2936,,0.7064,2026-12-30T13:08:34.573617+00:00,,
