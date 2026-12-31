@@ -2201,7 +2201,7 @@ Foot|I2|2026-12-27|Virtus Entella|Benevento,Foot,Serie B,2026-12-27T14:00:00+00:
 Foot|I2|2026-12-27|Cesena|Pisa,Foot,Serie B,2026-12-27T16:15:00+00:00,Cesena,Pisa,0.3613,0.2805,0.3583,2026-12-26T11:55:48.097147+00:00,A,2-0
 Foot|I2|2026-12-27|Sampdoria|Verona,Foot,Serie B,2026-12-27T18:30:00+00:00,Sampdoria,Verona,0.3425,0.2985,0.359,2026-12-26T11:55:48.097147+00:00,B,2-3
 Foot|SC0|2026-12-27|Hearts|Hibernian,Foot,Scottish Prem,2026-12-27T12:00:00+00:00,Hearts,Hibernian,0.6051,0.1998,0.1951,2026-12-26T11:55:48.097147+00:00,A,1-0
-Foot|FRI|2026-12-27|Arabie saoudite|Qatar,Foot,Matchs amicaux,2026-12-27T15:00:00+00:00,Arabie saoudite,Qatar,0.6001,0.253,0.1469,2026-12-26T11:55:48.097147+00:00,,
+Foot|FRI|2026-12-27|Arabie saoudite|Qatar,Foot,Matchs amicaux,2026-12-27T15:00:00+00:00,Arabie saoudite,Qatar,0.6001,0.253,0.1469,2026-12-26T11:55:48.097147+00:00,X,
 NBA|2026-12-27|Houston Rockets|Oklahoma City Thunder,NBA,NBA,2026-12-27T20:30:00+00:00,Houston Rockets,Oklahoma City Thunder,0.7117,,0.2883,2026-12-26T11:55:48.097147+00:00,B,102-119
 NBA|2026-12-27|Miami Heat|Charlotte Hornets,NBA,NBA,2026-12-27T23:00:00+00:00,Miami Heat,Charlotte Hornets,0.7019,,0.2981,2026-12-26T11:55:48.097147+00:00,B,123-129
 NBA|2026-12-27|Cleveland Cavaliers|Washington Wizards,NBA,NBA,2026-12-27T23:00:00+00:00,Cleveland Cavaliers,Washington Wizards,0.7298,,0.2702,2026-12-26T11:55:48.097147+00:00,A,123-104
@@ -2337,3 +2337,5 @@ NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,NBA,2027-01-01T22:00:00+
 NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,NBA,2027-01-02T00:30:00+00:00,Toronto Raptors,LA Clippers,0.6882,,0.3118,2026-12-31T13:28:34.137810+00:00,,
 NBA|2027-01-02|Detroit Pistons|Orlando Magic,NBA,NBA,2027-01-02T00:30:00+00:00,Detroit Pistons,Orlando Magic,0.573,,0.427,2026-12-31T13:28:34.137810+00:00,,
 NBA|2027-01-02|Milwaukee Bucks|Philadelphia 76ers,NBA,NBA,2027-01-02T01:00:00+00:00,Milwaukee Bucks,Philadelphia 76ers,0.3146,,0.6854,2026-12-31T13:28:34.137810+00:00,,
+NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,NBA,2027-01-02T01:30:00+00:00,Houston Rockets,Dallas Mavericks,0.5781,,0.4219,2026-12-31T21:35:24.083349+00:00,,
+NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,NBA,2027-01-02T02:30:00+00:00,Utah Jazz,Boston Celtics,0.1854,,0.8146,2026-12-31T21:35:24.083349+00:00,,
