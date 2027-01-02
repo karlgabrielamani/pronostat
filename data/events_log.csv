@@ -14504,22 +14504,22 @@ NBA|2027-01-01|New Orleans Pelicans|Los Angeles Lakers,NBA,2027-01-01T01:00:00+0
 NBA|2027-01-01|Phoenix Suns|New York Knicks,NBA,2027-01-01T02:00:00+00:00,Total plus de 202.5 pts,0.7803,2026-12-31T13:28:34.588075+00:00,1.0,0.7752
 NBA|2027-01-01|Phoenix Suns|New York Knicks,NBA,2027-01-01T02:00:00+00:00,Total moins de 232.5 pts,0.7644,2026-12-31T13:28:34.588075+00:00,1.0,0.8146
 NBA|2027-01-01|Phoenix Suns|New York Knicks,NBA,2027-01-01T02:00:00+00:00,Extérieur plus de 98.5 pts,0.7977,2026-12-31T13:28:34.588075+00:00,1.0,0.7862
-NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,2027-01-01T22:00:00+00:00,Total plus de 204.5 pts,0.7753,2026-12-31T13:28:34.588075+00:00,1,0.7265
-NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,2027-01-01T22:00:00+00:00,Total moins de 234.5 pts,0.7695,2026-12-31T13:28:34.588075+00:00,1,0.9111
-NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,2027-01-01T22:00:00+00:00,Domicile plus de 91.5 pts,0.7968,2026-12-31T13:28:34.588075+00:00,1,0.7932
-NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,2027-01-01T22:00:00+00:00,Extérieur plus de 107.5 pts,0.8021,2026-12-31T13:28:34.588075+00:00,1,0.7895
-NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Total plus de 205.5 pts,0.7865,2026-12-31T13:28:34.588075+00:00,1,0.7752
-NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Total moins de 235.5 pts,0.7578,2026-12-31T13:28:34.588075+00:00,1,0.7482
-NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Domicile plus de 103.5 pts,0.8081,2026-12-31T13:28:34.588075+00:00,1,0.8298
-NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Extérieur plus de 96.5 pts,0.808,2026-12-31T13:28:34.588075+00:00,0,0.8438
-NBA|2027-01-02|Detroit Pistons|Orlando Magic,NBA,2027-01-02T00:30:00+00:00,Total plus de 196.5 pts,0.7866,2026-12-31T13:28:34.588075+00:00,1,0.7752
-NBA|2027-01-02|Detroit Pistons|Orlando Magic,NBA,2027-01-02T00:30:00+00:00,Total moins de 226.5 pts,0.7576,2026-12-31T13:28:34.588075+00:00,1,0.7482
-NBA|2027-01-02|Detroit Pistons|Orlando Magic,NBA,2027-01-02T00:30:00+00:00,Domicile plus de 97.5 pts,0.7926,2026-12-31T13:28:34.588075+00:00,1,0.7412
-NBA|2027-01-02|Detroit Pistons|Orlando Magic,NBA,2027-01-02T00:30:00+00:00,Extérieur plus de 94.5 pts,0.8012,2026-12-31T13:28:34.588075+00:00,1,0.7895
-NBA|2027-01-02|Milwaukee Bucks|Philadelphia 76ers,NBA,2027-01-02T01:00:00+00:00,Total plus de 208.5 pts,0.7864,2026-12-31T13:28:34.588075+00:00,1,0.7752
-NBA|2027-01-02|Milwaukee Bucks|Philadelphia 76ers,NBA,2027-01-02T01:00:00+00:00,Total moins de 238.5 pts,0.7579,2026-12-31T13:28:34.588075+00:00,1,0.7482
-NBA|2027-01-02|Milwaukee Bucks|Philadelphia 76ers,NBA,2027-01-02T01:00:00+00:00,Domicile plus de 98.5 pts,0.798,2026-12-31T13:28:34.588075+00:00,1,0.7932
-NBA|2027-01-02|Milwaukee Bucks|Philadelphia 76ers,NBA,2027-01-02T01:00:00+00:00,Extérieur plus de 105.5 pts,0.7955,2026-12-31T13:28:34.588075+00:00,1,0.7862
+NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,2027-01-01T22:00:00+00:00,Total plus de 204.5 pts,0.7753,2026-12-31T13:28:34.588075+00:00,1.0,0.7265
+NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,2027-01-01T22:00:00+00:00,Total moins de 234.5 pts,0.7695,2026-12-31T13:28:34.588075+00:00,1.0,0.9111
+NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,2027-01-01T22:00:00+00:00,Domicile plus de 91.5 pts,0.7968,2026-12-31T13:28:34.588075+00:00,1.0,0.7932
+NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,2027-01-01T22:00:00+00:00,Extérieur plus de 107.5 pts,0.8021,2026-12-31T13:28:34.588075+00:00,1.0,0.7895
+NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Total plus de 205.5 pts,0.7865,2026-12-31T13:28:34.588075+00:00,1.0,0.7752
+NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Total moins de 235.5 pts,0.7578,2026-12-31T13:28:34.588075+00:00,1.0,0.7482
+NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Domicile plus de 103.5 pts,0.8081,2026-12-31T13:28:34.588075+00:00,1.0,0.8298
+NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Extérieur plus de 96.5 pts,0.808,2026-12-31T13:28:34.588075+00:00,0.0,0.8438
+NBA|2027-01-02|Detroit Pistons|Orlando Magic,NBA,2027-01-02T00:30:00+00:00,Total plus de 196.5 pts,0.7866,2026-12-31T13:28:34.588075+00:00,1.0,0.7752
+NBA|2027-01-02|Detroit Pistons|Orlando Magic,NBA,2027-01-02T00:30:00+00:00,Total moins de 226.5 pts,0.7576,2026-12-31T13:28:34.588075+00:00,1.0,0.7482
+NBA|2027-01-02|Detroit Pistons|Orlando Magic,NBA,2027-01-02T00:30:00+00:00,Domicile plus de 97.5 pts,0.7926,2026-12-31T13:28:34.588075+00:00,1.0,0.7412
+NBA|2027-01-02|Detroit Pistons|Orlando Magic,NBA,2027-01-02T00:30:00+00:00,Extérieur plus de 94.5 pts,0.8012,2026-12-31T13:28:34.588075+00:00,1.0,0.7895
+NBA|2027-01-02|Milwaukee Bucks|Philadelphia 76ers,NBA,2027-01-02T01:00:00+00:00,Total plus de 208.5 pts,0.7864,2026-12-31T13:28:34.588075+00:00,1.0,0.7752
+NBA|2027-01-02|Milwaukee Bucks|Philadelphia 76ers,NBA,2027-01-02T01:00:00+00:00,Total moins de 238.5 pts,0.7579,2026-12-31T13:28:34.588075+00:00,1.0,0.7482
+NBA|2027-01-02|Milwaukee Bucks|Philadelphia 76ers,NBA,2027-01-02T01:00:00+00:00,Domicile plus de 98.5 pts,0.798,2026-12-31T13:28:34.588075+00:00,1.0,0.7932
+NBA|2027-01-02|Milwaukee Bucks|Philadelphia 76ers,NBA,2027-01-02T01:00:00+00:00,Extérieur plus de 105.5 pts,0.7955,2026-12-31T13:28:34.588075+00:00,1.0,0.7862
 NBA|2026-12-31|Sacramento Kings|Brooklyn Nets,NBA,2026-12-31T23:00:00+00:00,Domicile plus de 97.5 pts,0.8008,2026-12-31T21:35:24.540172+00:00,1.0,0.7985
 NBA|2027-01-01|New Orleans Pelicans|Los Angeles Lakers,NBA,2027-01-01T01:00:00+00:00,Total plus de 209.5 pts,0.7769,2026-12-31T21:35:24.540172+00:00,1.0,0.7325
 NBA|2027-01-01|New Orleans Pelicans|Los Angeles Lakers,NBA,2027-01-01T01:00:00+00:00,Total moins de 239.5 pts,0.7679,2026-12-31T21:35:24.540172+00:00,1.0,0.8791
@@ -14528,17 +14528,17 @@ NBA|2027-01-01|New Orleans Pelicans|Los Angeles Lakers,NBA,2027-01-01T01:00:00+0
 NBA|2027-01-01|Phoenix Suns|New York Knicks,NBA,2027-01-01T02:00:00+00:00,Total plus de 198.5 pts,0.7754,2026-12-31T21:35:24.540172+00:00,1.0,0.7325
 NBA|2027-01-01|Phoenix Suns|New York Knicks,NBA,2027-01-01T02:00:00+00:00,Total moins de 228.5 pts,0.7694,2026-12-31T21:35:24.540172+00:00,1.0,0.8791
 NBA|2027-01-01|Phoenix Suns|New York Knicks,NBA,2027-01-01T02:00:00+00:00,Extérieur plus de 93.5 pts,0.8128,2026-12-31T21:35:24.540172+00:00,1.0,0.9014
-NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Total plus de 204.5 pts,0.787,2026-12-31T21:35:24.540172+00:00,1,0.7839
-NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Total moins de 234.5 pts,0.7573,2026-12-31T21:35:24.540172+00:00,1,0.7483
-NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Domicile plus de 102.5 pts,0.8092,2026-12-31T21:35:24.540172+00:00,1,0.8367
-NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,2027-01-02T01:30:00+00:00,Total plus de 208.5 pts,0.7833,2026-12-31T21:35:24.540172+00:00,1,0.7839
-NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,2027-01-02T01:30:00+00:00,Total moins de 238.5 pts,0.7613,2026-12-31T21:35:24.540172+00:00,1,0.8169
-NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,2027-01-02T01:30:00+00:00,Domicile plus de 103.5 pts,0.792,2026-12-31T21:35:24.540172+00:00,1,0.6429
-NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,2027-01-02T01:30:00+00:00,Extérieur plus de 100.5 pts,0.7964,2026-12-31T21:35:24.540172+00:00,1,0.7875
-NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Total plus de 212.5 pts,0.7728,2026-12-31T21:35:24.540172+00:00,1,0.7325
-NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Total moins de 242.5 pts,0.772,2026-12-31T21:35:24.540172+00:00,1,0.8791
-NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Domicile plus de 96.5 pts,0.8114,2026-12-31T21:35:24.540172+00:00,1,0.8367
-NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Extérieur plus de 109.5 pts,0.8063,2026-12-31T21:35:24.540172+00:00,1,0.7899
+NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Total plus de 204.5 pts,0.787,2026-12-31T21:35:24.540172+00:00,1.0,0.7839
+NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Total moins de 234.5 pts,0.7573,2026-12-31T21:35:24.540172+00:00,1.0,0.7483
+NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Domicile plus de 102.5 pts,0.8092,2026-12-31T21:35:24.540172+00:00,1.0,0.8367
+NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,2027-01-02T01:30:00+00:00,Total plus de 208.5 pts,0.7833,2026-12-31T21:35:24.540172+00:00,1.0,0.7839
+NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,2027-01-02T01:30:00+00:00,Total moins de 238.5 pts,0.7613,2026-12-31T21:35:24.540172+00:00,1.0,0.8169
+NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,2027-01-02T01:30:00+00:00,Domicile plus de 103.5 pts,0.792,2026-12-31T21:35:24.540172+00:00,1.0,0.6429
+NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,2027-01-02T01:30:00+00:00,Extérieur plus de 100.5 pts,0.7964,2026-12-31T21:35:24.540172+00:00,1.0,0.7875
+NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Total plus de 212.5 pts,0.7728,2026-12-31T21:35:24.540172+00:00,1.0,0.7325
+NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Total moins de 242.5 pts,0.772,2026-12-31T21:35:24.540172+00:00,1.0,0.8791
+NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Domicile plus de 96.5 pts,0.8114,2026-12-31T21:35:24.540172+00:00,1.0,0.8367
+NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Extérieur plus de 109.5 pts,0.8063,2026-12-31T21:35:24.540172+00:00,1.0,0.7899
 Foot|E0|2027-01-02|Brighton|Man United,Foot,2027-01-02T12:30:00+00:00,"Plus de 1,5 but",0.8204,2027-01-01T13:57:05.928930+00:00,,0.8226
 Foot|E0|2027-01-02|Brighton|Man United,Foot,2027-01-02T12:30:00+00:00,"Plus de 2,5 buts",0.5881,2027-01-01T13:57:05.928930+00:00,,0.6364
 Foot|E0|2027-01-02|Brighton|Man United,Foot,2027-01-02T12:30:00+00:00,"Moins de 2,5 buts",0.4119,2027-01-01T13:57:05.928930+00:00,,0.3636
@@ -14915,26 +14915,26 @@ Foot|FRI|2027-01-02|Arabie saoudite|Jordanie,Foot,2027-01-02T15:00:00+00:00,"Moi
 Foot|FRI|2027-01-02|Arabie saoudite|Jordanie,Foot,2027-01-02T15:00:00+00:00,Domicile marque,0.6996,2027-01-01T13:57:05.928930+00:00,,0.6812
 Foot|FRI|2027-01-02|Arabie saoudite|Jordanie,Foot,2027-01-02T15:00:00+00:00,Extérieur marque,0.6762,2027-01-01T13:57:05.928930+00:00,,0.679
 Foot|FRI|2027-01-02|Arabie saoudite|Jordanie,Foot,2027-01-02T15:00:00+00:00,Les deux équipes marquent,0.4731,2027-01-01T13:57:05.928930+00:00,,0.5055
-NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,2027-01-01T22:00:00+00:00,Domicile plus de 90.5 pts,0.7988,2027-01-01T13:57:05.928930+00:00,1,0.7985
-NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,2027-01-01T22:00:00+00:00,Extérieur plus de 108.5 pts,0.7979,2027-01-01T13:57:05.928930+00:00,1,0.7875
-NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Total plus de 207.5 pts,0.7819,2027-01-01T13:57:05.928930+00:00,1,0.7839
-NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Total moins de 237.5 pts,0.7633,2027-01-01T13:57:05.928930+00:00,1,0.8169
-NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Extérieur plus de 98.5 pts,0.7956,2027-01-01T13:57:05.928930+00:00,0,0.7875
-NBA|2027-01-02|Detroit Pistons|Orlando Magic,NBA,2027-01-02T00:30:00+00:00,Total plus de 199.5 pts,0.774,2027-01-01T13:57:05.928930+00:00,1,0.7325
-NBA|2027-01-02|Detroit Pistons|Orlando Magic,NBA,2027-01-02T00:30:00+00:00,Total moins de 229.5 pts,0.7714,2027-01-01T13:57:05.928930+00:00,1,0.8791
-NBA|2027-01-02|Detroit Pistons|Orlando Magic,NBA,2027-01-02T00:30:00+00:00,Extérieur plus de 96.5 pts,0.7995,2027-01-01T13:57:05.928930+00:00,1,0.7875
-NBA|2027-01-02|Milwaukee Bucks|Philadelphia 76ers,NBA,2027-01-02T01:00:00+00:00,Total plus de 214.5 pts,0.7871,2027-01-01T13:57:05.928930+00:00,0,0.7839
-NBA|2027-01-02|Milwaukee Bucks|Philadelphia 76ers,NBA,2027-01-02T01:00:00+00:00,Total moins de 244.5 pts,0.7577,2027-01-01T13:57:05.928930+00:00,1,0.7483
-NBA|2027-01-02|Milwaukee Bucks|Philadelphia 76ers,NBA,2027-01-02T01:00:00+00:00,Domicile plus de 101.5 pts,0.7961,2027-01-01T13:57:05.928930+00:00,0,0.7985
-NBA|2027-01-02|Milwaukee Bucks|Philadelphia 76ers,NBA,2027-01-02T01:00:00+00:00,Extérieur plus de 108.5 pts,0.7984,2027-01-01T13:57:05.928930+00:00,1,0.7875
-NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,2027-01-02T01:30:00+00:00,Total plus de 209.5 pts,0.7835,2027-01-01T13:57:05.928930+00:00,1,0.7839
-NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,2027-01-02T01:30:00+00:00,Total moins de 239.5 pts,0.7616,2027-01-01T13:57:05.928930+00:00,1,0.8169
-NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,2027-01-02T01:30:00+00:00,Domicile plus de 105.5 pts,0.7985,2027-01-01T13:57:05.928930+00:00,0,0.7985
-NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,2027-01-02T01:30:00+00:00,Extérieur plus de 98.5 pts,0.8128,2027-01-01T13:57:05.928930+00:00,1,0.9014
-NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Total plus de 207.5 pts,0.7869,2027-01-01T13:57:05.928930+00:00,1,0.7839
-NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Total moins de 237.5 pts,0.7579,2027-01-01T13:57:05.928930+00:00,1,0.7483
-NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Domicile plus de 94.5 pts,0.8072,2027-01-01T13:57:05.928930+00:00,1,0.8367
-NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Extérieur plus de 107.5 pts,0.8095,2027-01-01T13:57:05.928930+00:00,1,0.875
+NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,2027-01-01T22:00:00+00:00,Domicile plus de 90.5 pts,0.7988,2027-01-01T13:57:05.928930+00:00,1.0,0.7985
+NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,2027-01-01T22:00:00+00:00,Extérieur plus de 108.5 pts,0.7979,2027-01-01T13:57:05.928930+00:00,1.0,0.7875
+NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Total plus de 207.5 pts,0.7819,2027-01-01T13:57:05.928930+00:00,1.0,0.7839
+NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Total moins de 237.5 pts,0.7633,2027-01-01T13:57:05.928930+00:00,1.0,0.8169
+NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Extérieur plus de 98.5 pts,0.7956,2027-01-01T13:57:05.928930+00:00,0.0,0.7875
+NBA|2027-01-02|Detroit Pistons|Orlando Magic,NBA,2027-01-02T00:30:00+00:00,Total plus de 199.5 pts,0.774,2027-01-01T13:57:05.928930+00:00,1.0,0.7325
+NBA|2027-01-02|Detroit Pistons|Orlando Magic,NBA,2027-01-02T00:30:00+00:00,Total moins de 229.5 pts,0.7714,2027-01-01T13:57:05.928930+00:00,1.0,0.8791
+NBA|2027-01-02|Detroit Pistons|Orlando Magic,NBA,2027-01-02T00:30:00+00:00,Extérieur plus de 96.5 pts,0.7995,2027-01-01T13:57:05.928930+00:00,1.0,0.7875
+NBA|2027-01-02|Milwaukee Bucks|Philadelphia 76ers,NBA,2027-01-02T01:00:00+00:00,Total plus de 214.5 pts,0.7871,2027-01-01T13:57:05.928930+00:00,0.0,0.7839
+NBA|2027-01-02|Milwaukee Bucks|Philadelphia 76ers,NBA,2027-01-02T01:00:00+00:00,Total moins de 244.5 pts,0.7577,2027-01-01T13:57:05.928930+00:00,1.0,0.7483
+NBA|2027-01-02|Milwaukee Bucks|Philadelphia 76ers,NBA,2027-01-02T01:00:00+00:00,Domicile plus de 101.5 pts,0.7961,2027-01-01T13:57:05.928930+00:00,0.0,0.7985
+NBA|2027-01-02|Milwaukee Bucks|Philadelphia 76ers,NBA,2027-01-02T01:00:00+00:00,Extérieur plus de 108.5 pts,0.7984,2027-01-01T13:57:05.928930+00:00,1.0,0.7875
+NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,2027-01-02T01:30:00+00:00,Total plus de 209.5 pts,0.7835,2027-01-01T13:57:05.928930+00:00,1.0,0.7839
+NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,2027-01-02T01:30:00+00:00,Total moins de 239.5 pts,0.7616,2027-01-01T13:57:05.928930+00:00,1.0,0.8169
+NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,2027-01-02T01:30:00+00:00,Domicile plus de 105.5 pts,0.7985,2027-01-01T13:57:05.928930+00:00,0.0,0.7985
+NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,2027-01-02T01:30:00+00:00,Extérieur plus de 98.5 pts,0.8128,2027-01-01T13:57:05.928930+00:00,1.0,0.9014
+NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Total plus de 207.5 pts,0.7869,2027-01-01T13:57:05.928930+00:00,1.0,0.7839
+NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Total moins de 237.5 pts,0.7579,2027-01-01T13:57:05.928930+00:00,1.0,0.7483
+NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Domicile plus de 94.5 pts,0.8072,2027-01-01T13:57:05.928930+00:00,1.0,0.8367
+NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Extérieur plus de 107.5 pts,0.8095,2027-01-01T13:57:05.928930+00:00,1.0,0.875
 NBA|2027-01-02|Charlotte Hornets|Cleveland Cavaliers,NBA,2027-01-02T18:00:00+00:00,Total plus de 212.5 pts,0.7821,2027-01-01T13:57:05.928930+00:00,,0.7839
 NBA|2027-01-02|Charlotte Hornets|Cleveland Cavaliers,NBA,2027-01-02T18:00:00+00:00,Total moins de 242.5 pts,0.763,2027-01-01T13:57:05.928930+00:00,,0.8169
 NBA|2027-01-02|Charlotte Hornets|Cleveland Cavaliers,NBA,2027-01-02T18:00:00+00:00,Domicile plus de 105.5 pts,0.8129,2027-01-01T13:57:05.928930+00:00,,0.9231
@@ -14967,14 +14967,14 @@ NBA|2027-01-03|Golden State Warriors|Brooklyn Nets,NBA,2027-01-03T01:30:00+00:00
 NBA|2027-01-03|Golden State Warriors|Brooklyn Nets,NBA,2027-01-03T01:30:00+00:00,Total moins de 238.5 pts,0.7667,2027-01-01T13:57:05.928930+00:00,,0.8791
 NBA|2027-01-03|Golden State Warriors|Brooklyn Nets,NBA,2027-01-03T01:30:00+00:00,Domicile plus de 100.5 pts,0.808,2027-01-01T13:57:05.928930+00:00,,0.8367
 NBA|2027-01-03|Golden State Warriors|Brooklyn Nets,NBA,2027-01-03T01:30:00+00:00,Extérieur plus de 102.5 pts,0.7959,2027-01-01T13:57:05.928930+00:00,,0.7875
-NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,2027-01-01T22:00:00+00:00,Total plus de 200.5 pts,0.7806,2027-01-01T21:52:11.984282+00:00,1,0.7906
-NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,2027-01-01T22:00:00+00:00,Total moins de 230.5 pts,0.7646,2027-01-01T21:52:11.984282+00:00,1,0.8193
-NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,2027-01-01T22:00:00+00:00,Extérieur plus de 104.5 pts,0.8012,2027-01-01T21:52:11.984282+00:00,1,0.7948
-NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Extérieur plus de 95.5 pts,0.8062,2027-01-01T21:52:11.984282+00:00,0,0.7948
-NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,2027-01-02T01:30:00+00:00,Domicile plus de 104.5 pts,0.8105,2027-01-01T21:52:11.984282+00:00,0,0.8431
-NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Total plus de 205.5 pts,0.7827,2027-01-01T21:52:11.984282+00:00,1,0.7906
-NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Total moins de 235.5 pts,0.7624,2027-01-01T21:52:11.984282+00:00,1,0.8116
-NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Extérieur plus de 105.5 pts,0.803,2027-01-01T21:52:11.984282+00:00,1,0.7948
+NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,2027-01-01T22:00:00+00:00,Total plus de 200.5 pts,0.7806,2027-01-01T21:52:11.984282+00:00,1.0,0.7906
+NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,2027-01-01T22:00:00+00:00,Total moins de 230.5 pts,0.7646,2027-01-01T21:52:11.984282+00:00,1.0,0.8193
+NBA|2027-01-01|Washington Wizards|San Antonio Spurs,NBA,2027-01-01T22:00:00+00:00,Extérieur plus de 104.5 pts,0.8012,2027-01-01T21:52:11.984282+00:00,1.0,0.7948
+NBA|2027-01-02|Toronto Raptors|LA Clippers,NBA,2027-01-02T00:30:00+00:00,Extérieur plus de 95.5 pts,0.8062,2027-01-01T21:52:11.984282+00:00,0.0,0.7948
+NBA|2027-01-02|Houston Rockets|Dallas Mavericks,NBA,2027-01-02T01:30:00+00:00,Domicile plus de 104.5 pts,0.8105,2027-01-01T21:52:11.984282+00:00,0.0,0.8431
+NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Total plus de 205.5 pts,0.7827,2027-01-01T21:52:11.984282+00:00,1.0,0.7906
+NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Total moins de 235.5 pts,0.7624,2027-01-01T21:52:11.984282+00:00,1.0,0.8116
+NBA|2027-01-02|Utah Jazz|Boston Celtics,NBA,2027-01-02T02:30:00+00:00,Extérieur plus de 105.5 pts,0.803,2027-01-01T21:52:11.984282+00:00,1.0,0.7948
 NBA|2027-01-03|Chicago Bulls|Los Angeles Lakers,NBA,2027-01-03T01:00:00+00:00,Total plus de 215.5 pts,0.7821,2027-01-01T21:52:11.984282+00:00,,0.7906
 NBA|2027-01-03|Chicago Bulls|Los Angeles Lakers,NBA,2027-01-03T01:00:00+00:00,Total moins de 245.5 pts,0.763,2027-01-01T21:52:11.984282+00:00,,0.8116
 NBA|2027-01-03|Chicago Bulls|Los Angeles Lakers,NBA,2027-01-03T01:00:00+00:00,Domicile plus de 105.5 pts,0.8105,2027-01-01T21:52:11.984282+00:00,,0.8431
@@ -15299,3 +15299,229 @@ Tennis|2027-01-03|Jil Teichmann|Daria Snigur,Tennis,2027-01-03T07:00:00+00:00,A 
 Tennis|2027-01-03|Jil Teichmann|Daria Snigur,Tennis,2027-01-03T07:00:00+00:00,B gagne sans perdre de set,0.3968,2027-01-02T12:37:34.955345+00:00,,0.3968
 Tennis|2027-01-03|Jil Teichmann|Daria Snigur,Tennis,2027-01-03T07:00:00+00:00,Match qui va au bout,0.3901,2027-01-02T12:37:34.955345+00:00,,0.3901
 Tennis|2027-01-03|Jil Teichmann|Daria Snigur,Tennis,2027-01-03T07:00:00+00:00,A gagne le 1er set,0.4147,2027-01-02T12:37:34.955345+00:00,,0.4147
+NBA|2027-01-03|Indiana Pacers|Minnesota Timberwolves,NBA,2027-01-03T00:00:00+00:00,Total plus de 210.5 pts,0.7867,2027-01-02T20:19:47.713425+00:00,,0.7946
+NBA|2027-01-03|Indiana Pacers|Minnesota Timberwolves,NBA,2027-01-03T00:00:00+00:00,Total moins de 240.5 pts,0.7583,2027-01-02T20:19:47.713425+00:00,,0.755
+NBA|2027-01-03|Indiana Pacers|Minnesota Timberwolves,NBA,2027-01-03T00:00:00+00:00,Domicile plus de 102.5 pts,0.8037,2027-01-02T20:19:47.713425+00:00,,0.8007
+NBA|2027-01-03|New Orleans Pelicans|Miami Heat,NBA,2027-01-03T00:00:00+00:00,Total plus de 219.5 pts,0.7827,2027-01-02T20:19:47.713425+00:00,,0.7946
+NBA|2027-01-03|New Orleans Pelicans|Miami Heat,NBA,2027-01-03T00:00:00+00:00,Total moins de 249.5 pts,0.7626,2027-01-02T20:19:47.713425+00:00,,0.8169
+NBA|2027-01-03|New Orleans Pelicans|Miami Heat,NBA,2027-01-03T00:00:00+00:00,Domicile plus de 106.5 pts,0.8054,2027-01-02T20:19:47.713425+00:00,,0.8007
+NBA|2027-01-03|Atlanta Hawks|Dallas Mavericks,NBA,2027-01-03T00:30:00+00:00,Total plus de 210.5 pts,0.7756,2027-01-02T20:19:47.713425+00:00,,0.7437
+NBA|2027-01-03|Atlanta Hawks|Dallas Mavericks,NBA,2027-01-03T00:30:00+00:00,Total moins de 240.5 pts,0.7699,2027-01-02T20:19:47.713425+00:00,,0.8854
+NBA|2027-01-03|Atlanta Hawks|Dallas Mavericks,NBA,2027-01-03T00:30:00+00:00,Domicile plus de 102.5 pts,0.8086,2027-01-02T20:19:47.713425+00:00,,0.8411
+NBA|2027-01-03|Oklahoma City Thunder|Utah Jazz,NBA,2027-01-03T01:00:00+00:00,Total plus de 216.5 pts,0.781,2027-01-02T20:19:47.713425+00:00,,0.7946
+NBA|2027-01-03|Oklahoma City Thunder|Utah Jazz,NBA,2027-01-03T01:00:00+00:00,Total moins de 246.5 pts,0.7644,2027-01-02T20:19:47.713425+00:00,,0.8214
+NBA|2027-01-03|Oklahoma City Thunder|Utah Jazz,NBA,2027-01-03T01:00:00+00:00,Extérieur plus de 100.5 pts,0.7975,2027-01-02T20:19:47.713425+00:00,,0.7962
+NBA|2027-01-03|Milwaukee Bucks|Charlotte Hornets,NBA,2027-01-03T22:30:00+00:00,Total plus de 206.5 pts,0.7751,2027-01-02T20:19:47.713425+00:00,,0.7437
+NBA|2027-01-03|Milwaukee Bucks|Charlotte Hornets,NBA,2027-01-03T22:30:00+00:00,Total moins de 236.5 pts,0.7704,2027-01-02T20:19:47.713425+00:00,,0.8854
+NBA|2027-01-03|Milwaukee Bucks|Charlotte Hornets,NBA,2027-01-03T22:30:00+00:00,Extérieur plus de 104.5 pts,0.81,2027-01-02T20:19:47.713425+00:00,,0.8824
+NBA|2027-01-04|Houston Rockets|Cleveland Cavaliers,NBA,2027-01-04T00:00:00+00:00,Total plus de 217.5 pts,0.7824,2027-01-02T20:19:47.713425+00:00,,0.7946
+NBA|2027-01-04|Houston Rockets|Cleveland Cavaliers,NBA,2027-01-04T00:00:00+00:00,Total moins de 247.5 pts,0.7629,2027-01-02T20:19:47.713425+00:00,,0.8169
+NBA|2027-01-04|Houston Rockets|Cleveland Cavaliers,NBA,2027-01-04T00:00:00+00:00,Extérieur plus de 102.5 pts,0.7928,2027-01-02T20:19:47.713425+00:00,,0.7962
+NBA|2027-01-04|Oklahoma City Thunder|Sacramento Kings,NBA,2027-01-04T01:00:00+00:00,Total plus de 211.5 pts,0.7812,2027-01-02T20:19:47.713425+00:00,,0.7946
+NBA|2027-01-04|Oklahoma City Thunder|Sacramento Kings,NBA,2027-01-04T01:00:00+00:00,Total moins de 241.5 pts,0.7641,2027-01-02T20:19:47.713425+00:00,,0.8214
+NBA|2027-01-04|Oklahoma City Thunder|Sacramento Kings,NBA,2027-01-04T01:00:00+00:00,Domicile plus de 112.5 pts,0.8085,2027-01-02T20:19:47.713425+00:00,,0.8411
+NBA|2027-01-04|Oklahoma City Thunder|Sacramento Kings,NBA,2027-01-04T01:00:00+00:00,Extérieur plus de 93.5 pts,0.7993,2027-01-02T20:19:47.713425+00:00,,0.7962
+Tennis|2027-01-04|Zverev A.|Vallejo D.,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.9064,2027-01-02T20:19:47.713425+00:00,,0.9064
+Tennis|2027-01-04|Zverev A.|Vallejo D.,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.4101,2027-01-02T20:19:47.713425+00:00,,0.4101
+Tennis|2027-01-04|Zverev A.|Vallejo D.,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.5899,2027-01-02T20:19:47.713425+00:00,,0.5899
+Tennis|2027-01-04|Zverev A.|Vallejo D.,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.0936,2027-01-02T20:19:47.713425+00:00,,0.0936
+Tennis|2027-01-04|Zverev A.|Vallejo D.,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3164,2027-01-02T20:19:47.713425+00:00,,0.3164
+Tennis|2027-01-04|Zverev A.|Vallejo D.,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.7336,2027-01-02T20:19:47.713425+00:00,,0.7336
+Tennis|2027-01-04|Borges N.|Baez S.,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.834,2027-01-02T20:19:47.713425+00:00,,0.834
+Tennis|2027-01-04|Borges N.|Baez S.,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.5379,2027-01-02T20:19:47.713425+00:00,,0.5379
+Tennis|2027-01-04|Borges N.|Baez S.,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.4621,2027-01-02T20:19:47.713425+00:00,,0.4621
+Tennis|2027-01-04|Borges N.|Baez S.,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.166,2027-01-02T20:19:47.713425+00:00,,0.166
+Tennis|2027-01-04|Borges N.|Baez S.,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3719,2027-01-02T20:19:47.713425+00:00,,0.3719
+Tennis|2027-01-04|Borges N.|Baez S.,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.6379,2027-01-02T20:19:47.713425+00:00,,0.6379
+Tennis|2027-01-04|Fritz T.|Popyrin A.,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.8765,2027-01-02T20:19:47.713425+00:00,,0.8765
+Tennis|2027-01-04|Fritz T.|Popyrin A.,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.4681,2027-01-02T20:19:47.713425+00:00,,0.4681
+Tennis|2027-01-04|Fritz T.|Popyrin A.,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.5319,2027-01-02T20:19:47.713425+00:00,,0.5319
+Tennis|2027-01-04|Fritz T.|Popyrin A.,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.1235,2027-01-02T20:19:47.713425+00:00,,0.1235
+Tennis|2027-01-04|Fritz T.|Popyrin A.,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3446,2027-01-02T20:19:47.713425+00:00,,0.3446
+Tennis|2027-01-04|Fritz T.|Popyrin A.,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.6912,2027-01-02T20:19:47.713425+00:00,,0.6912
+Tennis|2027-01-04|Shapovalov D.|Medvedev D.,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.4698,2027-01-02T20:19:47.713425+00:00,,0.4698
+Tennis|2027-01-04|Shapovalov D.|Medvedev D.,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.8756,2027-01-02T20:19:47.713425+00:00,,0.8756
+Tennis|2027-01-04|Shapovalov D.|Medvedev D.,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.1244,2027-01-02T20:19:47.713425+00:00,,0.1244
+Tennis|2027-01-04|Shapovalov D.|Medvedev D.,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.5302,2027-01-02T20:19:47.713425+00:00,,0.5302
+Tennis|2027-01-04|Shapovalov D.|Medvedev D.,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3453,2027-01-02T20:19:47.713425+00:00,,0.3453
+Tennis|2027-01-04|Shapovalov D.|Medvedev D.,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.3101,2027-01-02T20:19:47.713425+00:00,,0.3101
+Tennis|2027-01-04|Humbert U.|Buse I.,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.7929,2027-01-02T20:19:47.713425+00:00,,0.7929
+Tennis|2027-01-04|Humbert U.|Buse I.,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.5955,2027-01-02T20:19:47.713425+00:00,,0.5955
+Tennis|2027-01-04|Humbert U.|Buse I.,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.4045,2027-01-02T20:19:47.713425+00:00,,0.4045
+Tennis|2027-01-04|Humbert U.|Buse I.,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.2071,2027-01-02T20:19:47.713425+00:00,,0.2071
+Tennis|2027-01-04|Humbert U.|Buse I.,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3883,2027-01-02T20:19:47.713425+00:00,,0.3883
+Tennis|2027-01-04|Humbert U.|Buse I.,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.5917,2027-01-02T20:19:47.713425+00:00,,0.5917
+Tennis|2027-01-04|Halys Q.|Rinderknech A.,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.7017,2027-01-02T20:19:47.713425+00:00,,0.7017
+Tennis|2027-01-04|Halys Q.|Rinderknech A.,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.6996,2027-01-02T20:19:47.713425+00:00,,0.6996
+Tennis|2027-01-04|Halys Q.|Rinderknech A.,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.3004,2027-01-02T20:19:47.713425+00:00,,0.3004
+Tennis|2027-01-04|Halys Q.|Rinderknech A.,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.2983,2027-01-02T20:19:47.713425+00:00,,0.2983
+Tennis|2027-01-04|Halys Q.|Rinderknech A.,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.4013,2027-01-02T20:19:47.713425+00:00,,0.4013
+Tennis|2027-01-04|Halys Q.|Rinderknech A.,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.501,2027-01-02T20:19:47.713425+00:00,,0.501
+Tennis|2027-01-04|Machac T.|Tien L.,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.5927,2027-01-02T20:19:47.713425+00:00,,0.5927
+Tennis|2027-01-04|Machac T.|Tien L.,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.795,2027-01-02T20:19:47.713425+00:00,,0.795
+Tennis|2027-01-04|Machac T.|Tien L.,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.205,2027-01-02T20:19:47.713425+00:00,,0.205
+Tennis|2027-01-04|Machac T.|Tien L.,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.4073,2027-01-02T20:19:47.713425+00:00,,0.4073
+Tennis|2027-01-04|Machac T.|Tien L.,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3877,2027-01-02T20:19:47.713425+00:00,,0.3877
+Tennis|2027-01-04|Machac T.|Tien L.,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.406,2027-01-02T20:19:47.713425+00:00,,0.406
+Tennis|2027-01-04|Diaz Acosta F.|Mannarino A.,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.6658,2027-01-02T20:19:47.713425+00:00,,0.6658
+Tennis|2027-01-04|Diaz Acosta F.|Mannarino A.,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.734,2027-01-02T20:19:47.713425+00:00,,0.734
+Tennis|2027-01-04|Diaz Acosta F.|Mannarino A.,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.266,2027-01-02T20:19:47.713425+00:00,,0.266
+Tennis|2027-01-04|Diaz Acosta F.|Mannarino A.,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.3342,2027-01-02T20:19:47.713425+00:00,,0.3342
+Tennis|2027-01-04|Diaz Acosta F.|Mannarino A.,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3998,2027-01-02T20:19:47.713425+00:00,,0.3998
+Tennis|2027-01-04|Diaz Acosta F.|Mannarino A.,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.4684,2027-01-02T20:19:47.713425+00:00,,0.4684
+Tennis|2027-01-04|Nakashima B.|Duckworth J.,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.8408,2027-01-02T20:19:47.713425+00:00,,0.8408
+Tennis|2027-01-04|Nakashima B.|Duckworth J.,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.5274,2027-01-02T20:19:47.713425+00:00,,0.5274
+Tennis|2027-01-04|Nakashima B.|Duckworth J.,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.4726,2027-01-02T20:19:47.713425+00:00,,0.4726
+Tennis|2027-01-04|Nakashima B.|Duckworth J.,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.1592,2027-01-02T20:19:47.713425+00:00,,0.1592
+Tennis|2027-01-04|Nakashima B.|Duckworth J.,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3683,2027-01-02T20:19:47.713425+00:00,,0.3683
+Tennis|2027-01-04|Nakashima B.|Duckworth J.,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.6461,2027-01-02T20:19:47.713425+00:00,,0.6461
+Tennis|2027-01-04|Tirante T.A.|De Minaur A.,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.5341,2027-01-02T20:19:47.713425+00:00,,0.5341
+Tennis|2027-01-04|Tirante T.A.|De Minaur A.,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.8365,2027-01-02T20:19:47.713425+00:00,,0.8365
+Tennis|2027-01-04|Tirante T.A.|De Minaur A.,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.1635,2027-01-02T20:19:47.713425+00:00,,0.1635
+Tennis|2027-01-04|Tirante T.A.|De Minaur A.,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.4659,2027-01-02T20:19:47.713425+00:00,,0.4659
+Tennis|2027-01-04|Tirante T.A.|De Minaur A.,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3706,2027-01-02T20:19:47.713425+00:00,,0.3706
+Tennis|2027-01-04|Tirante T.A.|De Minaur A.,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.3591,2027-01-02T20:19:47.713425+00:00,,0.3591
+Tennis|2027-01-04|Kecmanovic M.|Munar J.,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.6279,2027-01-02T20:19:47.713425+00:00,,0.6279
+Tennis|2027-01-04|Kecmanovic M.|Munar J.,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.767,2027-01-02T20:19:47.713425+00:00,,0.767
+Tennis|2027-01-04|Kecmanovic M.|Munar J.,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.233,2027-01-02T20:19:47.713425+00:00,,0.233
+Tennis|2027-01-04|Kecmanovic M.|Munar J.,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.3721,2027-01-02T20:19:47.713425+00:00,,0.3721
+Tennis|2027-01-04|Kecmanovic M.|Munar J.,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3949,2027-01-02T20:19:47.713425+00:00,,0.3949
+Tennis|2027-01-04|Kecmanovic M.|Munar J.,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.4355,2027-01-02T20:19:47.713425+00:00,,0.4355
+Tennis|2027-01-04|Korda S.|Van De Zandschulp B.,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.7551,2027-01-02T20:19:47.713425+00:00,,0.7551
+Tennis|2027-01-04|Korda S.|Van De Zandschulp B.,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.642,2027-01-02T20:19:47.713425+00:00,,0.642
+Tennis|2027-01-04|Korda S.|Van De Zandschulp B.,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.358,2027-01-02T20:19:47.713425+00:00,,0.358
+Tennis|2027-01-04|Korda S.|Van De Zandschulp B.,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.2449,2027-01-02T20:19:47.713425+00:00,,0.2449
+Tennis|2027-01-04|Korda S.|Van De Zandschulp B.,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3971,2027-01-02T20:19:47.713425+00:00,,0.3971
+Tennis|2027-01-04|Korda S.|Van De Zandschulp B.,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.5524,2027-01-02T20:19:47.713425+00:00,,0.5524
+Tennis|2027-01-04|Atmane T.|Musetti L.,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.5886,2027-01-02T20:19:47.713425+00:00,,0.5886
+Tennis|2027-01-04|Atmane T.|Musetti L.,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.7981,2027-01-02T20:19:47.713425+00:00,,0.7981
+Tennis|2027-01-04|Atmane T.|Musetti L.,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.2019,2027-01-02T20:19:47.713425+00:00,,0.2019
+Tennis|2027-01-04|Atmane T.|Musetti L.,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.4114,2027-01-02T20:19:47.713425+00:00,,0.4114
+Tennis|2027-01-04|Atmane T.|Musetti L.,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3867,2027-01-02T20:19:47.713425+00:00,,0.3867
+Tennis|2027-01-04|Atmane T.|Musetti L.,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.4027,2027-01-02T20:19:47.713425+00:00,,0.4027
+Tennis|2027-01-04|Bergs Z.|Safiullin R.,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.7046,2027-01-02T20:19:47.713425+00:00,,0.7046
+Tennis|2027-01-04|Bergs Z.|Safiullin R.,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.6967,2027-01-02T20:19:47.713425+00:00,,0.6967
+Tennis|2027-01-04|Bergs Z.|Safiullin R.,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.3033,2027-01-02T20:19:47.713425+00:00,,0.3033
+Tennis|2027-01-04|Bergs Z.|Safiullin R.,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.2954,2027-01-02T20:19:47.713425+00:00,,0.2954
+Tennis|2027-01-04|Bergs Z.|Safiullin R.,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.4013,2027-01-02T20:19:47.713425+00:00,,0.4013
+Tennis|2027-01-04|Bergs Z.|Safiullin R.,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.5037,2027-01-02T20:19:47.713425+00:00,,0.5037
+Tennis|2027-01-04|Molcan A.|Vacherot V.,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.6114,2027-01-02T20:19:47.713425+00:00,,0.6114
+Tennis|2027-01-04|Molcan A.|Vacherot V.,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.7804,2027-01-02T20:19:47.713425+00:00,,0.7804
+Tennis|2027-01-04|Molcan A.|Vacherot V.,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.2196,2027-01-02T20:19:47.713425+00:00,,0.2196
+Tennis|2027-01-04|Molcan A.|Vacherot V.,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.3886,2027-01-02T20:19:47.713425+00:00,,0.3886
+Tennis|2027-01-04|Molcan A.|Vacherot V.,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3918,2027-01-02T20:19:47.713425+00:00,,0.3918
+Tennis|2027-01-04|Molcan A.|Vacherot V.,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.4216,2027-01-02T20:19:47.713425+00:00,,0.4216
+Tennis|2027-01-04|Michelsen A.|Griekspoor T.,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.7913,2027-01-02T20:19:47.713425+00:00,,0.7913
+Tennis|2027-01-04|Michelsen A.|Griekspoor T.,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.5976,2027-01-02T20:19:47.713425+00:00,,0.5976
+Tennis|2027-01-04|Michelsen A.|Griekspoor T.,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.4024,2027-01-02T20:19:47.713425+00:00,,0.4024
+Tennis|2027-01-04|Michelsen A.|Griekspoor T.,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.2087,2027-01-02T20:19:47.713425+00:00,,0.2087
+Tennis|2027-01-04|Michelsen A.|Griekspoor T.,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3888,2027-01-02T20:19:47.713425+00:00,,0.3888
+Tennis|2027-01-04|Michelsen A.|Griekspoor T.,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.5899,2027-01-02T20:19:47.713425+00:00,,0.5899
+Tennis|2027-01-04|Wong C.|Landaluce M.,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.6485,2027-01-02T20:19:47.713425+00:00,,0.6485
+Tennis|2027-01-04|Wong C.|Landaluce M.,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.7494,2027-01-02T20:19:47.713425+00:00,,0.7494
+Tennis|2027-01-04|Wong C.|Landaluce M.,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.2506,2027-01-02T20:19:47.713425+00:00,,0.2506
+Tennis|2027-01-04|Wong C.|Landaluce M.,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.3515,2027-01-02T20:19:47.713425+00:00,,0.3515
+Tennis|2027-01-04|Wong C.|Landaluce M.,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3979,2027-01-02T20:19:47.713425+00:00,,0.3979
+Tennis|2027-01-04|Wong C.|Landaluce M.,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.4532,2027-01-02T20:19:47.713425+00:00,,0.4532
+Tennis|2027-01-04|Peyton Stearns|Zeynep Sonmez,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.7491,2027-01-02T20:19:47.713425+00:00,,0.7491
+Tennis|2027-01-04|Peyton Stearns|Zeynep Sonmez,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.6488,2027-01-02T20:19:47.713425+00:00,,0.6488
+Tennis|2027-01-04|Peyton Stearns|Zeynep Sonmez,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.3512,2027-01-02T20:19:47.713425+00:00,,0.3512
+Tennis|2027-01-04|Peyton Stearns|Zeynep Sonmez,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.2509,2027-01-02T20:19:47.713425+00:00,,0.2509
+Tennis|2027-01-04|Peyton Stearns|Zeynep Sonmez,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.398,2027-01-02T20:19:47.713425+00:00,,0.398
+Tennis|2027-01-04|Peyton Stearns|Zeynep Sonmez,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.5465,2027-01-02T20:19:47.713425+00:00,,0.5465
+Tennis|2027-01-04|Tatjana Maria|Katie Boulter,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.6945,2027-01-02T20:19:47.713425+00:00,,0.6945
+Tennis|2027-01-04|Tatjana Maria|Katie Boulter,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.7067,2027-01-02T20:19:47.713425+00:00,,0.7067
+Tennis|2027-01-04|Tatjana Maria|Katie Boulter,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.2933,2027-01-02T20:19:47.713425+00:00,,0.2933
+Tennis|2027-01-04|Tatjana Maria|Katie Boulter,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.3055,2027-01-02T20:19:47.713425+00:00,,0.3055
+Tennis|2027-01-04|Tatjana Maria|Katie Boulter,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.4013,2027-01-02T20:19:47.713425+00:00,,0.4013
+Tennis|2027-01-04|Tatjana Maria|Katie Boulter,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.4943,2027-01-02T20:19:47.713425+00:00,,0.4943
+Tennis|2027-01-04|Ann Li|Liudmila Samsonova,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.7303,2027-01-02T20:19:47.713425+00:00,,0.7303
+Tennis|2027-01-04|Ann Li|Liudmila Samsonova,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.6698,2027-01-02T20:19:47.713425+00:00,,0.6698
+Tennis|2027-01-04|Ann Li|Liudmila Samsonova,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.3302,2027-01-02T20:19:47.713425+00:00,,0.3302
+Tennis|2027-01-04|Ann Li|Liudmila Samsonova,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.2697,2027-01-02T20:19:47.713425+00:00,,0.2697
+Tennis|2027-01-04|Ann Li|Liudmila Samsonova,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.4001,2027-01-02T20:19:47.713425+00:00,,0.4001
+Tennis|2027-01-04|Ann Li|Liudmila Samsonova,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.528,2027-01-02T20:19:47.713425+00:00,,0.528
+Tennis|2027-01-04|Kayla Day|Taylah Preston,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.6161,2027-01-02T20:19:47.713425+00:00,,0.6161
+Tennis|2027-01-04|Kayla Day|Taylah Preston,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.7766,2027-01-02T20:19:47.713425+00:00,,0.7766
+Tennis|2027-01-04|Kayla Day|Taylah Preston,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.2234,2027-01-02T20:19:47.713425+00:00,,0.2234
+Tennis|2027-01-04|Kayla Day|Taylah Preston,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.3839,2027-01-02T20:19:47.713425+00:00,,0.3839
+Tennis|2027-01-04|Kayla Day|Taylah Preston,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3927,2027-01-02T20:19:47.713425+00:00,,0.3927
+Tennis|2027-01-04|Kayla Day|Taylah Preston,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.4255,2027-01-02T20:19:47.713425+00:00,,0.4255
+Tennis|2027-01-04|Jasmine Paolini|Anhelina Kalinina,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.7791,2027-01-02T20:19:47.713425+00:00,,0.7791
+Tennis|2027-01-04|Jasmine Paolini|Anhelina Kalinina,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.6131,2027-01-02T20:19:47.713425+00:00,,0.6131
+Tennis|2027-01-04|Jasmine Paolini|Anhelina Kalinina,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.3869,2027-01-02T20:19:47.713425+00:00,,0.3869
+Tennis|2027-01-04|Jasmine Paolini|Anhelina Kalinina,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.2209,2027-01-02T20:19:47.713425+00:00,,0.2209
+Tennis|2027-01-04|Jasmine Paolini|Anhelina Kalinina,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3921,2027-01-02T20:19:47.713425+00:00,,0.3921
+Tennis|2027-01-04|Jasmine Paolini|Anhelina Kalinina,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.577,2027-01-02T20:19:47.713425+00:00,,0.577
+Tennis|2027-01-04|Zhang Shuai|Lilli Tagger,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.6446,2027-01-02T20:19:47.713425+00:00,,0.6446
+Tennis|2027-01-04|Zhang Shuai|Lilli Tagger,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.7528,2027-01-02T20:19:47.713425+00:00,,0.7528
+Tennis|2027-01-04|Zhang Shuai|Lilli Tagger,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.2472,2027-01-02T20:19:47.713425+00:00,,0.2472
+Tennis|2027-01-04|Zhang Shuai|Lilli Tagger,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.3554,2027-01-02T20:19:47.713425+00:00,,0.3554
+Tennis|2027-01-04|Zhang Shuai|Lilli Tagger,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3974,2027-01-02T20:19:47.713425+00:00,,0.3974
+Tennis|2027-01-04|Zhang Shuai|Lilli Tagger,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.4499,2027-01-02T20:19:47.713425+00:00,,0.4499
+Tennis|2027-01-04|Yuliia Starodubtseva|Lucia Bronzetti,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.7699,2027-01-02T20:19:47.713425+00:00,,0.7699
+Tennis|2027-01-04|Yuliia Starodubtseva|Lucia Bronzetti,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.6243,2027-01-02T20:19:47.713425+00:00,,0.6243
+Tennis|2027-01-04|Yuliia Starodubtseva|Lucia Bronzetti,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.3757,2027-01-02T20:19:47.713425+00:00,,0.3757
+Tennis|2027-01-04|Yuliia Starodubtseva|Lucia Bronzetti,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.2301,2027-01-02T20:19:47.713425+00:00,,0.2301
+Tennis|2027-01-04|Yuliia Starodubtseva|Lucia Bronzetti,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3943,2027-01-02T20:19:47.713425+00:00,,0.3943
+Tennis|2027-01-04|Yuliia Starodubtseva|Lucia Bronzetti,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.5675,2027-01-02T20:19:47.713425+00:00,,0.5675
+Tennis|2027-01-04|Ekaterina Alexandrova|Sara Bejlek,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.8115,2027-01-02T20:19:47.713425+00:00,,0.8115
+Tennis|2027-01-04|Ekaterina Alexandrova|Sara Bejlek,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.5704,2027-01-02T20:19:47.713425+00:00,,0.5704
+Tennis|2027-01-04|Ekaterina Alexandrova|Sara Bejlek,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.4296,2027-01-02T20:19:47.713425+00:00,,0.4296
+Tennis|2027-01-04|Ekaterina Alexandrova|Sara Bejlek,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.1885,2027-01-02T20:19:47.713425+00:00,,0.1885
+Tennis|2027-01-04|Ekaterina Alexandrova|Sara Bejlek,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3819,2027-01-02T20:19:47.713425+00:00,,0.3819
+Tennis|2027-01-04|Ekaterina Alexandrova|Sara Bejlek,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.6121,2027-01-02T20:19:47.713425+00:00,,0.6121
+Tennis|2027-01-04|Kaitlin Quevedo|Lanlana Tararudee,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.6513,2027-01-02T20:19:47.713425+00:00,,0.6513
+Tennis|2027-01-04|Kaitlin Quevedo|Lanlana Tararudee,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.747,2027-01-02T20:19:47.713425+00:00,,0.747
+Tennis|2027-01-04|Kaitlin Quevedo|Lanlana Tararudee,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.253,2027-01-02T20:19:47.713425+00:00,,0.253
+Tennis|2027-01-04|Kaitlin Quevedo|Lanlana Tararudee,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.3487,2027-01-02T20:19:47.713425+00:00,,0.3487
+Tennis|2027-01-04|Kaitlin Quevedo|Lanlana Tararudee,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3983,2027-01-02T20:19:47.713425+00:00,,0.3983
+Tennis|2027-01-04|Kaitlin Quevedo|Lanlana Tararudee,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.4556,2027-01-02T20:19:47.713425+00:00,,0.4556
+Tennis|2027-01-04|Sinja Kraus|Darja Vidmanova,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.6649,2027-01-02T20:19:47.713425+00:00,,0.6649
+Tennis|2027-01-04|Sinja Kraus|Darja Vidmanova,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.7348,2027-01-02T20:19:47.713425+00:00,,0.7348
+Tennis|2027-01-04|Sinja Kraus|Darja Vidmanova,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.2652,2027-01-02T20:19:47.713425+00:00,,0.2652
+Tennis|2027-01-04|Sinja Kraus|Darja Vidmanova,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.3351,2027-01-02T20:19:47.713425+00:00,,0.3351
+Tennis|2027-01-04|Sinja Kraus|Darja Vidmanova,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3997,2027-01-02T20:19:47.713425+00:00,,0.3997
+Tennis|2027-01-04|Sinja Kraus|Darja Vidmanova,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.4676,2027-01-02T20:19:47.713425+00:00,,0.4676
+Tennis|2027-01-04|Catherine McNally|Camila Osorio,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.706,2027-01-02T20:19:47.713425+00:00,,0.706
+Tennis|2027-01-04|Catherine McNally|Camila Osorio,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.6953,2027-01-02T20:19:47.713425+00:00,,0.6953
+Tennis|2027-01-04|Catherine McNally|Camila Osorio,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.3047,2027-01-02T20:19:47.713425+00:00,,0.3047
+Tennis|2027-01-04|Catherine McNally|Camila Osorio,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.294,2027-01-02T20:19:47.713425+00:00,,0.294
+Tennis|2027-01-04|Catherine McNally|Camila Osorio,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.4013,2027-01-02T20:19:47.713425+00:00,,0.4013
+Tennis|2027-01-04|Catherine McNally|Camila Osorio,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.505,2027-01-02T20:19:47.713425+00:00,,0.505
+Tennis|2027-01-04|Antonia Ruzic|Tereza Valentova,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.5958,2027-01-02T20:19:47.713425+00:00,,0.5958
+Tennis|2027-01-04|Antonia Ruzic|Tereza Valentova,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.7926,2027-01-02T20:19:47.713425+00:00,,0.7926
+Tennis|2027-01-04|Antonia Ruzic|Tereza Valentova,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.2074,2027-01-02T20:19:47.713425+00:00,,0.2074
+Tennis|2027-01-04|Antonia Ruzic|Tereza Valentova,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.4042,2027-01-02T20:19:47.713425+00:00,,0.4042
+Tennis|2027-01-04|Antonia Ruzic|Tereza Valentova,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3884,2027-01-02T20:19:47.713425+00:00,,0.3884
+Tennis|2027-01-04|Antonia Ruzic|Tereza Valentova,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.4086,2027-01-02T20:19:47.713425+00:00,,0.4086
+Tennis|2027-01-04|Sloane Stephens|Anna Blinkova,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.6059,2027-01-02T20:19:47.713425+00:00,,0.6059
+Tennis|2027-01-04|Sloane Stephens|Anna Blinkova,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.7847,2027-01-02T20:19:47.713425+00:00,,0.7847
+Tennis|2027-01-04|Sloane Stephens|Anna Blinkova,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.2153,2027-01-02T20:19:47.713425+00:00,,0.2153
+Tennis|2027-01-04|Sloane Stephens|Anna Blinkova,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.3941,2027-01-02T20:19:47.713425+00:00,,0.3941
+Tennis|2027-01-04|Sloane Stephens|Anna Blinkova,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3907,2027-01-02T20:19:47.713425+00:00,,0.3907
+Tennis|2027-01-04|Sloane Stephens|Anna Blinkova,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.417,2027-01-02T20:19:47.713425+00:00,,0.417
+Tennis|2027-01-04|Elina Svitolina|Bianca Andreescu,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.8343,2027-01-02T20:19:47.713425+00:00,,0.8343
+Tennis|2027-01-04|Elina Svitolina|Bianca Andreescu,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.5375,2027-01-02T20:19:47.713425+00:00,,0.5375
+Tennis|2027-01-04|Elina Svitolina|Bianca Andreescu,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.4625,2027-01-02T20:19:47.713425+00:00,,0.4625
+Tennis|2027-01-04|Elina Svitolina|Bianca Andreescu,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.1657,2027-01-02T20:19:47.713425+00:00,,0.1657
+Tennis|2027-01-04|Elina Svitolina|Bianca Andreescu,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3717,2027-01-02T20:19:47.713425+00:00,,0.3717
+Tennis|2027-01-04|Elina Svitolina|Bianca Andreescu,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.6383,2027-01-02T20:19:47.713425+00:00,,0.6383
+Tennis|2027-01-04|Magda Linette|Wang Xiyu,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.6424,2027-01-02T20:19:47.713425+00:00,,0.6424
+Tennis|2027-01-04|Magda Linette|Wang Xiyu,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.7547,2027-01-02T20:19:47.713425+00:00,,0.7547
+Tennis|2027-01-04|Magda Linette|Wang Xiyu,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.2453,2027-01-02T20:19:47.713425+00:00,,0.2453
+Tennis|2027-01-04|Magda Linette|Wang Xiyu,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.3576,2027-01-02T20:19:47.713425+00:00,,0.3576
+Tennis|2027-01-04|Magda Linette|Wang Xiyu,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3971,2027-01-02T20:19:47.713425+00:00,,0.3971
+Tennis|2027-01-04|Magda Linette|Wang Xiyu,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.4479,2027-01-02T20:19:47.713425+00:00,,0.4479
+Tennis|2027-01-04|Claire Liu|Iva Jovic,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.5354,2027-01-02T20:19:47.713425+00:00,,0.5354
+Tennis|2027-01-04|Claire Liu|Iva Jovic,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.8357,2027-01-02T20:19:47.713425+00:00,,0.8357
+Tennis|2027-01-04|Claire Liu|Iva Jovic,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.1643,2027-01-02T20:19:47.713425+00:00,,0.1643
+Tennis|2027-01-04|Claire Liu|Iva Jovic,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.4646,2027-01-02T20:19:47.713425+00:00,,0.4646
+Tennis|2027-01-04|Claire Liu|Iva Jovic,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.371,2027-01-02T20:19:47.713425+00:00,,0.371
+Tennis|2027-01-04|Claire Liu|Iva Jovic,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.3601,2027-01-02T20:19:47.713425+00:00,,0.3601
+Tennis|2027-01-04|Katie Volynets|Sofia Kenin,Tennis,2027-01-04T05:00:00+00:00,A gagne au moins un set,0.8207,2027-01-02T20:19:47.713425+00:00,,0.8207
+Tennis|2027-01-04|Katie Volynets|Sofia Kenin,Tennis,2027-01-04T05:00:00+00:00,B gagne au moins un set,0.5574,2027-01-02T20:19:47.713425+00:00,,0.5574
+Tennis|2027-01-04|Katie Volynets|Sofia Kenin,Tennis,2027-01-04T05:00:00+00:00,A gagne sans perdre de set,0.4426,2027-01-02T20:19:47.713425+00:00,,0.4426
+Tennis|2027-01-04|Katie Volynets|Sofia Kenin,Tennis,2027-01-04T05:00:00+00:00,B gagne sans perdre de set,0.1793,2027-01-02T20:19:47.713425+00:00,,0.1793
+Tennis|2027-01-04|Katie Volynets|Sofia Kenin,Tennis,2027-01-04T05:00:00+00:00,Match qui va au bout,0.3781,2027-01-02T20:19:47.713425+00:00,,0.3781
+Tennis|2027-01-04|Katie Volynets|Sofia Kenin,Tennis,2027-01-04T05:00:00+00:00,A gagne le 1er set,0.6225,2027-01-02T20:19:47.713425+00:00,,0.6225
